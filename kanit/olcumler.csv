@@ -1,6 +1,37 @@
-bicim,dosya_sayisi,boyut_bayt,boyut_mb,json_gore_oran_yuzde
-Ham JSONL,7,38439690,36.659,100.0
-Parquet (Snappy),56,4901073,4.674,12.75
-Parquet (Zstd),56,3579188,3.413,9.31
-Parquet (Gzip),56,3603376,3.436,9.37
-Delta Lake (Parquet),57,4903278,4.676,12.76
+zaman_utc,bilesen,olcum,deger,birim,tekrar,veri,aciklama
+2026-12-01T17:46:20,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-01T17:46:20,Z4,ham_json_dosya_sayisi,14,dosya,1,s3://ham/satis,
+2026-12-01T17:46:37,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satır,ham JSONL satır uzunluğu + satır sonu
+2026-12-01T17:46:37,Z10,ham_satir_sayisi,3000000,satır,1,,
+2026-12-01T17:46:37,Z10,eksik_alan_siparis_id,492,kayıt,1,,
+2026-12-01T17:46:37,Z10,bos_deger_siparis_id,505,kayıt,1,,
+2026-12-01T17:46:37,Z10,eksik_alan_magaza_id,535,kayıt,1,,
+2026-12-01T17:46:37,Z10,bos_deger_magaza_id,486,kayıt,1,,
+2026-12-01T17:46:37,Z10,eksik_alan_urun_id,534,kayıt,1,,
+2026-12-01T17:46:37,Z10,bos_deger_urun_id,500,kayıt,1,,
+2026-12-01T17:46:37,Z10,eksik_alan_adet,474,kayıt,1,,
+2026-12-01T17:46:37,Z10,bos_deger_adet,513,kayıt,1,,
+2026-12-01T17:46:37,Z10,eksik_alan_birim_fiyat,489,kayıt,1,,
+2026-12-01T17:46:37,Z10,bos_deger_birim_fiyat,481,kayıt,1,,
+2026-12-01T17:46:37,Z10,eksik_alan_tur,518,kayıt,1,,
+2026-12-01T17:46:37,Z10,bos_deger_tur,520,kayıt,1,,
+2026-12-01T17:46:37,Z10,olay_zamani_bozuk,0,kayıt,1,,
+2026-12-01T17:46:37,Z10,gecersiz_deger,0,kayıt,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-01T17:46:48,Z10,tam_ayni_satir_tekrari,6017,satır,1,,üreticinin çıktısındaki 'içinde N tekrar' sayısıyla karşılaştır
+2026-12-01T17:47:14,Z10,karantinaya_alinan,6047,kayıt,1,s3a://islenmis/satis_karantina,
+2026-12-01T17:47:58,Z10,ayiklanan_tekrar_siparis_id,6010,kayıt,1,,
+2026-12-01T17:47:58,Z10,temiz_tekil_kayit,2987943,kayıt,1,,
+2026-12-01T17:48:10,Z2,parquet_yazma_suresi,12.59,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-01T17:48:11,Z2,parquet_snappy_boyut,53.62,MB,1,s3a://islenmis/satis_parquet,
+2026-12-01T17:48:11,Z2,parquet_json_orani,12.19,%,1,,Parquet / ham JSON
+2026-12-01T17:48:11,Z4,parquet_dosya_sayisi,113,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-01T17:48:11,Z4,parquet_ortalama_dosya,485.9,KB,1,s3a://islenmis/satis_parquet,
+2026-12-01T17:48:23,Z7,delta_surum0_yazma_suresi,11.28,sn,1,,2026-11-30 öncesi
+2026-12-01T17:48:24,Z7,delta_surum1_ekleme_suresi,0.99,sn,1,,2026-11-30 eklendi
+2026-12-01T17:48:30,Z7,delta_surum0_satir,2814259,satır,1,,
+2026-12-01T17:48:30,Z7,delta_surum1_satir,2987943,satır,1,,fark = 173684 (2026-11-30)
+2026-12-01T17:48:34,Z5,sorgu_suresi_urun_ciro,2.6,sn,1,delta güncel sürüm,
+2026-12-01T17:48:38,Z5,sorgu_suresi_magaza_karsilastirma,2.35,sn,1,delta güncel sürüm,
+2026-12-01T17:48:42,Z5,sorgu_suresi_donem_sonu_stok,3.37,sn,1,delta güncel sürüm,
+2026-12-01T17:48:42,Z10,negatif_stoklu_urun,0,ürün,1,,satış > başlangıç+giriş+iade
+2026-12-01T17:48:42,Z5,toplu_is_toplam_suresi,143.5,sn,1,3000000 ham satır,
