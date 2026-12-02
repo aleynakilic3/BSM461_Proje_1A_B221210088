@@ -39,7 +39,7 @@ Results [3]: [urun_id#3004, sum#3196L, sum#3197]
 
 (5) Exchange
 Input [3]: [urun_id#3004, sum#3196L, sum#3197]
-Arguments: hashpartitioning(urun_id#3004, 8), ENSURE_REQUIREMENTS, [plan_id=929]
+Arguments: hashpartitioning(urun_id#3004, 8), ENSURE_REQUIREMENTS, [plan_id=924]
 
 (6) HashAggregate
 Input [3]: [urun_id#3004, sum#3196L, sum#3197]
@@ -61,7 +61,7 @@ Condition : isnotnull(urun_id#3034)
 
 (9) BroadcastExchange
 Input [4]: [urun_id#3034, kategori#3035, marka#3036, birim_maliyet#3037]
-Arguments: HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=932]
+Arguments: HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=927]
 
 (10) BroadcastHashJoin
 Left keys [1]: [urun_id#3004]
@@ -75,7 +75,7 @@ Input [7]: [urun_id#3004, satis_adet#3096L, satis_ciro#3098, urun_id#3034, kateg
 
 (12) Exchange
 Input [7]: [urun_id#3004, satis_adet#3096L, satis_ciro#3098, kategori#3035, marka#3036, birim_maliyet#3037, brut_kar#3109]
-Arguments: rangepartitioning(satis_ciro#3098 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=936]
+Arguments: rangepartitioning(satis_ciro#3098 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=931]
 
 (13) Sort
 Input [7]: [urun_id#3004, satis_adet#3096L, satis_ciro#3098, kategori#3035, marka#3036, birim_maliyet#3037, brut_kar#3109]

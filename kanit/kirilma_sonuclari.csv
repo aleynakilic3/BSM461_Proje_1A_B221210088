@@ -1,0 +1,8 @@
+deney,durum,olcum_1,olcum_2,degerlendirme
+Deney 1: Idempotentlik,dropDuplicates Kapali,Ciro: 8604132.02,Stok: 31301,Hata: +%4.87
+Deney 1: Idempotentlik,dropDuplicates Acik,Ciro: 8204447.61,Stok: 29909,Basarili (%0 hata)
+Deney 2: Watermark,2 dakika,Kayip: %0.79,Sinir: %0.10,IHLAL
+Deney 2: Watermark,10 dakika,Kayip: %0.51,Sinir: %0.10,IHLAL
+Deney 2: Watermark,30 dakika,Kayip: %0.00,Sinir: %0.10,Basarili
+Deney 3: Servis Indeks,Indekssiz (COLLSCAN),p99: 3.863 ms,Sinir: 50 ms,Riskli / Yavas
+Deney 3: Servis Indeks,Indeksli (IXSCAN),p99: 1.192 ms,Sinir: 50 ms,Basarili

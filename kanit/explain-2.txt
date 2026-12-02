@@ -34,7 +34,7 @@ Results [5]: [magaza_id#3003, sum#4043L, sum#4044L, sum#4045, sum#4046]
 
 (4) Exchange
 Input [5]: [magaza_id#3003, sum#4043L, sum#4044L, sum#4045, sum#4046]
-Arguments: hashpartitioning(magaza_id#3003, 8), ENSURE_REQUIREMENTS, [plan_id=1288]
+Arguments: hashpartitioning(magaza_id#3003, 8), ENSURE_REQUIREMENTS, [plan_id=1283]
 
 (5) HashAggregate
 Input [5]: [magaza_id#3003, sum#4043L, sum#4044L, sum#4045, sum#4046]
@@ -60,7 +60,7 @@ Condition : isnotnull(magaza_id#3059)
 
 (9) BroadcastExchange
 Input [3]: [magaza_id#3059, sehir#3060, metrekare#3061]
-Arguments: HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=1292]
+Arguments: HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=1287]
 
 (10) BroadcastHashJoin
 Left keys [1]: [magaza_id#3003]
@@ -74,7 +74,7 @@ Input [10]: [magaza_id#3003, satis_adet#3347L, iade_adet#3349L, satis_ciro#3351,
 
 (12) Exchange
 Input [10]: [magaza_id#3003, satis_adet#3347L, iade_adet#3349L, satis_ciro#3351, iade_tutar#3353, net_ciro#3359, iade_orani_yuzde#3366, sehir#3060, metrekare#3061, m2_basina_ciro#3384]
-Arguments: rangepartitioning(net_ciro#3359 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=1296]
+Arguments: rangepartitioning(net_ciro#3359 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=1291]
 
 (13) Sort
 Input [10]: [magaza_id#3003, satis_adet#3347L, iade_adet#3349L, satis_ciro#3351, iade_tutar#3353, net_ciro#3359, iade_orani_yuzde#3366, sehir#3060, metrekare#3061, m2_basina_ciro#3384]

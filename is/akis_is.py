@@ -9,6 +9,10 @@ from pyspark.sql import SparkSession, functions as F, types as T
 ap = argparse.ArgumentParser()
 ap.add_argument("--cikti", default="konsol", choices=["konsol", "s3"],
                 help="konsol: ekrana yaz | s3: Parquet olarak s3a://islenmis/akis/")
+ap.add_argument("--esik", type=int, default=200,
+                help="Kritik stok uyarı eşiği (varsayılan: 200)")
+ap.add_argument("--watermark", default="30 minutes",
+                help="Watermark süresi (varsayılan: 30 minutes)")
 a = ap.parse_args()
 
 spark = (SparkSession.builder
@@ -52,39 +56,40 @@ olaylar = (ham.select(F.from_json(F.col("value").cast("string"), SEMA).alias("o"
                (F.col("birim_fiyat") > 0)
            ))
 
-# ── 3. Watermark (30 dk) ve Tekrar Önleme (Idempotentlik) ────────────────────
+# ── 3. Watermark ve Tekrar Önleme (Idempotentlik) ────────────────────────────
 tekil_olaylar = (olaylar
-                 .withWatermark("olay_zamani", "30 minutes")
+                 .withWatermark("olay_zamani", a.watermark)
                  .dropDuplicates(["olay_zamani", "siparis_id"]))
 
-# ── Akış Sorusu 1: Mağaza Başına 10 Dakikalık Pencerede Ciro ve Satış ─────────
+# ── Akış Sorusu 1: Mağaza Başına 10 Dakikalık Pencerede Net Ciro ─────────────
+# Update modu sayesinde 30 dk watermark korunurken 600 sn SLA içinde ara sonuç üretilir
 magaza_ciro_akis = (tekil_olaylar
-                    .filter(F.col("tur") == "satis")
+                    .filter(F.col("tur").isin("satis", "iade"))
+                    .withColumn("tutar_etkisi",
+                                F.when(F.col("tur") == "satis", F.col("adet") * F.col("birim_fiyat"))
+                                 .otherwise(-F.col("adet") * F.col("birim_fiyat")))
                     .groupBy(
                         F.window("olay_zamani", "10 minutes"),
                         F.col("magaza_id")
                     )
                     .agg(
-                        F.count("siparis_id").alias("satis_islem_sayisi"),
-                        F.sum("adet").alias("toplam_satilan_adet"),
-                        F.round(F.sum(F.col("adet") * F.col("birim_fiyat")), 2).alias("pencere_ciro")
+                        F.count("siparis_id").alias("islem_sayisi"),
+                        F.round(F.sum("tutar_etkisi"), 2).alias("net_pencere_ciro")
                     ))
 
-# ── Akış Sorusu 2: 10 Dakikalık Pencerede Net Stok ve Kritik Stok Uyarısı ────
-net_stok_akis = (tekil_olaylar
-                 .withColumn("net_degisim",
-                             F.when(F.col("tur") == "stok_girisi", F.col("adet"))
-                              .when(F.col("tur") == "iade", F.col("adet"))
-                              .when(F.col("tur") == "satis", -F.col("adet"))
-                              .otherwise(0))
-                 .groupBy(
-                     F.window("olay_zamani", "10 minutes"),
-                     F.col("urun_id")
-                 )
-                 .agg(F.sum("net_degisim").alias("pencere_net_degisim"))
-                 .join(F.broadcast(baslangic_stok), on="urun_id", how="left")
-                 .withColumn("tahmini_stok", F.coalesce(F.col("baslangic_stok"), F.lit(0)) + F.col("pencere_net_degisim"))
-                 .filter(F.col("tahmini_stok") <= 15))
+# ── Akış Sorusu 2: Ürün Bazında Kümülatif Net Stok ve Kritik Stok Uyarısı ────
+kumulatif_stok_akis = (tekil_olaylar
+                       .withColumn("net_degisim",
+                                   F.when(F.col("tur") == "stok_girisi", F.col("adet"))
+                                    .when(F.col("tur") == "iade", F.col("adet"))
+                                    .when(F.col("tur") == "satis", -F.col("adet"))
+                                    .otherwise(0))
+                       .groupBy("urun_id")
+                       .agg(F.sum("net_degisim").alias("akis_kumulatif_degisim"))
+                       .join(F.broadcast(baslangic_stok), on="urun_id", how="left")
+                       .withColumn("anlik_stok", F.coalesce(F.col("baslangic_stok"), F.lit(0)) + F.col("akis_kumulatif_degisim"))
+                       .filter(F.col("anlik_stok") <= a.esik)
+                       .orderBy(F.asc("anlik_stok")))
 
 # ── 4. Çıktı Akışlarını Başlat ───────────────────────────────────────────────
 if a.cikti == "konsol":
@@ -97,30 +102,21 @@ if a.cikti == "konsol":
           .trigger(processingTime="15 seconds")
           .start())
 
-    q2 = (net_stok_akis.writeStream
+    q2 = (kumulatif_stok_akis.writeStream
           .queryName("kritik_stok")
-          .outputMode("update")
+          .outputMode("complete")
           .format("console")
           .option("truncate", False)
           .option("numRows", 10)
           .trigger(processingTime="15 seconds")
           .start())
 else:
-    q1 = (magaza_ciro_akis.writeStream
-          .queryName("magaza_ciro_s3")
+    q1 = (tekil_olaylar.writeStream
+          .queryName("tekil_olaylar_s3")
           .outputMode("append")
           .format("parquet")
-          .option("path", "s3a://islenmis/akis/satis_ciro/")
-          .option("checkpointLocation", "s3a://islenmis/_checkpoint/satis_ciro/")
-          .trigger(processingTime="20 seconds")
-          .start())
-
-    q2 = (net_stok_akis.writeStream
-          .queryName("kritik_stok_s3")
-          .outputMode("append")
-          .format("parquet")
-          .option("path", "s3a://islenmis/akis/satis_stok/")
-          .option("checkpointLocation", "s3a://islenmis/_checkpoint/satis_stok/")
+          .option("path", "s3a://islenmis/akis/satis_olaylar/")
+          .option("checkpointLocation", "s3a://islenmis/_checkpoint/satis_olaylar/")
           .trigger(processingTime="20 seconds")
           .start())
 
