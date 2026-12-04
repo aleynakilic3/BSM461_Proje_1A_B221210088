@@ -1,8 +1,20 @@
-deney,durum,olcum_1,olcum_2,degerlendirme
-Deney 1: Idempotentlik,dropDuplicates Kapali,Ciro: 8604132.02,Stok: 31301,Hata: +%4.87
-Deney 1: Idempotentlik,dropDuplicates Acik,Ciro: 8204447.61,Stok: 29909,Basarili (%0 hata)
-Deney 2: Watermark,2 dakika,Kayip: %0.79,Sinir: %0.10,IHLAL
-Deney 2: Watermark,10 dakika,Kayip: %0.51,Sinir: %0.10,IHLAL
-Deney 2: Watermark,30 dakika,Kayip: %0.00,Sinir: %0.10,Basarili
-Deney 3: Servis Indeks,Indekssiz (COLLSCAN),p99: 3.863 ms,Sinir: 50 ms,Riskli / Yavas
-Deney 3: Servis Indeks,Indeksli (IXSCAN),p99: 1.192 ms,Sinir: 50 ms,Basarili
+zaman,deney,uygulama,metrik,deger,birim,aciklama
+2026-12-04T14:23:57+00:00,Deney 1: Kafka kesintisi ve hat mutabakatı,docker compose stop; 12 sn bekleme; start sonrası healthy,Kafka kayıt,7546,kayıt,z11-satis-kesinti-20261204; offset aralıklarının toplamı
+2026-12-04T14:23:57+00:00,Deney 1: Kafka kesintisi ve hat mutabakatı,Spark Structured Streaming → S3,kalıcı kayıt,7546,kayıt,checkpoint ile S3 Parquet; Kafka ofsetleriyle tam eşleşti
+2026-12-04T14:23:57+00:00,Deney 1: Kafka kesintisi ve hat mutabakatı,Mutabakat,Kafka-S3 farkı,0,kayıt,0 = bu koşuda tüketim/yazım açığı yok
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta tekrar ve ciro,Kafka/Spark/S3 payload,toplam mesaj,7546,kayıt,üretim aracı gerçek satış şeması; %5 tekrar ayarı
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta tekrar ve ciro,siparis_id tekilleştirme,tekrar mesaj,346,kayıt,aynı siparis_id ikinci gönderimleri
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta tekrar ve ciro,tekilleştirmesiz,net ciro,20168228.95,TL,satis - iade; akıştan okunan payload
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta tekrar ve ciro,siparis_id ile tekilleştirilmiş,net ciro,19185188.85,TL,satis - iade; ilk Kafka ofseti tutuldu
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta watermark gecikme profili,olay zamanı → Kafka kayıt zamanı,>2 dk geciken,69,kayıt,ölçülen gecikme; watermark tarafından atılan kayıt sayısı değildir
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta watermark gecikme profili,olay zamanı → Kafka kayıt zamanı,>10 dk geciken,50,kayıt,ölçülen gecikme; watermark tarafından atılan kayıt sayısı değildir
+2026-12-04T14:23:57+00:00,Deney 2: Gerçek akışta watermark gecikme profili,olay zamanı → Kafka kayıt zamanı,>30 dk geciken,0,kayıt,ölçülen gecikme; watermark tarafından atılan kayıt sayısı değildir
+2026-12-04T14:23:57+00:00,Deney 3: MongoDB gerçek servis sorgusu,Kafka akışındaki ürün kimlikleri; indeks kapalı,p99,1.37,ms,421 gerçek ürün kimliği
+2026-12-04T14:23:57+00:00,Deney 3: MongoDB gerçek servis sorgusu,aynı kimlikler; unique indeks açık,p99,1.13,ms,421 gerçek ürün kimliği; indeks geri kuruldu
+2026-12-04T14:23:57+00:00,Veri kalite kontrolü,Spark/S3 Parquet payload,bozuk kimlik/zaman,0,kayıt,akış çıktısı üzerinde
+2026-12-04T14:27:06+00:00,Deney 2: Gerçek Spark watermark 2 dk,Kafka replay → Spark withWatermark + dropDuplicates → S3,çıktıda olmayan tekil sipariş,50,kayıt,girdi=7200; Kafka topic=z11-satis-kesinti-20261204; aynı gerçek olay girdisi
+2026-12-04T14:28:26+00:00,Deney 2: Gerçek Spark watermark 10 dk,Kafka replay → Spark withWatermark + dropDuplicates → S3,çıktıda olmayan tekil sipariş,37,kayıt,girdi=7200; Kafka topic=z11-satis-kesinti-20261204; aynı gerçek olay girdisi
+2026-12-04T14:29:49+00:00,Deney 2: Gerçek Spark watermark 30 dk,Kafka replay → Spark withWatermark + dropDuplicates → S3,çıktıda olmayan tekil sipariş,0,kayıt,girdi=7200; Kafka topic=z11-satis-kesinti-20261204; aynı gerçek olay girdisi
+2026-12-04T17:30:43.0003147+03:00,Deney 2: Gerçek Spark watermark 2 dk,Kafka replay → Spark withWatermark + dropDuplicates → S3,girdi içindeki çıktı-dışı oran,0.6944,%,girdi=7200; aynı gerçek Kafka olayı
+2026-12-04T17:30:43.0003147+03:00,Deney 2: Gerçek Spark watermark 10 dk,Kafka replay → Spark withWatermark + dropDuplicates → S3,girdi içindeki çıktı-dışı oran,0.5139,%,girdi=7200; aynı gerçek Kafka olayı
+2026-12-04T17:30:43.0003147+03:00,Deney 2: Gerçek Spark watermark 30 dk,Kafka replay → Spark withWatermark + dropDuplicates → S3,girdi içindeki çıktı-dışı oran,0,%,girdi=7200; aynı gerçek Kafka olayı

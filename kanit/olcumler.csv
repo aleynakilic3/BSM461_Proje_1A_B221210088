@@ -71,3 +71,80 @@ zaman_utc,bilesen,olcum,deger,birim,tekrar,veri,aciklama
 2026-12-02T16:41:54,Z5,sorgu_suresi_donem_sonu_stok,2.52,sn,1,delta güncel sürüm,
 2026-12-02T16:41:55,Z10,negatif_stoklu_urun,0,ürün,1,,satış > başlangıç+giriş+iade
 2026-12-02T16:41:55,Z5,toplu_is_toplam_suresi,158.1,sn,1,3000000 ham satır,
+2026-12-03T17:16:50+00:00,Z2,codec_snappy_boyut,52.337,MB,1,2987943 temiz satır,partitionBy(tarih)
+2026-12-03T17:16:50+00:00,Z2,codec_snappy_yazma_suresi,23.052,sn,1,2987943 temiz satır,
+2026-12-03T17:16:50+00:00,Z2,codec_snappy_okuma_suresi,3.433,sn,1,2987943 temiz satır,magaza_id bazında adet toplamı
+2026-12-03T17:16:50+00:00,Z2,codec_zstd_boyut,39.528,MB,1,2987943 temiz satır,partitionBy(tarih)
+2026-12-03T17:16:50+00:00,Z2,codec_zstd_yazma_suresi,10.766,sn,1,2987943 temiz satır,
+2026-12-03T17:16:50+00:00,Z2,codec_zstd_okuma_suresi,0.813,sn,1,2987943 temiz satır,magaza_id bazında adet toplamı
+2026-12-03T17:16:50+00:00,Z2,codec_gzip_boyut,38.483,MB,1,2987943 temiz satır,partitionBy(tarih)
+2026-12-03T17:16:50+00:00,Z2,codec_gzip_yazma_suresi,10.903,sn,1,2987943 temiz satır,
+2026-12-03T17:16:50+00:00,Z2,codec_gzip_okuma_suresi,0.796,sn,1,2987943 temiz satır,magaza_id bazında adet toplamı
+2026-12-03T17:16:50+00:00,Z2,ayni_sorgu_json,11.124,sn,1,ham satış JSONL,urun_id bazında satış cirosu
+2026-12-03T17:16:50+00:00,Z2,ayni_sorgu_parquet_zstd,2.408,sn,1,2987943 temiz satır,urun_id bazında satış cirosu
+2026-12-03T20:23:50+03:00,Z7,atomik_delta_baslangic_satir,1000,satır,1,s3://islenmis/atomik_deney_delta,temel tablo
+2026-12-03T20:23:50+03:00,Z7,atomik_delta_kesinti_sonrasi_satir,1000,satır,1,s3://islenmis/atomik_deney_delta,Ctrl+C/SIGINT sonrası okunabilir; ekleme commit edilmedi
+2026-12-03T20:23:50+03:00,Z7,atomik_parquet_baslangic_satir,1000,satır,1,s3://islenmis/atomik_deney_parquet,temel tablo
+2026-12-03T20:23:50+03:00,Z7,atomik_parquet_kesinti_sonrasi_satir,1000,satır,1,s3://islenmis/atomik_deney_parquet,kesinti sonrası okunabilir; bu denemede yeni satır dosyaları görünmedi
+2026-12-04T13:59:52,Z3,en_buyuk_anahtar_payi_urun_id,25.671,%,1,2987943 temiz kayıt,
+2026-12-04T13:59:52,Z3,en_dolu_bolum_ort_orani_urun_id_8bolum,3.238,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T13:59:53,Z3,en_buyuk_anahtar_payi_magaza_id,10.697,%,1,2987943 temiz kayıt,
+2026-12-04T13:59:53,Z3,en_dolu_bolum_ort_orani_magaza_id_8bolum,1.252,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T13:59:54,Z3,en_buyuk_anahtar_payi_tarih,10.467,%,1,2987943 temiz kayıt,
+2026-12-04T13:59:54,Z3,en_dolu_bolum_ort_orani_tarih_8bolum,1.709,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:00:00,Z3,en_buyuk_anahtar_payi_siparis_id,0.0,%,1,2987943 temiz kayıt,
+2026-12-04T14:00:00,Z3,en_dolu_bolum_ort_orani_siparis_id_8bolum,1.002,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:00:03,Z3,en_buyuk_anahtar_payi_urun_id_tuz8,3.223,%,1,2987943 temiz kayıt,
+2026-12-04T14:00:03,Z3,en_dolu_bolum_ort_orani_urun_id_tuz8_8bolum,1.45,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:00:52,Z3,net_ciro_tekilsiz,8089330694.35,TL,1,2993953 kayıt,
+2026-12-04T14:00:52,Z3,net_stok_degisimi_tekilsiz,12041330,adet,1,2993953 kayıt,
+2026-12-04T14:00:52,Z3,net_ciro_tekilli,8072772532.83,TL,1,2987943 kayıt,
+2026-12-04T14:00:52,Z3,net_stok_degisimi_tekilli,12015001,adet,1,2987943 kayıt,
+2026-12-04T14:00:52,Z3,tekrarin_net_ciro_sapmasi,0.2051,%,1,6010 tekrar kayıt,
+2026-12-04T14:01:44,Z3,en_buyuk_anahtar_payi_urun_id,25.671,%,1,2987943 temiz kayıt,
+2026-12-04T14:01:44,Z3,en_dolu_bolum_ort_orani_urun_id_8bolum,3.238,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:01:45,Z3,en_buyuk_anahtar_payi_magaza_id,10.697,%,1,2987943 temiz kayıt,
+2026-12-04T14:01:45,Z3,en_dolu_bolum_ort_orani_magaza_id_8bolum,1.252,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:01:46,Z3,en_buyuk_anahtar_payi_tarih,10.467,%,1,2987943 temiz kayıt,
+2026-12-04T14:01:46,Z3,en_dolu_bolum_ort_orani_tarih_8bolum,1.709,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:01:52,Z3,en_buyuk_anahtar_payi_siparis_id,0.0,%,1,2987943 temiz kayıt,
+2026-12-04T14:01:52,Z3,en_dolu_bolum_ort_orani_siparis_id_8bolum,1.002,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:01:54,Z3,en_buyuk_anahtar_payi_urun_id_tuz8,3.223,%,1,2987943 temiz kayıt,
+2026-12-04T14:01:54,Z3,en_dolu_bolum_ort_orani_urun_id_tuz8_8bolum,1.45,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:02:44,Z3,net_ciro_tekilsiz,8089330694.35,TL,1,2993953 kayıt,
+2026-12-04T14:02:44,Z3,net_stok_degisimi_tekilsiz,12041330,adet,1,2993953 kayıt,
+2026-12-04T14:02:44,Z3,net_ciro_tekilli,8072772532.83,TL,1,2987943 kayıt,
+2026-12-04T14:02:44,Z3,net_stok_degisimi_tekilli,12015001,adet,1,2987943 kayıt,
+2026-12-04T14:02:44,Z3,tekrarin_net_ciro_sapmasi,0.2051,%,1,6010 tekrar kayıt,
+2026-12-04T14:03:37,Z3,en_buyuk_anahtar_payi_urun_id,25.671,%,1,2987943 temiz kayıt,
+2026-12-04T14:03:37,Z3,en_dolu_bolum_ort_orani_urun_id_8bolum,3.238,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:03:37,Z3,en_buyuk_anahtar_payi_magaza_id,10.697,%,1,2987943 temiz kayıt,
+2026-12-04T14:03:37,Z3,en_dolu_bolum_ort_orani_magaza_id_8bolum,1.252,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:03:40,Z3,en_buyuk_anahtar_payi_tarih,10.467,%,1,2987943 temiz kayıt,
+2026-12-04T14:03:40,Z3,en_dolu_bolum_ort_orani_tarih_8bolum,1.709,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:03:47,Z3,en_buyuk_anahtar_payi_siparis_id,0.0,%,1,2987943 temiz kayıt,
+2026-12-04T14:03:47,Z3,en_dolu_bolum_ort_orani_siparis_id_8bolum,1.002,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:03:50,Z3,en_buyuk_anahtar_payi_urun_id_tuz8,3.223,%,1,2987943 temiz kayıt,
+2026-12-04T14:03:50,Z3,en_dolu_bolum_ort_orani_urun_id_tuz8_8bolum,1.45,kat,1,2987943 temiz kayıt,"hash(anahtar) mod N; 1,00 = mükemmel denge"
+2026-12-04T14:04:42,Z3,net_ciro_tekilsiz,8089330694.35,TL,1,2993953 kayıt,
+2026-12-04T14:04:42,Z3,net_stok_degisimi_tekilsiz,12041330,adet,1,2993953 kayıt,
+2026-12-04T14:04:43,Z3,net_ciro_tekilli,8072772532.83,TL,1,2987943 kayıt,
+2026-12-04T14:04:43,Z3,net_stok_degisimi_tekilli,12015001,adet,1,2987943 kayıt,
+2026-12-04T14:04:43,Z3,tekrarin_net_ciro_sapmasi,0.2051,%,1,6010 tekrar kayıt,
+2026-12-04T14:23:57+00:00,Z11,kafka_test_konusu_mesaj,7546,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,z11-satis-kesinti-20261204; broker ofset aralıkları
+2026-12-04T14:23:57+00:00,Z11,spark_s3_kesinti_sonrasi_kayit,7546,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,Spark Structured Streaming Parquet sink
+2026-12-04T14:23:57+00:00,Z11,kafka_spark_s3_mutabakat_farki,0,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,0 = test konusundaki mesajların tamamı S3'e yazıldı
+2026-12-04T14:23:57+00:00,Z11,akis_tekrar_mesaj,346,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,siparis_id tekrarları
+2026-12-04T14:23:57+00:00,Z11,akis_tekrar_net_ciro_etkisi,983040.1,TL,1,7546 gerçek Kafka/Spark/S3 kaydı,tekilleştirmesiz eksi tekilleştirilmiş
+2026-12-04T14:23:57+00:00,Z11,akis_tekrar_net_ciro_sapmasi,5.124,%,1,7546 gerçek Kafka/Spark/S3 kaydı,tekilleştirilmiş net ciroya göre
+2026-12-04T14:23:57+00:00,Z11,gecikme_olay_zamani_kafka_ustu_2dk,69,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,gerçek payload olay zamanı ile Kafka kayıt zamanı; watermark drop değildir
+2026-12-04T14:23:57+00:00,Z11,gecikme_olay_zamani_kafka_ustu_10dk,50,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,gerçek payload olay zamanı ile Kafka kayıt zamanı; watermark drop değildir
+2026-12-04T14:23:57+00:00,Z11,gecikme_olay_zamani_kafka_ustu_30dk,0,kayıt,1,7546 gerçek Kafka/Spark/S3 kaydı,gerçek payload olay zamanı ile Kafka kayıt zamanı; watermark drop değildir
+2026-12-04T14:23:57+00:00,Z11,mongo_gercek_urun_sorgu_p99_indekssiz,1.37,ms,1,7546 gerçek Kafka/Spark/S3 kaydı,Kafka akışında bulunan 421 ürün kimliği
+2026-12-04T14:23:57+00:00,Z11,mongo_gercek_urun_sorgu_p99_indeksli,1.13,ms,1,7546 gerçek Kafka/Spark/S3 kaydı,aynı 421 ürün kimliği; unique indeks geri kuruldu
+2026-12-04T14:27:06+00:00,Z11,watermark_2dk_cikti_disi_tekil_kayit,50,kayıt,1,7200 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay; çıktıda olmayan siparişler
+2026-12-04T14:28:26+00:00,Z11,watermark_10dk_cikti_disi_tekil_kayit,37,kayıt,1,7200 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay; çıktıda olmayan siparişler
+2026-12-04T14:29:49+00:00,Z11,watermark_30dk_cikti_disi_tekil_kayit,0,kayıt,1,7200 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay; çıktıda olmayan siparişler
+2026-12-04T17:30:43.0003147+03:00,Z11,watermark_2dk_cikti_disi_oran,0.6944,%,1,7200 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T17:30:43.0003147+03:00,Z11,watermark_10dk_cikti_disi_oran,0.5139,%,1,7200 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T17:30:43.0003147+03:00,Z11,watermark_30dk_cikti_disi_oran,0,%,1,7200 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
