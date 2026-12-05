@@ -9,7 +9,6 @@ p = argparse.ArgumentParser()
 p.add_argument("action", choices=["hazirla", "yaz", "dogrula"])
 p.add_argument("format", choices=["delta", "parquet"])
 a = p.parse_args()
-
 spark = SparkSession.builder.appName(f"bsm461-atomik-{a.action}-{a.format}").getOrCreate()
 spark.sparkContext.setLogLevel("ERROR")
 base = spark.read.parquet("s3a://islenmis/satis_parquet")
@@ -25,8 +24,5 @@ try:
     else:
         df = spark.read.format(a.format).load(path)
         print(f"SONUÇ: {a.format} satır={df.count()}", flush=True)
-except KeyboardInterrupt:
-    print(f"YAZIM KESİLDİ: {a.format} (Ctrl+C)", flush=True)
-    raise
 finally:
     spark.stop()

@@ -1,3 +1,7 @@
-HAZIR: parquet başlangıç=1000
-SONUÇ: delta satır=1000
-SONUÇ: parquet satır=1000
+﻿=== 1. HAZIRLA ===
+HAZIR: delta ba┼şlang─▒├ğ=1000
+HAZIR: parquet ba┼şlang─▒├ğ=1000
+=== 2. YAZ -> CALISIRKEN Ctrl+C (SIGINT) ILE KESILDI ===
+=== 3. DOGRULA ===
+SONU├ç: delta sat─▒r=1000
+SONU├ç: parquet sat─▒r=1000

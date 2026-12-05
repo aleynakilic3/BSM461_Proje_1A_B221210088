@@ -299,3 +299,111 @@ zaman_utc,bilesen,olcum,deger,birim,tekrar,veri,aciklama
 2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_s3_yazim_boslugu,37,sn,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
 2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_geciken_yigin_suresi,34.82,sn,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
 2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_bilerek_tekrar,4,kayıt,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-04T19:12:16,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-04T19:12:16,Z4,ham_json_dosya_sayisi,7,dosya,1,s3://ham/satis,
+2026-12-04T19:12:30,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satÄ±r,ham JSONL satÄ±r uzunluÄŸu + satÄ±r sonu
+2026-12-04T19:12:30,Z10,ham_satir_sayisi,3000000,satÄ±r,1,,
+2026-12-04T19:12:30,Z10,eksik_alan_siparis_id,492,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,bos_deger_siparis_id,505,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,eksik_alan_magaza_id,535,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,bos_deger_magaza_id,486,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,eksik_alan_urun_id,534,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,bos_deger_urun_id,500,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,eksik_alan_adet,474,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,bos_deger_adet,513,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,eksik_alan_birim_fiyat,489,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,bos_deger_birim_fiyat,481,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,eksik_alan_tur,518,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,bos_deger_tur,520,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,olay_zamani_bozuk,0,kayÄ±t,1,,
+2026-12-04T19:12:30,Z10,gecersiz_deger,0,kayÄ±t,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-04T19:12:39,Z10,tam_ayni_satir_tekrari,6017,satÄ±r,1,,Ã¼reticinin Ã§Ä±ktÄ±sÄ±ndaki 'iÃ§inde N tekrar' sayÄ±sÄ±yla karÅŸÄ±laÅŸtÄ±r
+2026-12-04T19:13:05,Z10,karantinaya_alinan,6047,kayÄ±t,1,s3a://islenmis/satis_karantina,
+2026-12-04T19:13:35,Z10,ayiklanan_tekrar_siparis_id,6010,kayÄ±t,1,,
+2026-12-04T19:13:35,Z10,temiz_tekil_kayit,2987943,kayÄ±t,1,,
+2026-12-04T19:13:43,Z2,parquet_yazma_suresi,7.87,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-04T19:13:44,Z2,parquet_snappy_boyut,53.28,MB,1,s3a://islenmis/satis_parquet,
+2026-12-04T19:13:44,Z2,parquet_json_orani,12.11,%,1,,Parquet / ham JSON
+2026-12-04T19:13:44,Z4,parquet_dosya_sayisi,57,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-04T19:13:44,Z4,parquet_ortalama_dosya,957.2,KB,1,s3a://islenmis/satis_parquet,
+2026-12-04T19:13:53,Z7,delta_surum0_yazma_suresi,8.15,sn,1,,2026-12-03 Ã¶ncesi
+2026-12-04T19:13:55,Z7,delta_surum1_ekleme_suresi,1.77,sn,1,,2026-12-03 eklendi
+2026-12-04T19:13:59,Z7,delta_surum0_satir,2605820,satÄ±r,1,,
+2026-12-04T19:13:59,Z7,delta_surum1_satir,2987943,satÄ±r,1,,fark = 382123 (2026-12-03)
+2026-12-04T19:14:03,Z5,sorgu_suresi_urun_ciro,2.06,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T19:14:05,Z5,sorgu_suresi_magaza_karsilastirma,1.71,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T19:14:07,Z5,sorgu_suresi_donem_sonu_stok,1.32,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T19:14:07,Z10,negatif_stoklu_urun,0,Ã¼rÃ¼n,1,,satÄ±ÅŸ > baÅŸlangÄ±Ã§+giriÅŸ+iade
+2026-12-04T19:14:07,Z5,toplu_is_toplam_suresi,111.9,sn,1,3000000 ham satÄ±r,
+2026-12-04T20:32:20,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-04T20:32:20,Z4,ham_json_dosya_sayisi,7,dosya,1,s3://ham/satis,
+2026-12-04T20:32:32,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satÄ±r,ham JSONL satÄ±r uzunluÄŸu + satÄ±r sonu
+2026-12-04T20:32:32,Z10,ham_satir_sayisi,3000000,satÄ±r,1,,
+2026-12-04T20:32:32,Z10,eksik_alan_siparis_id,492,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,bos_deger_siparis_id,505,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,eksik_alan_magaza_id,535,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,bos_deger_magaza_id,486,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,eksik_alan_urun_id,534,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,bos_deger_urun_id,500,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,eksik_alan_adet,474,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,bos_deger_adet,513,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,eksik_alan_birim_fiyat,489,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,bos_deger_birim_fiyat,481,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,eksik_alan_tur,518,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,bos_deger_tur,520,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,olay_zamani_bozuk,0,kayÄ±t,1,,
+2026-12-04T20:32:32,Z10,gecersiz_deger,0,kayÄ±t,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-04T20:32:39,Z10,tam_ayni_satir_tekrari,6017,satÄ±r,1,,Ã¼reticinin Ã§Ä±ktÄ±sÄ±ndaki 'iÃ§inde N tekrar' sayÄ±sÄ±yla karÅŸÄ±laÅŸtÄ±r
+2026-12-04T20:33:03,Z10,karantinaya_alinan,6047,kayÄ±t,1,s3a://islenmis/satis_karantina,
+2026-12-04T20:33:37,Z10,ayiklanan_tekrar_siparis_id,6010,kayÄ±t,1,,
+2026-12-04T20:33:37,Z10,temiz_tekil_kayit,2987943,kayÄ±t,1,,
+2026-12-04T20:33:45,Z2,parquet_yazma_suresi,8.13,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-04T20:33:46,Z2,parquet_snappy_boyut,53.28,MB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:33:46,Z2,parquet_json_orani,12.11,%,1,,Parquet / ham JSON
+2026-12-04T20:33:46,Z4,parquet_dosya_sayisi,57,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:33:46,Z4,parquet_ortalama_dosya,957.2,KB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:33:55,Z7,delta_surum0_yazma_suresi,8.36,sn,1,,2026-12-03 Ã¶ncesi
+2026-12-04T20:33:57,Z7,delta_surum1_ekleme_suresi,2.82,sn,1,,2026-12-03 eklendi
+2026-12-04T20:34:02,Z7,delta_surum0_satir,2605820,satÄ±r,1,,
+2026-12-04T20:34:02,Z7,delta_surum1_satir,2987943,satÄ±r,1,,fark = 382123 (2026-12-03)
+2026-12-04T20:34:04,Z5,sorgu_suresi_urun_ciro,1.69,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T20:34:07,Z5,sorgu_suresi_magaza_karsilastirma,1.4,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T20:34:09,Z5,sorgu_suresi_donem_sonu_stok,1.44,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T20:34:09,Z10,negatif_stoklu_urun,0,Ã¼rÃ¼n,1,,satÄ±ÅŸ > baÅŸlangÄ±Ã§+giriÅŸ+iade
+2026-12-04T20:34:09,Z5,toplu_is_toplam_suresi,110.0,sn,1,3000000 ham satÄ±r,
+2026-12-04T20:34:44,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-04T20:34:44,Z4,ham_json_dosya_sayisi,7,dosya,1,s3://ham/satis,
+2026-12-04T20:34:56,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satÄ±r,ham JSONL satÄ±r uzunluÄŸu + satÄ±r sonu
+2026-12-04T20:34:56,Z10,ham_satir_sayisi,3000000,satÄ±r,1,,
+2026-12-04T20:34:56,Z10,eksik_alan_siparis_id,492,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,bos_deger_siparis_id,505,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,eksik_alan_magaza_id,535,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,bos_deger_magaza_id,486,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,eksik_alan_urun_id,534,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,bos_deger_urun_id,500,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,eksik_alan_adet,474,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,bos_deger_adet,513,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,eksik_alan_birim_fiyat,489,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,bos_deger_birim_fiyat,481,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,eksik_alan_tur,518,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,bos_deger_tur,520,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,olay_zamani_bozuk,0,kayÄ±t,1,,
+2026-12-04T20:34:56,Z10,gecersiz_deger,0,kayÄ±t,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-04T20:35:03,Z10,tam_ayni_satir_tekrari,6017,satÄ±r,1,,Ã¼reticinin Ã§Ä±ktÄ±sÄ±ndaki 'iÃ§inde N tekrar' sayÄ±sÄ±yla karÅŸÄ±laÅŸtÄ±r
+2026-12-04T20:35:27,Z10,karantinaya_alinan,6047,kayÄ±t,1,s3a://islenmis/satis_karantina,
+2026-12-04T20:35:58,Z10,ayiklanan_tekrar_siparis_id,6010,kayÄ±t,1,,
+2026-12-04T20:35:58,Z10,temiz_tekil_kayit,2987943,kayÄ±t,1,,
+2026-12-04T20:36:06,Z2,parquet_yazma_suresi,8.72,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-04T20:36:08,Z2,parquet_snappy_boyut,53.28,MB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:36:08,Z2,parquet_json_orani,12.11,%,1,,Parquet / ham JSON
+2026-12-04T20:36:08,Z4,parquet_dosya_sayisi,57,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:36:08,Z4,parquet_ortalama_dosya,957.2,KB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:36:15,Z7,delta_surum0_yazma_suresi,6.89,sn,1,,2026-12-03 Ã¶ncesi
+2026-12-04T20:36:18,Z7,delta_surum1_ekleme_suresi,2.88,sn,1,,2026-12-03 eklendi
+2026-12-04T20:36:22,Z7,delta_surum0_satir,2605820,satÄ±r,1,,
+2026-12-04T20:36:22,Z7,delta_surum1_satir,2987943,satÄ±r,1,,fark = 382123 (2026-12-03)
+2026-12-04T20:36:25,Z5,sorgu_suresi_urun_ciro,1.7,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T20:36:28,Z5,sorgu_suresi_magaza_karsilastirma,1.55,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T20:36:30,Z5,sorgu_suresi_donem_sonu_stok,2.09,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
+2026-12-04T20:36:31,Z10,negatif_stoklu_urun,0,Ã¼rÃ¼n,1,,satÄ±ÅŸ > baÅŸlangÄ±Ã§+giriÅŸ+iade
+2026-12-04T20:36:31,Z5,toplu_is_toplam_suresi,107.3,sn,1,3000000 ham satÄ±r,

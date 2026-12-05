@@ -1,0 +1,6 @@
+﻿=== Z8 AKIS YENIDEN BASLATMA VE TESLIM GARANTISI DENEYI ===
+Kafka toplam mesaj: 4509
+Kafka gecerli olay: 4501 (tekil siparis_id: 4492)
+S3 yazilan satir: 4492 (tekil siparis_id: 4492)
+Kayip olay sayisi: 0
+Iki kez sayilan (tekrar) olay: 0
