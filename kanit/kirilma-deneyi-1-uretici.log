@@ -1,0 +1,22 @@
+12:47:23.351 → Kafka 'z11-satis-kesinti-tekrar-20261205-124648' · acks=all · idempotent=açık
+12:47:23.403 → Kafka 'z11-satis-kesinti-tekrar-20261205-124648' konusuna saniyede ~30 olay · geç oranı 0.01 (en fazla 30 dk) · Ctrl+C ile dur
+12:47:23.457 %4|1796474843.298|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:29092/1: Broker: Coordinator load in progress: retrying
+12:47:33.376   300 olay gönderildi
+12:47:43.381   600 olay gönderildi
+12:47:53.408   900 olay gönderildi
+12:47:53.471 %4|1796474873.369|METADATAUPDATE|rdkafka#producer-1| [thrd:main]: Partition z11-satis-kesinti-tekrar-20261205-124648(8faltYAtQueMRRvHuEslhQ)[1]: new leader-1 not found in cache
+12:47:53.556 %4|1796474873.369|METADATAUPDATE|rdkafka#producer-1| [thrd:main]: Partition z11-satis-kesinti-tekrar-20261205-124648(8faltYAtQueMRRvHuEslhQ)[2]: new leader-1 not found in cache
+12:47:53.607 %4|1796474873.370|METADATAUPDATE|rdkafka#producer-1| [thrd:main]: Partition z11-satis-kesinti-tekrar-20261205-124648(8faltYAtQueMRRvHuEslhQ)[3]: new leader-1 not found in cache
+12:47:53.657 %4|1796474873.372|METADATAUPDATE|rdkafka#producer-1| [thrd:main]: Partition z11-satis-kesinti-tekrar-20261205-124648(8faltYAtQueMRRvHuEslhQ)[0]: new leader-1 not found in cache
+12:47:53.709 %6|1796474873.424|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Disconnected (after 30133ms in state UP)
+12:47:53.757 %3|1796474873.690|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 1ms in state CONNECT)
+12:47:54.226 %3|1796474874.153|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+12:48:02.136 %3|1796474882.067|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7137ms in state CONNECT)
+12:48:03.410   1.200 olay gönderildi
+12:48:12.011 %3|1796474891.940|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 1ms in state CONNECT)
+12:48:13.431   1.500 olay gönderildi
+12:48:23.480   1.800 olay gönderildi
+12:48:24.380 %3|1796474904.310|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 0ms in state CONNECT, 25 identical error(s) suppressed)
+12:48:33.506   2.100 olay gönderildi
+12:48:43.495   2.400 olay gönderildi
+12:48:52.525 ✓ toplam 2.700 olay

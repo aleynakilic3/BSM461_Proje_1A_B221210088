@@ -1,0 +1,12 @@
+Kafka konusu: satislar
+  bölüm 0: ofset 404..493 (89 mesaj)
+  bölüm 1: ofset 580..702 (122 mesaj)
+  bölüm 2: ofset 360..444 (84 mesaj)
+  bölüm 3: ofset 1060..1265 (205 mesaj)
+Kafka toplam mesaj                     : 500
+Geçerlilik süzgecinden geçen mesaj      : 500
+Kafka tekil geçerli siparis_id          : 500
+S3 akış çıktısı satır                   : 500
+S3 tekil (olay_zamani, siparis_id)      : 500
+S3'te olup Kafka'da olmayan siparis_id  : 0
+Kafka'da olup S3'te olmayan siparis_id  : 0

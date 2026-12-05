@@ -1,0 +1,6 @@
+12:51:13.967 konu z11-satis-kesinti-tekrar-20261205-124648: bölüm ofset aralıkları [(0, 453), (0, 646), (0, 402), (0, 1203)]
+12:51:14.012 üreticinin bildirdiği gönderilen olay (tekrarlar hariç): 2700
+12:51:14.057 Kafka'daki mesaj (ofset aralıklarının toplamı, tekrarlar dahil): 2704
+12:51:14.102 S3 Parquet satır: 2704 · tekil (bölüm, ofset): 2704
+12:51:14.146 Kafka − S3 farkı: 0 · S3'te aynı ofsetin tekrarı: 0
+12:51:14.222 gönderilen − Kafka farkı: -4 (negatifse fark üreticinin bilerek gönderdiği tekrarlardır)

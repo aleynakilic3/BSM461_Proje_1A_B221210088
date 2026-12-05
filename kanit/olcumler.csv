@@ -148,3 +148,154 @@ zaman_utc,bilesen,olcum,deger,birim,tekrar,veri,aciklama
 2026-12-04T17:30:43.0003147+03:00,Z11,watermark_2dk_cikti_disi_oran,0.6944,%,1,7200 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
 2026-12-04T17:30:43.0003147+03:00,Z11,watermark_10dk_cikti_disi_oran,0.5139,%,1,7200 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
 2026-12-04T17:30:43.0003147+03:00,Z11,watermark_30dk_cikti_disi_oran,0,%,1,7200 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T19:54:11,Z5,perf_join_broadcast_ortalama,1.37,sn,3,"toplu soru 1, AQE kapalı",süreler: 1.45; 1.40; 1.26
+2026-12-04T19:54:11,Z5,perf_join_sortmerge_ortalama,1.32,sn,3,"toplu soru 1, AQE kapalı",süreler: 1.50; 1.39; 1.06
+2026-12-04T19:54:26,Z5,perf_bolum_8bolum_ortalama,1.07,sn,3,"toplu soru 1, AQE kapalı",süreler: 1.09; 0.98; 1.14
+2026-12-04T19:54:26,Z5,perf_bolum_200bolum_ortalama,2.38,sn,3,"toplu soru 1, AQE kapalı",süreler: 2.40; 2.59; 2.16
+2026-12-04T20:27:32,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-04T20:27:32,Z4,ham_json_dosya_sayisi,14,dosya,1,s3://ham/satis,
+2026-12-04T20:27:46,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satır,ham JSONL satır uzunluğu + satır sonu
+2026-12-04T20:27:46,Z10,ham_satir_sayisi,3000000,satır,1,,
+2026-12-04T20:27:46,Z10,eksik_alan_siparis_id,492,kayıt,1,,
+2026-12-04T20:27:46,Z10,bos_deger_siparis_id,505,kayıt,1,,
+2026-12-04T20:27:46,Z10,eksik_alan_magaza_id,535,kayıt,1,,
+2026-12-04T20:27:46,Z10,bos_deger_magaza_id,486,kayıt,1,,
+2026-12-04T20:27:46,Z10,eksik_alan_urun_id,534,kayıt,1,,
+2026-12-04T20:27:46,Z10,bos_deger_urun_id,500,kayıt,1,,
+2026-12-04T20:27:46,Z10,eksik_alan_adet,474,kayıt,1,,
+2026-12-04T20:27:46,Z10,bos_deger_adet,513,kayıt,1,,
+2026-12-04T20:27:46,Z10,eksik_alan_birim_fiyat,489,kayıt,1,,
+2026-12-04T20:27:47,Z10,bos_deger_birim_fiyat,481,kayıt,1,,
+2026-12-04T20:27:47,Z10,eksik_alan_tur,518,kayıt,1,,
+2026-12-04T20:27:47,Z10,bos_deger_tur,520,kayıt,1,,
+2026-12-04T20:27:47,Z10,olay_zamani_bozuk,0,kayıt,1,,
+2026-12-04T20:27:47,Z10,gecersiz_deger,0,kayıt,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-04T20:27:54,Z10,tam_ayni_satir_tekrari,6017,satır,1,,üreticinin çıktısındaki 'içinde N tekrar' sayısıyla karşılaştır
+2026-12-04T20:28:19,Z10,karantinaya_alinan,6047,kayıt,1,s3a://islenmis/satis_karantina,
+2026-12-04T20:28:54,Z10,ayiklanan_tekrar_siparis_id,6010,kayıt,1,,
+2026-12-04T20:28:54,Z10,temiz_tekil_kayit,2987943,kayıt,1,,
+2026-12-04T20:29:13,Z2,parquet_yazma_suresi,18.92,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-04T20:29:16,Z2,parquet_snappy_boyut,53.61,MB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:29:16,Z2,parquet_json_orani,12.19,%,1,,Parquet / ham JSON
+2026-12-04T20:29:16,Z4,parquet_dosya_sayisi,113,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:29:16,Z4,parquet_ortalama_dosya,485.8,KB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:29:30,Z7,delta_surum0_yazma_suresi,13.43,sn,1,,2026-12-01 öncesi
+2026-12-04T20:29:35,Z7,delta_surum1_ekleme_suresi,5.08,sn,1,,2026-12-01 eklendi
+2026-12-04T20:29:41,Z7,delta_surum0_satir,2814259,satır,1,,
+2026-12-04T20:29:41,Z7,delta_surum1_satir,2987943,satır,1,,fark = 173684 (2026-12-01)
+2026-12-04T20:29:46,Z5,sorgu_suresi_urun_ciro,3.09,sn,1,delta güncel sürüm,
+2026-12-04T20:29:51,Z5,sorgu_suresi_magaza_karsilastirma,3.15,sn,1,delta güncel sürüm,
+2026-12-04T20:29:54,Z5,sorgu_suresi_donem_sonu_stok,2.5,sn,1,delta güncel sürüm,
+2026-12-04T20:29:55,Z10,negatif_stoklu_urun,0,ürün,1,,satış > başlangıç+giriş+iade
+2026-12-04T20:29:55,Z5,toplu_is_toplam_suresi,144.6,sn,1,3000000 ham satır,
+2026-12-04T20:31:52,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-04T20:31:52,Z4,ham_json_dosya_sayisi,14,dosya,1,s3://ham/satis,
+2026-12-04T20:32:07,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satır,ham JSONL satır uzunluğu + satır sonu
+2026-12-04T20:32:07,Z10,ham_satir_sayisi,3000000,satır,1,,
+2026-12-04T20:32:07,Z10,eksik_alan_siparis_id,492,kayıt,1,,
+2026-12-04T20:32:07,Z10,bos_deger_siparis_id,505,kayıt,1,,
+2026-12-04T20:32:07,Z10,eksik_alan_magaza_id,535,kayıt,1,,
+2026-12-04T20:32:07,Z10,bos_deger_magaza_id,486,kayıt,1,,
+2026-12-04T20:32:07,Z10,eksik_alan_urun_id,534,kayıt,1,,
+2026-12-04T20:32:07,Z10,bos_deger_urun_id,500,kayıt,1,,
+2026-12-04T20:32:07,Z10,eksik_alan_adet,474,kayıt,1,,
+2026-12-04T20:32:07,Z10,bos_deger_adet,513,kayıt,1,,
+2026-12-04T20:32:07,Z10,eksik_alan_birim_fiyat,489,kayıt,1,,
+2026-12-04T20:32:07,Z10,bos_deger_birim_fiyat,481,kayıt,1,,
+2026-12-04T20:32:07,Z10,eksik_alan_tur,518,kayıt,1,,
+2026-12-04T20:32:07,Z10,bos_deger_tur,520,kayıt,1,,
+2026-12-04T20:32:07,Z10,olay_zamani_bozuk,0,kayıt,1,,
+2026-12-04T20:32:07,Z10,gecersiz_deger,0,kayıt,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-04T20:32:15,Z10,tam_ayni_satir_tekrari,6017,satır,1,,üreticinin çıktısındaki 'içinde N tekrar' sayısıyla karşılaştır
+2026-12-04T20:32:39,Z10,karantinaya_alinan,6047,kayıt,1,s3a://islenmis/satis_karantina,
+2026-12-04T20:33:20,Z10,ayiklanan_tekrar_siparis_id,6010,kayıt,1,,
+2026-12-04T20:33:20,Z10,temiz_tekil_kayit,2987943,kayıt,1,,
+2026-12-04T20:33:40,Z2,parquet_yazma_suresi,19.3,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-04T20:33:43,Z2,parquet_snappy_boyut,53.61,MB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:33:43,Z2,parquet_json_orani,12.19,%,1,,Parquet / ham JSON
+2026-12-04T20:33:43,Z4,parquet_dosya_sayisi,113,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:33:43,Z4,parquet_ortalama_dosya,485.8,KB,1,s3a://islenmis/satis_parquet,
+2026-12-04T20:33:57,Z7,delta_surum0_yazma_suresi,12.61,sn,1,,2026-12-01 öncesi
+2026-12-04T20:34:00,Z7,delta_surum1_ekleme_suresi,2.73,sn,1,,2026-12-01 eklendi
+2026-12-04T20:34:06,Z7,delta_surum0_satir,2814259,satır,1,,
+2026-12-04T20:34:06,Z7,delta_surum1_satir,2987943,satır,1,,fark = 173684 (2026-12-01)
+2026-12-04T20:34:11,Z5,sorgu_suresi_urun_ciro,3.15,sn,1,delta güncel sürüm,
+2026-12-04T20:34:15,Z5,sorgu_suresi_magaza_karsilastirma,2.01,sn,1,delta güncel sürüm,
+2026-12-04T20:34:18,Z5,sorgu_suresi_donem_sonu_stok,2.6,sn,1,delta güncel sürüm,
+2026-12-04T20:34:19,Z10,negatif_stoklu_urun,0,ürün,1,,satış > başlangıç+giriş+iade
+2026-12-04T20:34:19,Z5,toplu_is_toplam_suresi,148.7,sn,1,3000000 ham satır,
+2026-12-04T20:42:12+00:00,Z11,watermark_10dk_cikti_disi_tekil_kayit,841,kayıt,1,5999 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay
+2026-12-04T20:42:12+00:00,Z11,watermark_10dk_cikti_disi_oran,14.019,%,1,5999 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T20:43:15+00:00,Z11,watermark_30dk_cikti_disi_tekil_kayit,0,kayıt,1,5999 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay
+2026-12-04T20:43:15+00:00,Z11,watermark_30dk_cikti_disi_oran,0.0,%,1,5999 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T21:12:15+00:00,Z11,watermark_10dk_cikti_disi_tekil_kayit,841,kayıt,1,5999 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay
+2026-12-04T21:12:15+00:00,Z11,watermark_10dk_cikti_disi_oran,14.019,%,1,5999 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T21:13:20+00:00,Z11,watermark_30dk_cikti_disi_tekil_kayit,0,kayıt,1,5999 gerçek Kafka olayı,Spark withWatermark + dropDuplicates replay
+2026-12-04T21:13:20+00:00,Z11,watermark_30dk_cikti_disi_oran,0.0,%,1,5999 gerçek Kafka olayı,çıktıda olmayan tekil sipariş / gerçek tekil girdi
+2026-12-04T21:31:34,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-04T21:31:34,Z4,ham_json_dosya_sayisi,14,dosya,1,s3://ham/satis,
+2026-12-04T21:31:55,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satır,ham JSONL satır uzunluğu + satır sonu
+2026-12-04T21:31:55,Z10,ham_satir_sayisi,3000000,satır,1,,
+2026-12-04T21:31:55,Z10,eksik_alan_siparis_id,492,kayıt,1,,
+2026-12-04T21:31:55,Z10,bos_deger_siparis_id,505,kayıt,1,,
+2026-12-04T21:31:55,Z10,eksik_alan_magaza_id,535,kayıt,1,,
+2026-12-04T21:31:55,Z10,bos_deger_magaza_id,486,kayıt,1,,
+2026-12-04T21:31:55,Z10,eksik_alan_urun_id,534,kayıt,1,,
+2026-12-04T21:31:55,Z10,bos_deger_urun_id,500,kayıt,1,,
+2026-12-04T21:31:55,Z10,eksik_alan_adet,474,kayıt,1,,
+2026-12-04T21:31:55,Z10,bos_deger_adet,513,kayıt,1,,
+2026-12-04T21:31:55,Z10,eksik_alan_birim_fiyat,489,kayıt,1,,
+2026-12-04T21:31:55,Z10,bos_deger_birim_fiyat,481,kayıt,1,,
+2026-12-04T21:31:55,Z10,eksik_alan_tur,518,kayıt,1,,
+2026-12-04T21:31:55,Z10,bos_deger_tur,520,kayıt,1,,
+2026-12-04T21:31:55,Z10,olay_zamani_bozuk,0,kayıt,1,,
+2026-12-04T21:31:55,Z10,gecersiz_deger,0,kayıt,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-04T21:32:05,Z10,tam_ayni_satir_tekrari,6017,satır,1,,üreticinin çıktısındaki 'içinde N tekrar' sayısıyla karşılaştır
+2026-12-04T21:32:31,Z10,karantinaya_alinan,6047,kayıt,1,s3a://islenmis/satis_karantina,
+2026-12-04T21:33:07,Z10,ayiklanan_tekrar_siparis_id,6010,kayıt,1,,
+2026-12-04T21:33:07,Z10,temiz_tekil_kayit,2987943,kayıt,1,,
+2026-12-04T21:33:25,Z2,parquet_yazma_suresi,18.04,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-04T21:33:28,Z2,parquet_snappy_boyut,53.61,MB,1,s3a://islenmis/satis_parquet,
+2026-12-04T21:33:28,Z2,parquet_json_orani,12.19,%,1,,Parquet / ham JSON
+2026-12-04T21:33:28,Z4,parquet_dosya_sayisi,113,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-04T21:33:28,Z4,parquet_ortalama_dosya,485.8,KB,1,s3a://islenmis/satis_parquet,
+2026-12-04T21:33:42,Z7,delta_surum0_yazma_suresi,13.04,sn,1,,2026-12-01 öncesi
+2026-12-04T21:33:46,Z7,delta_surum1_ekleme_suresi,4.33,sn,1,,2026-12-01 eklendi
+2026-12-04T21:33:53,Z7,delta_surum0_satir,2814259,satır,1,,
+2026-12-04T21:33:53,Z7,delta_surum1_satir,2987943,satır,1,,fark = 173684 (2026-12-01)
+2026-12-04T21:33:59,Z5,sorgu_suresi_urun_ciro,3.8,sn,1,delta güncel sürüm,
+2026-12-04T21:34:06,Z5,sorgu_suresi_magaza_karsilastirma,3.56,sn,1,delta güncel sürüm,
+2026-12-04T21:34:09,Z5,sorgu_suresi_donem_sonu_stok,3.23,sn,1,delta güncel sürüm,
+2026-12-04T21:34:10,Z10,negatif_stoklu_urun,0,ürün,1,,satış > başlangıç+giriş+iade
+2026-12-04T21:34:10,Z5,toplu_is_toplam_suresi,158.2,sn,1,3000000 ham satır,
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p50_tekrar1,0.697,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p95_tekrar1,0.912,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p99_tekrar1,1.231,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p50_tekrar2,0.692,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p95_tekrar2,0.906,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p99_tekrar2,1.09,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p50_tekrar3,0.689,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p95_tekrar3,0.84,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_urun_nokta_p99_tekrar3,1.11,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p50_tekrar1,0.667,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p95_tekrar1,0.873,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p99_tekrar1,1.113,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p50_tekrar2,0.679,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p95_tekrar2,0.921,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p99_tekrar2,1.17,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p50_tekrar3,0.675,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p95_tekrar3,0.855,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-04T21:47:20+00:00,Z6,mongo_magaza_nokta_p99_tekrar3,1.059,ms,1,1000 sorgu,"servis_olc.py; araclar kapsayıcısından, ısınma sonrası"
+2026-12-05T00:00:00+00:00,Z5,gorev_suresi_medyan_temizleme_map,27352,ms,1,"aşama 0, 17 görev",spark-ui-gorev-dagilimi.txt; maks/medyan 1.08
+2026-12-05T00:00:00+00:00,Z5,gorev_suresi_maks_temizleme_map,29665,ms,1,"aşama 0, 17 görev",
+2026-12-05T00:00:00+00:00,Z5,gorev_suresi_medyan_temizleme_reduce,3080,ms,1,"aşama 2, 8 görev",shuffle okuma 91.5 MiB; maks/medyan 1.01
+2026-12-05T00:00:00+00:00,Z5,urun_id_toplulastirma_shuffle_yazma,0.1,MiB,1,"aşama 7, 16 görev",kısmi toplama sonrası
+2026-12-05T00:00:00+00:00,Z8,restart_kafka_mesaj,500,kayıt,1,satislar konusu,restart-mutabakat.txt
+2026-12-05T00:00:00+00:00,Z8,restart_s3_satir,500,kayıt,1,s3://islenmis/akis/satis_olaylar,"eksik 0, fazla 0"
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_uretici_gonderilen,2700,olay,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_kafka_mesaj,2704,kayıt,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_s3_satir,2704,kayıt,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_kafka_s3_farki,0,kayıt,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_s3_yazim_boslugu,37,sn,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_geciken_yigin_suresi,34.82,sn,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
+2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_bilerek_tekrar,4,kayıt,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması

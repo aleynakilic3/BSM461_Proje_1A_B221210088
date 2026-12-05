@@ -1,0 +1,3 @@
+HAZIR: parquet başlangıç=1000
+SONUÇ: delta satır=1000
+SONUÇ: parquet satır=1000

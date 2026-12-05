@@ -1,0 +1,13 @@
+ONCE mağaza 15: {'magaza_id': 15, 'sehir': 'Antalya', 'metrekare': 1413, 'satis_adet': 863338.0, 'iade_adet': 38253.0, 'net_ciro': 901979378.85}
+✅ MongoDB'ye yazıldı: 500 ürün, 20 mağaza.
+
+📊 Z6 MongoDB Servis Sorgusu Gecikme Ölçümü (1.000 Nokta Sorgu):
+   - p50 (Medyan) : 0.678 ms
+   - p95          : 0.903 ms
+   - p99          : 1.036 ms  (Hedef: <= 50.000 ms)
+   - Maksimum     : 1.623 ms
+
+Örnek MongoDB Kaydı (urun_id=1):
+   {'urun_id': 1, 'kategori': 'gıda', 'marka': 'marka-32', 'birim_maliyet': 109.64, 'baslangic_stok': 87, 'giris': 5044110.0, 'iade': 92397.0, 'satis': 2072452.0, 'guncel_stok': 3064142.0, 'toplam_ciro': 334638824.44}
+SONRA mağaza 15: {'magaza_id': 15, 'sehir': 'Antalya', 'metrekare': 1413, 'satis_adet': 863338.0, 'iade_adet': 38253.0, 'net_ciro': 862294105.42}
+belge: 500 20 · indeksler: ['_id_', 'urun_id_1'] ['_id_', 'magaza_id_1']

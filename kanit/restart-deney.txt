@@ -1,0 +1,1 @@
+S3 Akis Toplam Satir: 500 | Tekil (olay_zamani, siparis_id): 500 | Tekrar: 0

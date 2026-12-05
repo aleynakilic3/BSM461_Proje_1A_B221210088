@@ -36,7 +36,7 @@ plt.close()
 # 2. Grafik: Watermark Süresine Göre Veri Kaybı ve SLA Sınırı (Z8 & Z11)
 fig, ax = plt.subplots(figsize=(7, 4))
 wm_etiketler = ["2 Dakika", "10 Dakika", "30 Dakika (Seçilen)"]
-kayip_oranlari = [0.79, 0.51, 0.00]
+kayip_oranlari = [0.69, 0.51, 0.00]  # ölçüm: kanit/olcumler.csv watermark_*_cikti_disi_oran
 wm_renkler = ["#c62828", "#ef6c00", "#2e7d32"]
 bars = ax.bar(wm_etiketler, kayip_oranlari, color=wm_renkler, width=0.45)
 ax.axhline(0.10, color="#111111", linestyle="--", linewidth=1.5, label="Senaryo Kartı Kayıp Sınırı (%0.10)")
@@ -56,7 +56,7 @@ magaza_df = con.execute("""
         CAST(m.magaza_id AS VARCHAR) || ' (' || m.sehir || ')' AS magaza_etiket,
         ROUND(SUM(CASE WHEN p.tur = 'satis' THEN p.adet * p.birim_fiyat
                        WHEN p.tur = 'iade' THEN -p.adet * p.birim_fiyat ELSE 0 END) / 1e6, 2) AS net_ciro_milyon
-    FROM read_parquet('s3://islenmis/satis_parquet_snappy/tarih=*/*.parquet') p
+    FROM read_parquet('s3://islenmis/satis_parquet/tarih=*/*.parquet') p
     JOIN 's3://ham/boyut/satis/magazalar.csv' m ON p.magaza_id = m.magaza_id
     GROUP BY m.magaza_id, m.sehir
     ORDER BY net_ciro_milyon DESC
@@ -77,7 +77,7 @@ plt.close()
 # 4. Grafik: Ürün Bazında Anahtar Çarpıklığı / Skew (İlk 10 Ürün - Z3)
 skew_df = con.execute("""
     SELECT 'Ürün ' || CAST(urun_id AS VARCHAR) AS urun_etiket, COUNT(*) AS kayit_sayisi
-    FROM read_parquet('s3://islenmis/satis_parquet_snappy/tarih=*/*.parquet')
+    FROM read_parquet('s3://islenmis/satis_parquet/tarih=*/*.parquet')
     GROUP BY urun_id
     ORDER BY kayit_sayisi DESC
     LIMIT 10

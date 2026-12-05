@@ -1,0 +1,24 @@
+12:46:48.729 [DENEY] Yeniden çalıştırma başladı (UTC). grup=B221210088 konu=z11-satis-kesinti-tekrar-20261205-124648 hız=30 olay/s süre=90 sn kesinti=12 sn
+12:46:48.814 [DENEY] Not: Bu, 2026-12-04 tarihli Deney 1'in aynı düzenekle tekrarıdır; o çalıştırmanın süreç çıktıları kaydedilmemişti.
+12:46:52.793 Created topic z11-satis-kesinti-tekrar-20261205-124648.
+12:46:52.914 [DENEY] Akış işi başlatılıyor: is/h11_hat_kirilma_akis.py (Kafka → Spark Structured Streaming → S3 Parquet, checkpoint S3'te); Kafka istemci günlüğü WARN (is/log4j2-kafka-warn.properties)
+12:47:12.109 [DENEY] Akış işi hazır (STREAM_BASLADI görüldü)
+12:47:22.244 [DENEY] Üretici başlatılıyor: uretici.py --grup B221210088 --sablon satis --hiz 30 --sure 90 --konu z11-satis-kesinti-tekrar-20261205-124648
+12:47:52.444 [DENEY] KESİNTİ: docker compose stop kafka
+12:47:53.372  Container bsm461-kafka Stopping 
+12:47:55.092  Container bsm461-kafka Stopped 
+12:47:55.343 [DENEY] Kafka durdu; 12 sn bekleniyor
+12:48:07.496 [DENEY] GERİ DÖNÜŞ: docker compose start kafka
+12:48:08.279  Container bsm461-kafka Starting 
+12:48:08.742  Container bsm461-kafka Started 
+12:48:35.787 [DENEY] Kafka sağlık durumu: healthy
+12:48:52.779 [DENEY] Üretici bitti
+12:51:12.274 [DENEY] Akış işi bitti (run-saniye doldu)
+12:51:12.354 [DENEY] Mutabakat: Kafka ofsetleri ↔ S3 Parquet ↔ üreticinin 'gönderilen' sayısı
+12:51:13.967 konu z11-satis-kesinti-tekrar-20261205-124648: bölüm ofset aralıkları [(0, 453), (0, 646), (0, 402), (0, 1203)]
+12:51:14.012 üreticinin bildirdiği gönderilen olay (tekrarlar hariç): 2700
+12:51:14.057 Kafka'daki mesaj (ofset aralıklarının toplamı, tekrarlar dahil): 2704
+12:51:14.102 S3 Parquet satır: 2704 · tekil (bölüm, ofset): 2704
+12:51:14.146 Kafka − S3 farkı: 0 · S3'te aynı ofsetin tekrarı: 0
+12:51:14.222 gönderilen − Kafka farkı: -4 (negatifse fark üreticinin bilerek gönderdiği tekrarlardır)
+12:51:14.305 [DENEY] Deney bitti

@@ -1,0 +1,110 @@
+12:36:33 ERROR Inbox: Ignoring error
+java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.lang.Thread.run(Thread.java:840) [?:?]
+12:36:33 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56) ~[spark-common-utils_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:80) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:642) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1223) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:295) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23) [scala-library-2.12.18.jar:?]
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) [?:?]
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) [?:?]
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.lang.Thread.run(Thread.java:840) [?:?]
+Caused by: java.lang.NullPointerException: Cannot invoke "org.apache.spark.storage.BlockManagerId.executorId()" because "idWithoutTopologyInfo" is null
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:677) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	... 3 more
+12:36:48 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-94092f83-eaec-4b76-bc77-83ae2b3ba14e. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+12:36:48 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+12:36:49 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-31b4b351-b9d5-4808-a1f4-7605c8052010. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+12:36:49 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++------------------------------------------+---------+------------+----------------+
+|window                                    |magaza_id|islem_sayisi|net_pencere_ciro|
++------------------------------------------+---------+------------+----------------+
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|11       |16          |50413.11        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|6        |18          |46003.56        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|5        |28          |80727.45        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|12       |37          |144989.99       |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|10       |22          |87837.55        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|17       |13          |24595.92        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|18       |18          |49775.82        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|16       |12          |33817.02        |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|7        |31          |109006.26       |
+|{2026-12-04 20:50:00, 2026-12-04 21:00:00}|13       |17          |34711.67        |
++------------------------------------------+---------+------------+----------------+
+only showing top 10 rows
+
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------+----------------------+--------------+----------+
+|urun_id|akis_kumulatif_degisim|baslangic_stok|anlik_stok|
++-------+----------------------+--------------+----------+
+|52     |-13                   |54            |41        |
+|13     |-10                   |51            |41        |
+|26     |-9                    |52            |43        |
+|199    |-4                    |53            |49        |
+|39     |-2                    |53            |51        |
+|78     |-4                    |56            |52        |
+|65     |-2                    |55            |53        |
+|117    |-6                    |59            |53        |
+|91     |-2                    |57            |55        |
+|48     |-10                   |66            |56        |
++-------+----------------------+--------------+----------+
+only showing top 10 rows
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++------+---------+------------+----------------+
+|window|magaza_id|islem_sayisi|net_pencere_ciro|
++------+---------+------------+----------------+
++------+---------+------------+----------------+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++-------+----------------------+--------------+----------+
+|urun_id|akis_kumulatif_degisim|baslangic_stok|anlik_stok|
++-------+----------------------+--------------+----------+
+|52     |-13                   |54            |41        |
+|13     |-10                   |51            |41        |
+|26     |-9                    |52            |43        |
+|199    |-4                    |53            |49        |
+|39     |-2                    |53            |51        |
+|78     |-4                    |56            |52        |
+|65     |-2                    |55            |53        |
+|117    |-6                    |59            |53        |
+|91     |-2                    |57            |55        |
+|48     |-10                   |66            |56        |
++-------+----------------------+--------------+----------+
+only showing top 10 rows
+

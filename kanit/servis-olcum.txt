@@ -1,0 +1,9 @@
+MongoDB mongodb://mongo:27017 · bsm461_satis · 1000 sorgu x 3 tekrar, ısınma sonrası
+urun_ozet belge: 500 · magaza_ozet belge: 20
+urun_ozet indeksleri: ['_id_', 'urun_id_1']
+urun_ozet nokta sorgusu (urun_id) · tekrar 1: p50=0.697 ms  p95=0.912 ms  p99=1.231 ms  maks=2.191 ms
+urun_ozet nokta sorgusu (urun_id) · tekrar 2: p50=0.692 ms  p95=0.906 ms  p99=1.090 ms  maks=1.555 ms
+urun_ozet nokta sorgusu (urun_id) · tekrar 3: p50=0.689 ms  p95=0.840 ms  p99=1.110 ms  maks=6.349 ms
+magaza_ozet nokta sorgusu (magaza_id) · tekrar 1: p50=0.667 ms  p95=0.873 ms  p99=1.113 ms  maks=1.327 ms
+magaza_ozet nokta sorgusu (magaza_id) · tekrar 2: p50=0.679 ms  p95=0.921 ms  p99=1.170 ms  maks=6.662 ms
+magaza_ozet nokta sorgusu (magaza_id) · tekrar 3: p50=0.675 ms  p95=0.855 ms  p99=1.059 ms  maks=1.328 ms

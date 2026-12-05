@@ -1,0 +1,24 @@
+Uygulama local-1796420901575 · Spark 3.5.3 · ham veri 3.000.000 satır
+Görev süresi = executorRunTime (ms). Çeyrekler: min / %25 / medyan / %75 / maks
+
+[A] aşama   0 ·  17 görev · girdi    440.3 MiB · shuffle oku     0.0 MiB · shuffle yaz    91.5 MiB
+        görev süresi ms: 6509 / 27120 / 27352 / 29521 / 29665  (maks/medyan = 1.08)
+        save at NativeMethodAccessorImpl.java:0
+[A] aşama   2 ·   8 görev · girdi      0.0 MiB · shuffle oku    91.5 MiB · shuffle yaz     0.0 MiB
+        görev süresi ms: 3053 / 3053 / 3080 / 3105 / 3111  (maks/medyan = 1.01)
+        save at NativeMethodAccessorImpl.java:0
+[B] aşama   3 ·   2 görev · girdi      0.1 MiB · shuffle oku     0.0 MiB · shuffle yaz     0.0 MiB
+        görev süresi ms: 160 / 160 / 177 / 177 / 177  (maks/medyan = 1.00)
+        $anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128
+[B] aşama   4 ·   2 görev · girdi      0.1 MiB · shuffle oku     0.0 MiB · shuffle yaz     0.0 MiB
+        görev süresi ms: 237 / 237 / 290 / 290 / 290  (maks/medyan = 1.00)
+        $anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128
+[B] aşama   6 ·  50 görev · girdi      0.0 MiB · shuffle oku     0.0 MiB · shuffle yaz     0.0 MiB
+        görev süresi ms: 58 / 140 / 217 / 838 / 870  (maks/medyan = 4.01)
+        $anonfun$recordDeltaOperationInternal$1 at DatabricksLogging.scala:128
+[B] aşama   7 ·  16 görev · girdi     10.1 MiB · shuffle oku     0.0 MiB · shuffle yaz     0.1 MiB
+        görev süresi ms: 1435 / 2139 / 2170 / 2186 / 2214  (maks/medyan = 1.02)
+        save at NativeMethodAccessorImpl.java:0
+[B] aşama   9 ·   1 görev · girdi      0.0 MiB · shuffle oku     0.1 MiB · shuffle yaz     0.0 MiB
+        görev süresi ms: 35 / 35 / 35 / 35 / 35  (maks/medyan = 1.00)
+        save at NativeMethodAccessorImpl.java:0

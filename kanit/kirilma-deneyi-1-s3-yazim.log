@@ -1,0 +1,22 @@
+s3://islenmis/z11_kesinti_tekrar/20261205-124648/cikti/ — Spark'ın S3'e yazdığı Parquet dosyaları, yazılma zamanına göre (UTC)
+yazılma   satır  dosya  içindeki Kafka kayıt zamanı (üreticinin oluşturma zamanı)
+12:47:26     60      4  12:47:23–12:47:24
+12:47:30    150      4  12:47:25–12:47:29
+12:47:36    150      4  12:47:30–12:47:34
+12:47:40    150      4  12:47:35–12:47:39
+12:47:45    150      4  12:47:40–12:47:44
+12:47:50    150      4  12:47:45–12:47:49
+12:48:27     90      4  12:47:50–12:47:52
+12:48:30   1113      4  12:47:53–12:48:29
+12:48:33     91      4  12:48:30–12:48:32
+12:48:35     60      4  12:48:33–12:48:34
+12:48:40    150      4  12:48:35–12:48:39
+12:48:45    150      4  12:48:40–12:48:44
+12:48:50    150      4  12:48:45–12:48:49
+12:48:55     90      4  12:48:50–12:48:52
+
+toplam satır 2704 · farklı mesaj içeriği 2700 · birebir aynı içeriğin ikinci kopyası 4 · siparis_id boş (kirli) 1
+  2x {"olay_zamani": "2026-12-05T12:48:22.388Z", "siparis_id": "S000001781", "magaza_id": 4, "urun_id": 9, "adet": 4, "birim_fiyat": 1850.96, "tur": "satis"}
+  2x {"olay_zamani": "2026-12-05T12:48:14.378Z", "siparis_id": "S000001558", "magaza_id": 10, "urun_id": 6, "adet": 128, "birim_fiyat": 27.22, "tur": "stok_girisi"}
+  2x {"olay_zamani": "2026-12-05T12:48:04.359Z", "siparis_id": "S000001237", "magaza_id": 4, "urun_id": 2, "adet": 4, "birim_fiyat": 980.17, "tur": "satis"}
+  2x {"olay_zamani": "2026-12-05T12:48:32.405Z", "siparis_id": "S000002099", "magaza_id": 6, "urun_id": 1, "adet": 4, "birim_fiyat": 161.47, "tur": "satis"}

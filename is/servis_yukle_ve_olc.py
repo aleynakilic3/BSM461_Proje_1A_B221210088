@@ -6,6 +6,8 @@ import time
 import random
 import duckdb
 from pymongo import MongoClient
+import sys
+sys.path.insert(0, "/kit")
 from araclar.ortak import MONGO_ADRES
 
 # 1. DuckDB ile S3'teki işlenmiş verilerden servis özet tablolarını hesapla
@@ -27,7 +29,7 @@ urun_ozet_df = con.execute("""
             SUM(CASE WHEN tur = 'iade' THEN adet ELSE 0 END) AS iade,
             SUM(CASE WHEN tur = 'satis' THEN adet ELSE 0 END) AS satis,
             ROUND(SUM(CASE WHEN tur = 'satis' THEN adet * birim_fiyat ELSE 0 END), 2) AS toplam_ciro
-        FROM read_parquet('s3://islenmis/satis_parquet_zstd/tarih=*/*.parquet')
+        FROM read_parquet('s3://islenmis/satis_parquet/tarih=*/*.parquet')
         GROUP BY urun_id
     )
     SELECT
@@ -53,9 +55,11 @@ magaza_ozet_df = con.execute("""
         m.metrekare,
         COALESCE(SUM(CASE WHEN p.tur = 'satis' THEN p.adet ELSE 0 END), 0) AS satis_adet,
         COALESCE(SUM(CASE WHEN p.tur = 'iade' THEN p.adet ELSE 0 END), 0) AS iade_adet,
-        ROUND(COALESCE(SUM(CASE WHEN p.tur = 'satis' THEN p.adet * p.birim_fiyat ELSE 0 END), 0), 2) AS net_ciro
+        -- net ciro = satış − iade (toplu_is.py ile aynı tanım; önceki sürüm iadeyi düşmüyordu)
+        ROUND(COALESCE(SUM(CASE WHEN p.tur = 'satis' THEN p.adet * p.birim_fiyat
+                                WHEN p.tur = 'iade'  THEN -p.adet * p.birim_fiyat ELSE 0 END), 0), 2) AS net_ciro
     FROM 's3://ham/boyut/satis/magazalar.csv' m
-    LEFT JOIN read_parquet('s3://islenmis/satis_parquet_zstd/tarih=*/*.parquet') p
+    LEFT JOIN read_parquet('s3://islenmis/satis_parquet/tarih=*/*.parquet') p
         ON m.magaza_id = p.magaza_id
     GROUP BY m.magaza_id, m.sehir, m.metrekare
 """).df()

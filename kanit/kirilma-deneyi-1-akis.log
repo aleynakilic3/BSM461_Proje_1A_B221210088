@@ -1,0 +1,49 @@
+12:46:53.733 Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:UseSVE=0
+12:46:53.987 Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:UseSVE=0
+12:46:56.088 The jars for the packages stored in: /opt/ivy/jars
+12:46:56.145 org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+12:46:56.203 org.apache.hadoop#hadoop-aws added as a dependency
+12:46:56.263 io.delta#delta-spark_2.12 added as a dependency
+12:46:56.976 	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+12:46:57.029 	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+12:46:57.108 	commons-logging#commons-logging;1.1.3 from central in [default]
+12:46:57.156 	io.delta#delta-spark_2.12;3.2.1 from central in [default]
+12:46:57.204 	io.delta#delta-storage;3.2.1 from central in [default]
+12:46:57.256 	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+12:46:57.308 	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+12:46:57.357 	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+12:46:57.429 	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+12:46:57.491 	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+12:46:57.542 	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+12:46:57.597 	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+12:46:57.648 	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+12:46:57.694 	org.lz4#lz4-java;1.8.0 from central in [default]
+12:46:57.764 	org.slf4j#slf4j-api;2.0.7 from central in [default]
+12:46:57.811 	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+12:46:57.856 	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+12:46:57.901 	|                  |            modules            ||   artifacts   |
+12:46:57.946 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+12:46:57.990 	|      default     |   17  |   0   |   0   |   0   ||   17  |   0   |
+12:47:00.092 12:47:00 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+12:47:10.544 12:47:10 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+12:47:11.285 STREAM_BASLADI topic=z11-satis-kesinti-tekrar-20261205-124648 cikti=s3a://islenmis/z11_kesinti_tekrar/20261205-124648/cikti checkpoint=s3a://islenmis/z11_kesinti_tekrar/20261205-124648/checkpoint
+12:47:12.141 12:47:12 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+12:47:30.140 12:47:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 5051 milliseconds
+12:47:53.598 12:47:53 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:47:53.699 12:47:53 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:47:53.898 12:47:53 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:47:54.398 12:47:54 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:14.801 12:48:14 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:15.826 12:48:15 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:16.897 12:48:16 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:17.809 12:48:17 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:18.731 12:48:18 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:19.829 12:48:19 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:20.721 12:48:20 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:21.631 12:48:21 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:22.547 12:48:22 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:23.480 12:48:23 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:24.402 12:48:24 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:25.602 12:48:25 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+12:48:29.907 12:48:29 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 5000 milliseconds, but spent 34820 milliseconds
+12:51:11.645 STREAM_TAMAMLANDI
