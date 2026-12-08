@@ -1,0 +1,15 @@
+=== Durdurma sonrası checkpoint (15:28:42 UTC) ===
+checkpoint s3://islenmis/z8_yeniden_baslatma/20261207-152720/checkpoint
+offsets/ yığınları: 0..4 (5 dosya)
+commits/ yığınları: 0..3 (4 dosya)
+son commit edilen yığın: 3 · bitiş ofsetleri: {"z8-yeniden-baslatma-20261207-152720": {"0": 434, "1": 615, "2": 389, "3": 1137}} (toplam 2575)
+ofseti yazılmış ama commit edilmemiş yığın: 4 · bitiş ofsetleri: {"z8-yeniden-baslatma-20261207-152720": {"0": 619, "1": 861, "2": 532, "3": 1606}} → yeniden başlatmada bu yığın yeniden işlenir
+    📏 [Z8] yeniden_baslatma_durdurma_son_commit_yigin = 3 yığın
+    📏 [Z8] yeniden_baslatma_durdurma_son_commit_ofset_toplami = 2575 ofset
+
+=== 2. çalıştırma bittikten sonra checkpoint (15:31:55 UTC) ===
+checkpoint s3://islenmis/z8_yeniden_baslatma/20261207-152720/checkpoint
+offsets/ yığınları: 0..9 (10 dosya)
+commits/ yığınları: 0..9 (10 dosya)
+son commit edilen yığın: 9 · bitiş ofsetleri: {"z8-yeniden-baslatma-20261207-152720": {"0": 1609, "1": 2208, "2": 1432, "3": 4183}} (toplam 9432)
+yarım kalmış yığın yok (son offsets = son commits)

@@ -92,7 +92,7 @@ fig, (a1, a2) = plt.subplots(1, 2, figsize=(11, 3.8))
 renk = ["#ef6c00" if g in ("Saturday", "Sunday") else "#1976d2" for g in gun["gun"]]
 a1.bar([str(t)[5:10] for t in gun["tarih"]], gun["n"] / 1000, color=renk)
 a1.set_ylabel("Olay sayısı (bin)")
-a1.set_title("Günlük olay sayısı (turuncu: hafta sonu)")
+a1.set_title("Günlük olay sayısı (turuncu: cumartesi ve pazar)")
 a1.tick_params(axis="x", rotation=60, labelsize=7)
 a2.plot(saat["saat"], saat["n"] / 1000, "o-", color="#2e7d32")
 a2.set_xticks(range(0, 24, 2))

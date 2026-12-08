@@ -15,8 +15,10 @@ HIZ=30; SURE=90; KESINTI_SN=12; KESINTIDEN_ONCE_SN=30
 L=kanit/kirilma-deneyi-1
 ZC="$L-zaman-cizelgesi.log"
 
-damgala() { while IFS= read -r satir; do printf '%s %s\n' "$(date -u +%H:%M:%S.%3N)" "$satir"; done; }
-olay() { printf '%s [DENEY] %s\n' "$(date -u +%H:%M:%S.%3N)" "$*" | tee -a "$ZC"; }
+# macOS'un date komutu %N (milisaniye) desteklemez; o zaman saniye çözünürlüğüyle yaz
+case "$(date -u +%3N)" in *N*) ZBICIM='+%H:%M:%S' ;; *) ZBICIM='+%H:%M:%S.%3N' ;; esac
+damgala() { while IFS= read -r satir; do printf '%s %s\n' "$(date -u "$ZBICIM")" "$satir"; done; }
+olay() { printf '%s [DENEY] %s\n' "$(date -u "$ZBICIM")" "$*" | tee -a "$ZC"; }
 
 : > "$ZC"
 olay "Yeniden çalıştırma başladı (UTC). grup=$GRUP konu=$KONU hız=$HIZ olay/s süre=$SURE sn kesinti=$KESINTI_SN sn"

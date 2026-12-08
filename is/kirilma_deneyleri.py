@@ -131,9 +131,12 @@ results = [
     ("Veri kalite kontrolü", "Spark/S3 Parquet payload", "bozuk kimlik/zaman", invalid_count, "kayıt", "akış çıktısı üzerinde"),
 ]
 os.makedirs("kanit", exist_ok=True)
-with open("kanit/kirilma_sonuclari.csv", "w", newline="", encoding="utf-8") as f:
+# "a": önceki deneylerin satırlarını silmeden ekler (eskiden "w" idi ve Deney 2 satırlarını siliyordu)
+yeni = not os.path.exists("kanit/kirilma_sonuclari.csv") or os.path.getsize("kanit/kirilma_sonuclari.csv") == 0
+with open("kanit/kirilma_sonuclari.csv", "a", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
-    w.writerow(["zaman", "deney", "uygulama", "metrik", "deger", "birim", "aciklama"])
+    if yeni:
+        w.writerow(["zaman", "deney", "uygulama", "metrik", "deger", "birim", "aciklama"])
     for name, app, metric, value, unit, note in results:
         w.writerow([now, name, app, metric, value, unit, note])
 

@@ -1,0 +1,107 @@
+14:46:53 Gecikme deneyi başladı · hızlar: 40 80 104 · tekrar: 3 · üretici süresi: 150 sn
+14:46:53 ── hız 40 olay/s, tekrar 0 (ısınma) · konu gecikme-h40-t0-20261207-144653
+Created topic gecikme-h40-t0-20261207-144653.
+14:47:06 akış işi hazır; üretici başlıyor
+14:49:41 üretici bitti: toplam 6.000 olay
+14:50:21 akış işi durdu; 'falling behind' uyarısı: 0 kez
+14:50:21 ── hız 40 olay/s, tekrar 1 (ölçüm) · konu gecikme-h40-t1-20261207-144653
+Created topic gecikme-h40-t1-20261207-144653.
+14:50:35 akış işi hazır; üretici başlıyor
+14:53:10 üretici bitti: toplam 6.000 olay
+14:53:50 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h40-t1-20261207-144653 · magaza_ciro: 6011 mesaj (eşleşmeyen 0) · gecikme p50 9.1 sn, p95 15.39 sn, maks 17.18 sn · 11 yığın, süre ort 1232 ms / maks 2283 ms, tetiği aşan 0 · bekleyen maks 120 mesaj
+gecikme-h40-t1-20261207-144653 · kritik_stok: 6011 mesaj (eşleşmeyen 0) · gecikme p50 9.29 sn, p95 15.63 sn, maks 17.38 sn · 11 yığın, süre ort 1471 ms / maks 2484 ms, tetiği aşan 0 · bekleyen maks 120 mesaj
+14:53:50 ── hız 40 olay/s, tekrar 2 (ölçüm) · konu gecikme-h40-t2-20261207-144653
+Created topic gecikme-h40-t2-20261207-144653.
+14:54:02 akış işi hazır; üretici başlıyor
+14:56:36 üretici bitti: toplam 6.000 olay
+14:57:16 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h40-t2-20261207-144653 · magaza_ciro: 6011 mesaj (eşleşmeyen 0) · gecikme p50 8.36 sn, p95 15.22 sn, maks 15.52 sn · 11 yığın, süre ort 968 ms / maks 1733 ms, tetiği aşan 0 · bekleyen maks 80 mesaj
+gecikme-h40-t2-20261207-144653 · kritik_stok: 6011 mesaj (eşleşmeyen 0) · gecikme p50 8.46 sn, p95 15.32 sn, maks 15.64 sn · 11 yığın, süre ort 1054 ms / maks 1808 ms, tetiği aşan 0 · bekleyen maks 80 mesaj
+14:57:16 ── hız 40 olay/s, tekrar 3 (ölçüm) · konu gecikme-h40-t3-20261207-144653
+Created topic gecikme-h40-t3-20261207-144653.
+14:57:27 akış işi hazır; üretici başlıyor
+15:00:02 üretici bitti: toplam 6.000 olay
+15:00:41 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h40-t3-20261207-144653 · magaza_ciro: 6011 mesaj (eşleşmeyen 0) · gecikme p50 8.37 sn, p95 15.08 sn, maks 15.84 sn · 11 yığın, süre ort 919 ms / maks 1709 ms, tetiği aşan 0 · bekleyen maks 80 mesaj
+gecikme-h40-t3-20261207-144653 · kritik_stok: 6011 mesaj (eşleşmeyen 0) · gecikme p50 8.43 sn, p95 15.19 sn, maks 15.99 sn · 11 yığın, süre ort 1055 ms / maks 1782 ms, tetiği aşan 0 · bekleyen maks 80 mesaj
+15:00:41 ── hız 80 olay/s, tekrar 1 (ölçüm) · konu gecikme-h80-t1-20261207-144653
+Created topic gecikme-h80-t1-20261207-144653.
+15:00:52 akış işi hazır; üretici başlıyor
+15:03:27 üretici bitti: toplam 12.000 olay
+15:04:06 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h80-t1-20261207-144653 · magaza_ciro: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.27 sn, p95 15.17 sn, maks 15.84 sn · 11 yığın, süre ort 891 ms / maks 1591 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+gecikme-h80-t1-20261207-144653 · kritik_stok: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.4 sn, p95 15.3 sn, maks 16.03 sn · 11 yığın, süre ort 1038 ms / maks 1683 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+15:04:06 ── hız 80 olay/s, tekrar 2 (ölçüm) · konu gecikme-h80-t2-20261207-144653
+Created topic gecikme-h80-t2-20261207-144653.
+15:04:16 akış işi hazır; üretici başlıyor
+15:06:51 üretici bitti: toplam 12.000 olay
+15:07:31 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h80-t2-20261207-144653 · magaza_ciro: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.35 sn, p95 15.09 sn, maks 15.83 sn · 11 yığın, süre ort 938 ms / maks 1769 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+gecikme-h80-t2-20261207-144653 · kritik_stok: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.44 sn, p95 15.2 sn, maks 15.91 sn · 11 yığın, süre ort 1041 ms / maks 1872 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+15:07:31 ── hız 80 olay/s, tekrar 3 (ölçüm) · konu gecikme-h80-t3-20261207-144653
+Created topic gecikme-h80-t3-20261207-144653.
+15:07:41 akış işi hazır; üretici başlıyor
+15:10:16 üretici bitti: toplam 12.000 olay
+15:10:56 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h80-t3-20261207-144653 · magaza_ciro: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.3 sn, p95 15.15 sn, maks 15.51 sn · 11 yığın, süre ort 875 ms / maks 1528 ms, tetiği aşan 0 · bekleyen maks 161 mesaj
+gecikme-h80-t3-20261207-144653 · kritik_stok: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.35 sn, p95 15.24 sn, maks 15.61 sn · 11 yığın, süre ort 960 ms / maks 1593 ms, tetiği aşan 0 · bekleyen maks 161 mesaj
+15:10:56 ── hız 104 olay/s, tekrar 1 (ölçüm) · konu gecikme-h104-t1-20261207-144653
+Created topic gecikme-h104-t1-20261207-144653.
+15:11:06 akış işi hazır; üretici başlıyor
+15:13:41 üretici bitti: toplam 15.600 olay
+15:14:21 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h104-t1-20261207-144653 · magaza_ciro: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.31 sn, p95 15.32 sn, maks 16.14 sn · 11 yığın, süre ort 969 ms / maks 1791 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+gecikme-h104-t1-20261207-144653 · kritik_stok: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.4 sn, p95 15.38 sn, maks 16.29 sn · 11 yığın, süre ort 1065 ms / maks 1874 ms, tetiği aşan 0 · bekleyen maks 210 mesaj
+15:14:21 ── hız 104 olay/s, tekrar 2 (ölçüm) · konu gecikme-h104-t2-20261207-144653
+Created topic gecikme-h104-t2-20261207-144653.
+15:14:32 akış işi hazır; üretici başlıyor
+15:17:07 üretici bitti: toplam 15.600 olay
+15:17:47 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h104-t2-20261207-144653 · magaza_ciro: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.26 sn, p95 15.06 sn, maks 15.82 sn · 11 yığın, süre ort 914 ms / maks 1568 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+gecikme-h104-t2-20261207-144653 · kritik_stok: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.33 sn, p95 15.15 sn, maks 15.91 sn · 11 yığın, süre ort 993 ms / maks 1625 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+15:17:47 ── hız 104 olay/s, tekrar 3 (ölçüm) · konu gecikme-h104-t3-20261207-144653
+Created topic gecikme-h104-t3-20261207-144653.
+15:17:56 akış işi hazır; üretici başlıyor
+15:20:31 üretici bitti: toplam 15.600 olay
+15:21:11 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h104-t3-20261207-144653 · magaza_ciro: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.3 sn, p95 15.27 sn, maks 15.92 sn · 11 yığın, süre ort 845 ms / maks 1483 ms, tetiği aşan 0 · bekleyen maks 105 mesaj
+gecikme-h104-t3-20261207-144653 · kritik_stok: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.37 sn, p95 15.33 sn, maks 16.01 sn · 11 yığın, süre ort 967 ms / maks 1560 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+15:21:12 Özet kanit/olcumler.csv'ye yazılıyor
+    📏 [Z8] uyari_gecikmesi_p50 = 8.61 sn
+    📏 [Z8] uyari_gecikmesi_p95 = 15.23 sn
+    📏 [Z8] uyari_gecikmesi_maks = 17.18 sn
+    📏 [Z8] yigin_suresi_ort = 1.04 sn
+    📏 [Z8] yigin_suresi_maks = 2.28 sn
+    📏 [Z8] tuketici_gecikmesi_maks = 120 mesaj
+    📏 [Z8] uyari_gecikmesi_p50 = 8.73 sn
+    📏 [Z8] uyari_gecikmesi_p95 = 15.38 sn
+    📏 [Z8] uyari_gecikmesi_maks = 17.38 sn
+    📏 [Z8] yigin_suresi_ort = 1.19 sn
+    📏 [Z8] yigin_suresi_maks = 2.48 sn
+    📏 [Z8] tuketici_gecikmesi_maks = 120 mesaj
+    📏 [Z8] uyari_gecikmesi_p50 = 8.31 sn
+    📏 [Z8] uyari_gecikmesi_p95 = 15.14 sn
+    📏 [Z8] uyari_gecikmesi_maks = 15.84 sn
+    📏 [Z8] yigin_suresi_ort = 0.9 sn
+    📏 [Z8] yigin_suresi_maks = 1.77 sn
+    📏 [Z8] tuketici_gecikmesi_maks = 161 mesaj
+    📏 [Z8] uyari_gecikmesi_p50 = 8.4 sn
+    📏 [Z8] uyari_gecikmesi_p95 = 15.25 sn
+    📏 [Z8] uyari_gecikmesi_maks = 16.03 sn
+    📏 [Z8] yigin_suresi_ort = 1.01 sn
+    📏 [Z8] yigin_suresi_maks = 1.87 sn
+    📏 [Z8] tuketici_gecikmesi_maks = 161 mesaj
+    📏 [Z8] uyari_gecikmesi_p50 = 8.29 sn
+    📏 [Z8] uyari_gecikmesi_p95 = 15.22 sn
+    📏 [Z8] uyari_gecikmesi_maks = 16.14 sn
+    📏 [Z8] yigin_suresi_ort = 0.91 sn
+    📏 [Z8] yigin_suresi_maks = 1.79 sn
+    📏 [Z8] tuketici_gecikmesi_maks = 208 mesaj
+    📏 [Z8] uyari_gecikmesi_p50 = 8.37 sn
+    📏 [Z8] uyari_gecikmesi_p95 = 15.29 sn
+    📏 [Z8] uyari_gecikmesi_maks = 16.29 sn
+    📏 [Z8] yigin_suresi_ort = 1.01 sn
+    📏 [Z8] yigin_suresi_maks = 1.87 sn
+    📏 [Z8] tuketici_gecikmesi_maks = 210 mesaj
+15:21:12 Deney bitti

@@ -299,111 +299,165 @@ zaman_utc,bilesen,olcum,deger,birim,tekrar,veri,aciklama
 2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_s3_yazim_boslugu,37,sn,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
 2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_geciken_yigin_suresi,34.82,sn,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
 2026-12-05T12:51:14+00:00,Z11,kesinti_tekrar_bilerek_tekrar,4,kayıt,1,"2700 olay, 30 olay/s, 12 sn kesinti",kirilma-deneyi-1.md; Deney 1'in süreç günlükleriyle yeniden çalıştırılması
-2026-12-04T19:12:16,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
-2026-12-04T19:12:16,Z4,ham_json_dosya_sayisi,7,dosya,1,s3://ham/satis,
-2026-12-04T19:12:30,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satÄ±r,ham JSONL satÄ±r uzunluÄŸu + satÄ±r sonu
-2026-12-04T19:12:30,Z10,ham_satir_sayisi,3000000,satÄ±r,1,,
-2026-12-04T19:12:30,Z10,eksik_alan_siparis_id,492,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,bos_deger_siparis_id,505,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,eksik_alan_magaza_id,535,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,bos_deger_magaza_id,486,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,eksik_alan_urun_id,534,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,bos_deger_urun_id,500,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,eksik_alan_adet,474,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,bos_deger_adet,513,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,eksik_alan_birim_fiyat,489,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,bos_deger_birim_fiyat,481,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,eksik_alan_tur,518,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,bos_deger_tur,520,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,olay_zamani_bozuk,0,kayÄ±t,1,,
-2026-12-04T19:12:30,Z10,gecersiz_deger,0,kayÄ±t,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
-2026-12-04T19:12:39,Z10,tam_ayni_satir_tekrari,6017,satÄ±r,1,,Ã¼reticinin Ã§Ä±ktÄ±sÄ±ndaki 'iÃ§inde N tekrar' sayÄ±sÄ±yla karÅŸÄ±laÅŸtÄ±r
-2026-12-04T19:13:05,Z10,karantinaya_alinan,6047,kayÄ±t,1,s3a://islenmis/satis_karantina,
-2026-12-04T19:13:35,Z10,ayiklanan_tekrar_siparis_id,6010,kayÄ±t,1,,
-2026-12-04T19:13:35,Z10,temiz_tekil_kayit,2987943,kayÄ±t,1,,
-2026-12-04T19:13:43,Z2,parquet_yazma_suresi,7.87,sn,1,s3a://islenmis/satis_parquet,snappy
-2026-12-04T19:13:44,Z2,parquet_snappy_boyut,53.28,MB,1,s3a://islenmis/satis_parquet,
-2026-12-04T19:13:44,Z2,parquet_json_orani,12.11,%,1,,Parquet / ham JSON
-2026-12-04T19:13:44,Z4,parquet_dosya_sayisi,57,dosya,1,s3a://islenmis/satis_parquet,
-2026-12-04T19:13:44,Z4,parquet_ortalama_dosya,957.2,KB,1,s3a://islenmis/satis_parquet,
-2026-12-04T19:13:53,Z7,delta_surum0_yazma_suresi,8.15,sn,1,,2026-12-03 Ã¶ncesi
-2026-12-04T19:13:55,Z7,delta_surum1_ekleme_suresi,1.77,sn,1,,2026-12-03 eklendi
-2026-12-04T19:13:59,Z7,delta_surum0_satir,2605820,satÄ±r,1,,
-2026-12-04T19:13:59,Z7,delta_surum1_satir,2987943,satÄ±r,1,,fark = 382123 (2026-12-03)
-2026-12-04T19:14:03,Z5,sorgu_suresi_urun_ciro,2.06,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T19:14:05,Z5,sorgu_suresi_magaza_karsilastirma,1.71,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T19:14:07,Z5,sorgu_suresi_donem_sonu_stok,1.32,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T19:14:07,Z10,negatif_stoklu_urun,0,Ã¼rÃ¼n,1,,satÄ±ÅŸ > baÅŸlangÄ±Ã§+giriÅŸ+iade
-2026-12-04T19:14:07,Z5,toplu_is_toplam_suresi,111.9,sn,1,3000000 ham satÄ±r,
-2026-12-04T20:32:20,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
-2026-12-04T20:32:20,Z4,ham_json_dosya_sayisi,7,dosya,1,s3://ham/satis,
-2026-12-04T20:32:32,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satÄ±r,ham JSONL satÄ±r uzunluÄŸu + satÄ±r sonu
-2026-12-04T20:32:32,Z10,ham_satir_sayisi,3000000,satÄ±r,1,,
-2026-12-04T20:32:32,Z10,eksik_alan_siparis_id,492,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,bos_deger_siparis_id,505,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,eksik_alan_magaza_id,535,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,bos_deger_magaza_id,486,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,eksik_alan_urun_id,534,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,bos_deger_urun_id,500,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,eksik_alan_adet,474,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,bos_deger_adet,513,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,eksik_alan_birim_fiyat,489,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,bos_deger_birim_fiyat,481,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,eksik_alan_tur,518,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,bos_deger_tur,520,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,olay_zamani_bozuk,0,kayÄ±t,1,,
-2026-12-04T20:32:32,Z10,gecersiz_deger,0,kayÄ±t,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
-2026-12-04T20:32:39,Z10,tam_ayni_satir_tekrari,6017,satÄ±r,1,,Ã¼reticinin Ã§Ä±ktÄ±sÄ±ndaki 'iÃ§inde N tekrar' sayÄ±sÄ±yla karÅŸÄ±laÅŸtÄ±r
-2026-12-04T20:33:03,Z10,karantinaya_alinan,6047,kayÄ±t,1,s3a://islenmis/satis_karantina,
-2026-12-04T20:33:37,Z10,ayiklanan_tekrar_siparis_id,6010,kayÄ±t,1,,
-2026-12-04T20:33:37,Z10,temiz_tekil_kayit,2987943,kayÄ±t,1,,
-2026-12-04T20:33:45,Z2,parquet_yazma_suresi,8.13,sn,1,s3a://islenmis/satis_parquet,snappy
-2026-12-04T20:33:46,Z2,parquet_snappy_boyut,53.28,MB,1,s3a://islenmis/satis_parquet,
-2026-12-04T20:33:46,Z2,parquet_json_orani,12.11,%,1,,Parquet / ham JSON
-2026-12-04T20:33:46,Z4,parquet_dosya_sayisi,57,dosya,1,s3a://islenmis/satis_parquet,
-2026-12-04T20:33:46,Z4,parquet_ortalama_dosya,957.2,KB,1,s3a://islenmis/satis_parquet,
-2026-12-04T20:33:55,Z7,delta_surum0_yazma_suresi,8.36,sn,1,,2026-12-03 Ã¶ncesi
-2026-12-04T20:33:57,Z7,delta_surum1_ekleme_suresi,2.82,sn,1,,2026-12-03 eklendi
-2026-12-04T20:34:02,Z7,delta_surum0_satir,2605820,satÄ±r,1,,
-2026-12-04T20:34:02,Z7,delta_surum1_satir,2987943,satÄ±r,1,,fark = 382123 (2026-12-03)
-2026-12-04T20:34:04,Z5,sorgu_suresi_urun_ciro,1.69,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T20:34:07,Z5,sorgu_suresi_magaza_karsilastirma,1.4,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T20:34:09,Z5,sorgu_suresi_donem_sonu_stok,1.44,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T20:34:09,Z10,negatif_stoklu_urun,0,Ã¼rÃ¼n,1,,satÄ±ÅŸ > baÅŸlangÄ±Ã§+giriÅŸ+iade
-2026-12-04T20:34:09,Z5,toplu_is_toplam_suresi,110.0,sn,1,3000000 ham satÄ±r,
-2026-12-04T20:34:44,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
-2026-12-04T20:34:44,Z4,ham_json_dosya_sayisi,7,dosya,1,s3://ham/satis,
-2026-12-04T20:34:56,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satÄ±r,ham JSONL satÄ±r uzunluÄŸu + satÄ±r sonu
-2026-12-04T20:34:56,Z10,ham_satir_sayisi,3000000,satÄ±r,1,,
-2026-12-04T20:34:56,Z10,eksik_alan_siparis_id,492,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,bos_deger_siparis_id,505,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,eksik_alan_magaza_id,535,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,bos_deger_magaza_id,486,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,eksik_alan_urun_id,534,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,bos_deger_urun_id,500,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,eksik_alan_adet,474,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,bos_deger_adet,513,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,eksik_alan_birim_fiyat,489,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,bos_deger_birim_fiyat,481,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,eksik_alan_tur,518,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,bos_deger_tur,520,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,olay_zamani_bozuk,0,kayÄ±t,1,,
-2026-12-04T20:34:56,Z10,gecersiz_deger,0,kayÄ±t,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
-2026-12-04T20:35:03,Z10,tam_ayni_satir_tekrari,6017,satÄ±r,1,,Ã¼reticinin Ã§Ä±ktÄ±sÄ±ndaki 'iÃ§inde N tekrar' sayÄ±sÄ±yla karÅŸÄ±laÅŸtÄ±r
-2026-12-04T20:35:27,Z10,karantinaya_alinan,6047,kayÄ±t,1,s3a://islenmis/satis_karantina,
-2026-12-04T20:35:58,Z10,ayiklanan_tekrar_siparis_id,6010,kayÄ±t,1,,
-2026-12-04T20:35:58,Z10,temiz_tekil_kayit,2987943,kayÄ±t,1,,
-2026-12-04T20:36:06,Z2,parquet_yazma_suresi,8.72,sn,1,s3a://islenmis/satis_parquet,snappy
-2026-12-04T20:36:08,Z2,parquet_snappy_boyut,53.28,MB,1,s3a://islenmis/satis_parquet,
-2026-12-04T20:36:08,Z2,parquet_json_orani,12.11,%,1,,Parquet / ham JSON
-2026-12-04T20:36:08,Z4,parquet_dosya_sayisi,57,dosya,1,s3a://islenmis/satis_parquet,
-2026-12-04T20:36:08,Z4,parquet_ortalama_dosya,957.2,KB,1,s3a://islenmis/satis_parquet,
-2026-12-04T20:36:15,Z7,delta_surum0_yazma_suresi,6.89,sn,1,,2026-12-03 Ã¶ncesi
-2026-12-04T20:36:18,Z7,delta_surum1_ekleme_suresi,2.88,sn,1,,2026-12-03 eklendi
-2026-12-04T20:36:22,Z7,delta_surum0_satir,2605820,satÄ±r,1,,
-2026-12-04T20:36:22,Z7,delta_surum1_satir,2987943,satÄ±r,1,,fark = 382123 (2026-12-03)
-2026-12-04T20:36:25,Z5,sorgu_suresi_urun_ciro,1.7,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T20:36:28,Z5,sorgu_suresi_magaza_karsilastirma,1.55,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T20:36:30,Z5,sorgu_suresi_donem_sonu_stok,2.09,sn,1,delta gÃ¼ncel sÃ¼rÃ¼m,
-2026-12-04T20:36:31,Z10,negatif_stoklu_urun,0,Ã¼rÃ¼n,1,,satÄ±ÅŸ > baÅŸlangÄ±Ã§+giriÅŸ+iade
-2026-12-04T20:36:31,Z5,toplu_is_toplam_suresi,107.3,sn,1,3000000 ham satÄ±r,
+2026-12-07T14:39:18,Z2,ham_json_boyut,439.89,MB,1,s3://ham/satis,
+2026-12-07T14:39:18,Z4,ham_json_dosya_sayisi,14,dosya,1,s3://ham/satis,
+2026-12-07T14:39:30,Z1,olay_basina_bayt_json,153.8,bayt/olay,1,3000000 satır,ham JSONL satır uzunluğu + satır sonu
+2026-12-07T14:39:30,Z10,ham_satir_sayisi,3000000,satır,1,,
+2026-12-07T14:39:30,Z10,eksik_alan_siparis_id,492,kayıt,1,,
+2026-12-07T14:39:30,Z10,bos_deger_siparis_id,505,kayıt,1,,
+2026-12-07T14:39:30,Z10,eksik_alan_magaza_id,535,kayıt,1,,
+2026-12-07T14:39:30,Z10,bos_deger_magaza_id,486,kayıt,1,,
+2026-12-07T14:39:30,Z10,eksik_alan_urun_id,534,kayıt,1,,
+2026-12-07T14:39:30,Z10,bos_deger_urun_id,500,kayıt,1,,
+2026-12-07T14:39:30,Z10,eksik_alan_adet,474,kayıt,1,,
+2026-12-07T14:39:30,Z10,bos_deger_adet,513,kayıt,1,,
+2026-12-07T14:39:30,Z10,eksik_alan_birim_fiyat,489,kayıt,1,,
+2026-12-07T14:39:30,Z10,bos_deger_birim_fiyat,481,kayıt,1,,
+2026-12-07T14:39:30,Z10,eksik_alan_tur,518,kayıt,1,,
+2026-12-07T14:39:30,Z10,bos_deger_tur,520,kayıt,1,,
+2026-12-07T14:39:30,Z10,olay_zamani_bozuk,0,kayıt,1,,
+2026-12-07T14:39:30,Z10,gecersiz_deger,0,kayıt,1,,"adet<=0, fiyat<=0 ya da bilinmeyen tur"
+2026-12-07T14:39:40,Z10,tam_ayni_satir_tekrari,6017,satır,1,,üreticinin çıktısındaki 'içinde N tekrar' sayısıyla karşılaştır
+2026-12-07T14:40:01,Z10,karantinaya_alinan,6047,kayıt,1,s3a://islenmis/satis_karantina,
+2026-12-07T14:40:33,Z10,ayiklanan_tekrar_siparis_id,6010,kayıt,1,,
+2026-12-07T14:40:33,Z10,temiz_tekil_kayit,2987943,kayıt,1,,
+2026-12-07T14:40:44,Z2,parquet_yazma_suresi,10.92,sn,1,s3a://islenmis/satis_parquet,snappy
+2026-12-07T14:40:45,Z2,parquet_snappy_boyut,53.58,MB,1,s3a://islenmis/satis_parquet,
+2026-12-07T14:40:45,Z2,parquet_json_orani,12.18,%,1,,Parquet / ham JSON
+2026-12-07T14:40:45,Z4,parquet_dosya_sayisi,113,dosya,1,s3a://islenmis/satis_parquet,
+2026-12-07T14:40:45,Z4,parquet_ortalama_dosya,485.5,KB,1,s3a://islenmis/satis_parquet,
+2026-12-07T14:40:53,Z7,delta_surum0_yazma_suresi,8.45,sn,1,,2026-11-30 öncesi
+2026-12-07T14:40:55,Z7,delta_surum1_ekleme_suresi,1.74,sn,1,,2026-11-30 eklendi
+2026-12-07T14:40:58,Z7,delta_surum0_satir,2814259,satır,1,,
+2026-12-07T14:40:58,Z7,delta_surum1_satir,2987943,satır,1,,fark = 173684 (2026-11-30)
+2026-12-07T14:41:03,Z5,sorgu_suresi_urun_ciro,3.62,sn,1,delta güncel sürüm,
+2026-12-07T14:41:06,Z5,sorgu_suresi_magaza_karsilastirma,1.58,sn,1,delta güncel sürüm,
+2026-12-07T14:41:08,Z5,sorgu_suresi_donem_sonu_stok,2.1,sn,1,delta güncel sürüm,
+2026-12-07T14:41:08,Z10,negatif_stoklu_urun,0,ürün,1,,satış > başlangıç+giriş+iade
+2026-12-07T14:41:08,Z5,toplu_is_toplam_suresi,111.9,sn,1,3000000 ham satır,
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p50,8.61,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A1 mağaza cirosu (update),tekrarların ortalaması; tekil: 9.1 / 8.36 / 8.37 sn; mesaj başına Kafka zaman damgası → yığın bitişi; 600 sn sınırının %1.4'i; ısınma çalıştırması hariç; konular: 6011/6011/6011 mesaj
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p95,15.23,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A1 mağaza cirosu (update),tekrarların ortalaması; tekil: 15.39 / 15.22 / 15.08 sn; 600 sn sınırının %2.5'i
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_maks,17.18,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A1 mağaza cirosu (update),tekrarların en büyüğü; tekil: 17.18 / 15.52 / 15.84 sn; 600 sn sınırının %2.9'i; sınır içinde
+2026-12-07T15:21:12,Z8,yigin_suresi_ort,1.04,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A1 mağaza cirosu (update),triggerExecution; tekil ortalamalar: 1.23 / 0.97 / 0.92 sn; tetik 15 sn
+2026-12-07T15:21:12,Z8,yigin_suresi_maks,2.28,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A1 mağaza cirosu (update),tekil: 2.28 / 1.73 / 1.71 sn; 15 sn tetiği aşan yığın: 0
+2026-12-07T15:21:12,Z8,tuketici_gecikmesi_maks,120,mesaj,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A1 mağaza cirosu (update),yığın bittiği anda Kafka'da olup işlenmemiş mesaj; tekil: 120 / 80 / 80; Spark maxOffsetsBehindLatest tekil: 0 / 0 / 0
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p50,8.73,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A2 kritik stok (complete),tekrarların ortalaması; tekil: 9.29 / 8.46 / 8.43 sn; mesaj başına Kafka zaman damgası → yığın bitişi; 600 sn sınırının %1.5'i; ısınma çalıştırması hariç; konular: 6011/6011/6011 mesaj
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p95,15.38,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A2 kritik stok (complete),tekrarların ortalaması; tekil: 15.63 / 15.32 / 15.19 sn; 600 sn sınırının %2.6'i
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_maks,17.38,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A2 kritik stok (complete),tekrarların en büyüğü; tekil: 17.38 / 15.64 / 15.99 sn; 600 sn sınırının %2.9'i; sınır içinde
+2026-12-07T15:21:12,Z8,yigin_suresi_ort,1.19,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A2 kritik stok (complete),triggerExecution; tekil ortalamalar: 1.47 / 1.05 / 1.05 sn; tetik 15 sn
+2026-12-07T15:21:12,Z8,yigin_suresi_maks,2.48,sn,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A2 kritik stok (complete),tekil: 2.48 / 1.81 / 1.78 sn; 15 sn tetiği aşan yığın: 0
+2026-12-07T15:21:12,Z8,tuketici_gecikmesi_maks,120,mesaj,3,40 olay/s; 3 tekrar × ~6011 Kafka mesajı; A2 kritik stok (complete),yığın bittiği anda Kafka'da olup işlenmemiş mesaj; tekil: 120 / 80 / 80; Spark maxOffsetsBehindLatest tekil: 0 / 0 / 0
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p50,8.31,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A1 mağaza cirosu (update),tekrarların ortalaması; tekil: 8.27 / 8.35 / 8.3 sn; mesaj başına Kafka zaman damgası → yığın bitişi; 600 sn sınırının %1.4'i; ısınma çalıştırması hariç; konular: 12021/12021/12021 mesaj
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p95,15.14,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A1 mağaza cirosu (update),tekrarların ortalaması; tekil: 15.17 / 15.09 / 15.15 sn; 600 sn sınırının %2.5'i
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_maks,15.84,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A1 mağaza cirosu (update),tekrarların en büyüğü; tekil: 15.84 / 15.83 / 15.51 sn; 600 sn sınırının %2.6'i; sınır içinde
+2026-12-07T15:21:12,Z8,yigin_suresi_ort,0.9,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A1 mağaza cirosu (update),triggerExecution; tekil ortalamalar: 0.89 / 0.94 / 0.88 sn; tetik 15 sn
+2026-12-07T15:21:12,Z8,yigin_suresi_maks,1.77,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A1 mağaza cirosu (update),tekil: 1.59 / 1.77 / 1.53 sn; 15 sn tetiği aşan yığın: 0
+2026-12-07T15:21:12,Z8,tuketici_gecikmesi_maks,161,mesaj,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A1 mağaza cirosu (update),yığın bittiği anda Kafka'da olup işlenmemiş mesaj; tekil: 160 / 160 / 161; Spark maxOffsetsBehindLatest tekil: 0 / 0 / 0
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p50,8.4,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A2 kritik stok (complete),tekrarların ortalaması; tekil: 8.4 / 8.44 / 8.35 sn; mesaj başına Kafka zaman damgası → yığın bitişi; 600 sn sınırının %1.4'i; ısınma çalıştırması hariç; konular: 12021/12021/12021 mesaj
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p95,15.25,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A2 kritik stok (complete),tekrarların ortalaması; tekil: 15.3 / 15.2 / 15.24 sn; 600 sn sınırının %2.5'i
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_maks,16.03,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A2 kritik stok (complete),tekrarların en büyüğü; tekil: 16.03 / 15.91 / 15.61 sn; 600 sn sınırının %2.7'i; sınır içinde
+2026-12-07T15:21:12,Z8,yigin_suresi_ort,1.01,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A2 kritik stok (complete),triggerExecution; tekil ortalamalar: 1.04 / 1.04 / 0.96 sn; tetik 15 sn
+2026-12-07T15:21:12,Z8,yigin_suresi_maks,1.87,sn,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A2 kritik stok (complete),tekil: 1.68 / 1.87 / 1.59 sn; 15 sn tetiği aşan yığın: 0
+2026-12-07T15:21:12,Z8,tuketici_gecikmesi_maks,161,mesaj,3,80 olay/s; 3 tekrar × ~12021 Kafka mesajı; A2 kritik stok (complete),yığın bittiği anda Kafka'da olup işlenmemiş mesaj; tekil: 160 / 160 / 161; Spark maxOffsetsBehindLatest tekil: 0 / 0 / 0
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p50,8.29,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A1 mağaza cirosu (update),tekrarların ortalaması; tekil: 8.31 / 8.26 / 8.3 sn; mesaj başına Kafka zaman damgası → yığın bitişi; 600 sn sınırının %1.4'i; ısınma çalıştırması hariç; konular: 15629/15629/15629 mesaj
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p95,15.22,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A1 mağaza cirosu (update),tekrarların ortalaması; tekil: 15.32 / 15.06 / 15.27 sn; 600 sn sınırının %2.5'i
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_maks,16.14,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A1 mağaza cirosu (update),tekrarların en büyüğü; tekil: 16.14 / 15.82 / 15.92 sn; 600 sn sınırının %2.7'i; sınır içinde
+2026-12-07T15:21:12,Z8,yigin_suresi_ort,0.91,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A1 mağaza cirosu (update),triggerExecution; tekil ortalamalar: 0.97 / 0.91 / 0.84 sn; tetik 15 sn
+2026-12-07T15:21:12,Z8,yigin_suresi_maks,1.79,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A1 mağaza cirosu (update),tekil: 1.79 / 1.57 / 1.48 sn; 15 sn tetiği aşan yığın: 0
+2026-12-07T15:21:12,Z8,tuketici_gecikmesi_maks,208,mesaj,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A1 mağaza cirosu (update),yığın bittiği anda Kafka'da olup işlenmemiş mesaj; tekil: 208 / 208 / 105; Spark maxOffsetsBehindLatest tekil: 0 / 0 / 0
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p50,8.37,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A2 kritik stok (complete),tekrarların ortalaması; tekil: 8.4 / 8.33 / 8.37 sn; mesaj başına Kafka zaman damgası → yığın bitişi; 600 sn sınırının %1.4'i; ısınma çalıştırması hariç; konular: 15629/15629/15629 mesaj
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_p95,15.29,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A2 kritik stok (complete),tekrarların ortalaması; tekil: 15.38 / 15.15 / 15.33 sn; 600 sn sınırının %2.5'i
+2026-12-07T15:21:12,Z8,uyari_gecikmesi_maks,16.29,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A2 kritik stok (complete),tekrarların en büyüğü; tekil: 16.29 / 15.91 / 16.01 sn; 600 sn sınırının %2.7'i; sınır içinde
+2026-12-07T15:21:12,Z8,yigin_suresi_ort,1.01,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A2 kritik stok (complete),triggerExecution; tekil ortalamalar: 1.06 / 0.99 / 0.97 sn; tetik 15 sn
+2026-12-07T15:21:12,Z8,yigin_suresi_maks,1.87,sn,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A2 kritik stok (complete),tekil: 1.87 / 1.62 / 1.56 sn; 15 sn tetiği aşan yığın: 0
+2026-12-07T15:21:12,Z8,tuketici_gecikmesi_maks,210,mesaj,3,104 olay/s; 3 tekrar × ~15629 Kafka mesajı; A2 kritik stok (complete),yığın bittiği anda Kafka'da olup işlenmemiş mesaj; tekil: 210 / 208 / 208; Spark maxOffsetsBehindLatest tekil: 0 / 0 / 0
+2026-12-07T15:26:47,Z11,kesinti_akis_is_kafka_mesaj,6011,kayıt,1,"6000 gönderilen, 50 olay/s, 18 sn Kafka kesintisi",z11-akis-is-kesinti-20261207-152236 → s3://islenmis/z11_akis_is_kesinti/20261207-152236/cikti; restart_mutabakat.py; tekrarlar dahil
+2026-12-07T15:26:47,Z11,kesinti_akis_is_kafka_tekil_gecerli,5991,kayıt,1,"6000 gönderilen, 50 olay/s, 18 sn Kafka kesintisi","z11-akis-is-kesinti-20261207-152236 → s3://islenmis/z11_akis_is_kesinti/20261207-152236/cikti; restart_mutabakat.py; geçerli mesaj 6002, Kafka'daki tekrar 11"
+2026-12-07T15:26:47,Z11,kesinti_akis_is_s3_satir,5991,kayıt,1,"6000 gönderilen, 50 olay/s, 18 sn Kafka kesintisi",z11-akis-is-kesinti-20261207-152236 → s3://islenmis/z11_akis_is_kesinti/20261207-152236/cikti; restart_mutabakat.py
+2026-12-07T15:26:47,Z11,kesinti_akis_is_kayip,0,kayıt,1,"6000 gönderilen, 50 olay/s, 18 sn Kafka kesintisi",Kafka'da geçerli olup S3'te olmayan sipariş; watermark'ın atabileceği 0
+2026-12-07T15:26:47,Z11,kesinti_akis_is_fazla,0,kayıt,1,"6000 gönderilen, 50 olay/s, 18 sn Kafka kesintisi",S3'te fazladan satır 0 + Kafka'da olmayan 0
+2026-12-07T15:28:42,Z8,yeniden_baslatma_durdurma_son_commit_yigin,3,yığın,1,z8-yeniden-baslatma-20261207-152720; 70. sn'de SIGINT,s3://islenmis/z8_yeniden_baslatma/20261207-152720/checkpoint/commits/
+2026-12-07T15:28:42,Z8,yeniden_baslatma_durdurma_son_commit_ofset_toplami,2575,ofset,1,z8-yeniden-baslatma-20261207-152720; 70. sn'de SIGINT,"4 bölümün bitiş ofsetleri toplamı: {""z8-yeniden-baslatma-20261207-152720"": {""0"": 434, ""1"": 615, ""2"": 389, ""3"": 1137}}; commit edilmemiş yığın: [4]"
+2026-12-07T15:31:56,Z8,yeniden_baslatma_kafka_mesaj,9432,kayıt,1,"9000 gönderilen, 50 olay/s, tekrar oranı 0.05, 70. sn'de durdurma",z8-yeniden-baslatma-20261207-152720 → s3://islenmis/z8_yeniden_baslatma/20261207-152720/cikti; restart_mutabakat.py; tekrarlar dahil
+2026-12-07T15:31:56,Z8,yeniden_baslatma_kafka_tekil_gecerli,8987,kayıt,1,"9000 gönderilen, 50 olay/s, tekrar oranı 0.05, 70. sn'de durdurma","z8-yeniden-baslatma-20261207-152720 → s3://islenmis/z8_yeniden_baslatma/20261207-152720/cikti; restart_mutabakat.py; geçerli mesaj 9419, Kafka'daki tekrar 432"
+2026-12-07T15:31:56,Z8,yeniden_baslatma_s3_satir,8987,kayıt,1,"9000 gönderilen, 50 olay/s, tekrar oranı 0.05, 70. sn'de durdurma",z8-yeniden-baslatma-20261207-152720 → s3://islenmis/z8_yeniden_baslatma/20261207-152720/cikti; restart_mutabakat.py
+2026-12-07T15:31:56,Z8,yeniden_baslatma_kayip,0,kayıt,1,"9000 gönderilen, 50 olay/s, tekrar oranı 0.05, 70. sn'de durdurma",Kafka'da geçerli olup S3'te olmayan sipariş; watermark'ın atabileceği 0
+2026-12-07T15:31:56,Z8,yeniden_baslatma_fazla,0,kayıt,1,"9000 gönderilen, 50 olay/s, tekrar oranı 0.05, 70. sn'de durdurma",S3'te fazladan satır 0 + Kafka'da olmayan 0
+2026-12-07T15:39:18,Z8,watermark_deneyi_gonderilen,15000,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",üreticinin 'toplam N olay' satırı; tekrarlar hariç
+2026-12-07T15:39:18,Z8,watermark_deneyi_kafka_mesaj,15028,kayıt,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",üretici tekrarı (aynı mesajın ikinci kopyası) 28
+2026-12-07T15:39:18,Z8,watermark_deneyi_gecersiz,26,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn","akis_is.py geçerlilik süzgecine takılan kirli kayıt (eksik/boş sipariş, mağaza, ürün, adet, fiyat)"
+2026-12-07T15:39:18,Z8,watermark_deneyi_gecerli_tekil,14974,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn","süzgeçten geçen tekil (olay_zamani, siparis_id); geçerli mesaj 15002"
+2026-12-07T15:39:18,Z8,watermark_2dk_cikti_tekil,14847,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",çıktı satırı 14847; yığın başına 750 mesaj (availableNow)
+2026-12-07T15:39:18,Z8,watermark_2dk_kacirilan,127,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",geçerli tekil − çıktı tekil
+2026-12-07T15:39:18,Z8,watermark_2dk_kacirilan_oran,0.8481,%,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn","kaçırılan / geçerli tekil; kayıp sınırı %0,1"
+2026-12-07T15:41:07,Z8,watermark_10dk_cikti_tekil,14886,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",çıktı satırı 14886; yığın başına 750 mesaj (availableNow)
+2026-12-07T15:41:07,Z8,watermark_10dk_kacirilan,88,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",geçerli tekil − çıktı tekil
+2026-12-07T15:41:07,Z8,watermark_10dk_kacirilan_oran,0.5877,%,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn","kaçırılan / geçerli tekil; kayıp sınırı %0,1"
+2026-12-07T15:42:52,Z8,watermark_30dk_cikti_tekil,14974,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",çıktı satırı 14974; yığın başına 750 mesaj (availableNow)
+2026-12-07T15:42:52,Z8,watermark_30dk_kacirilan,0,olay,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn",geçerli tekil − çıktı tekil
+2026-12-07T15:42:52,Z8,watermark_30dk_kacirilan_oran,0.0,%,1,"wm-senaryo-20261207-153237; geç oranı senaryo %1; 50 olay/s, 300 sn","kaçırılan / geçerli tekil; kayıp sınırı %0,1"
+2026-12-07T15:44:26,Z8,watermark_deneyi_gonderilen,15000,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",üreticinin 'toplam N olay' satırı; tekrarlar hariç
+2026-12-07T15:44:26,Z8,watermark_deneyi_kafka_mesaj,15032,kayıt,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",üretici tekrarı (aynı mesajın ikinci kopyası) 32
+2026-12-07T15:44:26,Z8,watermark_deneyi_gecersiz,27,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn","akis_is.py geçerlilik süzgecine takılan kirli kayıt (eksik/boş sipariş, mağaza, ürün, adet, fiyat)"
+2026-12-07T15:44:26,Z8,watermark_deneyi_gecerli_tekil,14973,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn","süzgeçten geçen tekil (olay_zamani, siparis_id); geçerli mesaj 15005"
+2026-12-07T15:44:26,Z8,watermark_2dk_cikti_tekil,11107,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",çıktı satırı 11107; yığın başına 750 mesaj (availableNow)
+2026-12-07T15:44:26,Z8,watermark_2dk_kacirilan,3866,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",geçerli tekil − çıktı tekil
+2026-12-07T15:44:26,Z8,watermark_2dk_kacirilan_oran,25.8198,%,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn","kaçırılan / geçerli tekil; kayıp sınırı %0,1"
+2026-12-07T15:46:12,Z8,watermark_10dk_cikti_tekil,12286,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",çıktı satırı 12286; yığın başına 750 mesaj (availableNow)
+2026-12-07T15:46:12,Z8,watermark_10dk_kacirilan,2687,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",geçerli tekil − çıktı tekil
+2026-12-07T15:46:12,Z8,watermark_10dk_kacirilan_oran,17.9456,%,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn","kaçırılan / geçerli tekil; kayıp sınırı %0,1"
+2026-12-07T15:47:53,Z8,watermark_30dk_cikti_tekil,14973,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",çıktı satırı 14973; yığın başına 750 mesaj (availableNow)
+2026-12-07T15:47:53,Z8,watermark_30dk_kacirilan,0,olay,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn",geçerli tekil − çıktı tekil
+2026-12-07T15:47:53,Z8,watermark_30dk_kacirilan_oran,0.0,%,1,"wm-gec30-20261207-153237; geç oranı %30; 50 olay/s, 300 sn","kaçırılan / geçerli tekil; kayıp sınırı %0,1"
+2026-12-07T15:49:16,Z7,atomik_overwrite_delta_satir_once,2987943,satır,1,s3a://islenmis/atomik_deney_delta_overwrite,"-1 = tablo okunamadı; veri dosyası 8, _temporary altında 0, _SUCCESS yok"
+2026-12-07T15:49:16,Z7,atomik_overwrite_delta_okunabilir_once,1,1/0,1,s3a://islenmis/atomik_deney_delta_overwrite,satır=2987943
+2026-12-07T15:49:50,Z7,atomik_overwrite_delta_satir_sonra,2987943,satır,1,s3a://islenmis/atomik_deney_delta_overwrite,"-1 = tablo okunamadı; veri dosyası 8, _temporary altında 0, _SUCCESS yok"
+2026-12-07T15:49:50,Z7,atomik_overwrite_delta_okunabilir_sonra,1,1/0,1,s3a://islenmis/atomik_deney_delta_overwrite,satır=2987943
+2026-12-07T15:50:13,Z7,atomik_overwrite_parquet_satir_once,2987943,satır,1,s3a://islenmis/atomik_deney_parquet_overwrite,"-1 = tablo okunamadı; veri dosyası 8, _temporary altında 0, _SUCCESS var"
+2026-12-07T15:50:13,Z7,atomik_overwrite_parquet_okunabilir_once,1,1/0,1,s3a://islenmis/atomik_deney_parquet_overwrite,satır=2987943
+2026-12-07T15:50:40,Z7,atomik_overwrite_parquet_satir_sonra,-1,satır,1,s3a://islenmis/atomik_deney_parquet_overwrite,"-1 = tablo okunamadı; veri dosyası 0, _temporary altında 1, _SUCCESS yok"
+2026-12-07T15:50:40,Z7,atomik_overwrite_parquet_okunabilir_sonra,0,1/0,1,s3a://islenmis/atomik_deney_parquet_overwrite,OKUNAMADI: [UNABLE_TO_INFER_SCHEMA] Unable to infer schema for Parquet. It must be specified manually.
+2026-12-07T15:52:47,Z2,codec_snappy_boyut,51.505,MB,3,2987943 temiz satır,partitionBy(tarih); tekil: 51.505 / 51.505 / 51.505 MB
+2026-12-07T15:52:47,Z2,codec_snappy_yazma_suresi,4.642,sn,3,2987943 temiz satır,"3 tur ortalaması; tekil: 5.089 / 4.121 / 4.717 sn; ısınma 11.591 sn (kaydedilmedi); tur sıraları: snappy,zstd,gzip | zstd,gzip,snappy | gzip,snappy,zstd | snappy,zstd,gzip"
+2026-12-07T15:52:47,Z2,codec_snappy_okuma_suresi,0.353,sn,3,2987943 temiz satır,magaza_id bazında adet toplamı; tekil: 0.378 / 0.353 / 0.328 sn; ısınma 1.462 sn
+2026-12-07T15:52:47,Z2,codec_zstd_boyut,38.549,MB,3,2987943 temiz satır,partitionBy(tarih); tekil: 38.549 / 38.549 / 38.549 MB
+2026-12-07T15:52:47,Z2,codec_zstd_yazma_suresi,5.286,sn,3,2987943 temiz satır,"3 tur ortalaması; tekil: 5.476 / 5.992 / 4.389 sn; ısınma 5.255 sn (kaydedilmedi); tur sıraları: snappy,zstd,gzip | zstd,gzip,snappy | gzip,snappy,zstd | snappy,zstd,gzip"
+2026-12-07T15:52:47,Z2,codec_zstd_okuma_suresi,0.403,sn,3,2987943 temiz satır,magaza_id bazında adet toplamı; tekil: 0.325 / 0.292 / 0.592 sn; ısınma 0.412 sn
+2026-12-07T15:52:47,Z2,codec_gzip_boyut,37.519,MB,3,2987943 temiz satır,partitionBy(tarih); tekil: 37.519 / 37.519 / 37.519 MB
+2026-12-07T15:52:47,Z2,codec_gzip_yazma_suresi,5.916,sn,3,2987943 temiz satır,"3 tur ortalaması; tekil: 7.762 / 5.817 / 4.169 sn; ısınma 4.857 sn (kaydedilmedi); tur sıraları: snappy,zstd,gzip | zstd,gzip,snappy | gzip,snappy,zstd | snappy,zstd,gzip"
+2026-12-07T15:52:47,Z2,codec_gzip_okuma_suresi,0.322,sn,3,2987943 temiz satır,magaza_id bazında adet toplamı; tekil: 0.335 / 0.332 / 0.299 sn; ısınma 0.434 sn
+2026-12-07T15:52:55,Z2,temiz_json_boyut,401.14,MB,1,2987943 temiz satır,"temiz veri JSON olarak, tarih bölümlü, 40 dosya; yazma 6.00 sn"
+2026-12-07T15:53:09,Z2,ayni_sorgu_json,2.361,sn,3,2987943 temiz satır (iki biçimde aynı satırlar),"urun_id bazında satış cirosu; tekil: 2.501 / 2.674 / 1.909 sn; ısınma 2.479 sn; tur sıraları: json,parquet_snappy,parquet_zstd | parquet_snappy,parquet_zstd,json | parquet_zstd,json,parquet_snappy | json,parquet_snappy,parquet_zstd"
+2026-12-07T15:53:09,Z2,ayni_sorgu_parquet_snappy,0.351,sn,3,2987943 temiz satır (iki biçimde aynı satırlar),"urun_id bazında satış cirosu; tekil: 0.406 / 0.309 / 0.339 sn; ısınma 1.018 sn; tur sıraları: json,parquet_snappy,parquet_zstd | parquet_snappy,parquet_zstd,json | parquet_zstd,json,parquet_snappy | json,parquet_snappy,parquet_zstd"
+2026-12-07T15:53:09,Z2,ayni_sorgu_parquet_zstd,0.547,sn,3,2987943 temiz satır (iki biçimde aynı satırlar),"urun_id bazında satış cirosu; tekil: 0.677 / 0.547 / 0.418 sn; ısınma 0.627 sn; tur sıraları: json,parquet_snappy,parquet_zstd | parquet_snappy,parquet_zstd,json | parquet_zstd,json,parquet_snappy | json,parquet_snappy,parquet_zstd"
+2026-12-07T15:54:23,Z7,delta_surum1_boyut,53.58,MB,1,"2987943 satır, satis_delta'nın birebir kopyası","s3a://tablolar/satis_delta sürüm 1'in etkin dosyaları, 112 dosya, 56179515 bayt (birebir kopyadan)"
+2026-12-07T15:54:23,Z4,delta_dosya_sayisi_once,112,dosya,1,"2987943 satır, satis_delta'nın birebir kopyası",OPTIMIZE öncesi etkin dosya (sürüm 1)
+2026-12-07T15:54:23,Z4,delta_ortalama_dosya_once,489.8,KB,1,"2987943 satır, satis_delta'nın birebir kopyası",toplam 56179515 bayt
+2026-12-07T15:54:23,Z4,delta_dosya_sayisi_sonra,14,dosya,1,"2987943 satır, satis_delta'nın birebir kopyası",OPTIMIZE sonrası etkin dosya (sürüm 2); DESCRIBE DETAIL numFiles 14
+2026-12-07T15:54:23,Z4,delta_ortalama_dosya_sonra,3626.6,KB,1,"2987943 satır, satis_delta'nın birebir kopyası",toplam 51991213 bayt
+2026-12-07T15:54:23,Z4,delta_optimize_suresi,10.73,sn,1,"2987943 satır, satis_delta'nın birebir kopyası","numFilesAdded 14, numFilesRemoved 112"
+2026-12-07T15:54:23,Z4,delta_sorgu_suresi_once,2.878,sn,3,"2987943 satır, satis_delta'nın birebir kopyası","OPTIMIZE öncesi (sürüm 1); tur=satis, urun_id bazında ciro; tekil: 4.099 / 2.679 / 1.856 sn; ısınma 5.902 sn; önce/sonra sırası her turda değişti"
+2026-12-07T15:54:23,Z4,delta_sorgu_suresi_sonra,1.136,sn,3,"2987943 satır, satis_delta'nın birebir kopyası","OPTIMIZE sonrası (sürüm 2); tur=satis, urun_id bazında ciro; tekil: 1.402 / 1.038 / 0.968 sn; ısınma 1.506 sn; önce/sonra sırası her turda değişti"
+2026-12-07T16:50:30,Z10,temiz_birim_fiyat_min,21.5,TL,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T16:50:30,Z10,temiz_birim_fiyat_maks,2494.93,TL,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T16:50:30,Z10,temiz_adet_min,1,adet,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T16:50:30,Z10,temiz_adet_maks,200,adet,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T16:50:30,Z10,temiz_tur_satis,2689595,kayıt,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T16:50:30,Z10,temiz_tur_stok_girisi,179152,kayıt,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T16:50:30,Z10,temiz_tur_iade,119196,kayıt,1,2987943 temiz satır (s3://islenmis/satis_parquet),Ek B veri sözlüğü; DuckDB
+2026-12-07T18:22:29,Z10,baslangic_stok_min,50,adet,1,500 ürün,s3://ham/satis_baslangic_stok.csv
+2026-12-07T18:22:29,Z10,baslangic_stok_medyan,129.0,adet,1,500 ürün,
+2026-12-07T18:22:29,Z10,baslangic_stok_maks,209,adet,1,500 ürün,
+2026-12-07T18:22:30,Z10,ortalama_adet_iade,3.0,adet/olay,1,2987943 temiz satır,"119196 olay, 357637 adet"
+2026-12-07T18:22:30,Z10,ortalama_adet_satis,3.0,adet/olay,1,2987943 temiz satır,"2689595 olay, 8071340 adet"
+2026-12-07T18:22:30,Z10,ortalama_adet_stok_girisi,110.1,adet/olay,1,2987943 temiz satır,"179152 olay, 19728704 adet"
+2026-12-07T18:22:30,Z10,negatif_stok_toplu_en_az_bir_an_urun,57,ürün,1,2987943 temiz satır,başlangıç stoğu + olay sırasıyla net değişim; 14 gün içinde en az bir an < 0
+2026-12-07T18:22:30,Z10,negatif_stok_toplu_donem_sonu_urun,0,ürün,1,2987943 temiz satır,dönem sonunda < 0
+2026-12-07T18:22:31,Z10,negatif_stok_akis_urun,10,ürün,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",A2: başlangıç stoğu + akıştaki net değişim < 0 (500 ürün)
+2026-12-07T18:22:31,Z10,akis_tur_bos_olay,25,olay,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",akis_is.py geçerlilik süzgeci tur alanını denetlemez
+2026-12-07T18:22:31,Z10,negatif_stok_akis_en_dusuk_urun,96,urun_id,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",
+2026-12-07T18:22:31,Z10,negatif_stok_akis_en_dusuk_baslangic,82,adet,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",urun_id=96
+2026-12-07T18:22:31,Z10,negatif_stok_akis_en_dusuk_satis,253,adet,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",urun_id=96
+2026-12-07T18:22:31,Z10,negatif_stok_akis_en_dusuk_iade,17,adet,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",urun_id=96
+2026-12-07T18:22:31,Z10,negatif_stok_akis_en_dusuk_giris,0,adet,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",urun_id=96
+2026-12-07T18:22:31,Z10,negatif_stok_akis_en_dusuk_anlik,-154,adet,1,"akış çıktısı 93125 tekil olay, 2026-12-07 17:12–18:19 UTC",urun_id=96

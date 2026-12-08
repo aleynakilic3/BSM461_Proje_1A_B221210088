@@ -1,12 +1,20 @@
-Kafka konusu: satislar
-  bölüm 0: ofset 404..493 (89 mesaj)
-  bölüm 1: ofset 580..702 (122 mesaj)
-  bölüm 2: ofset 360..444 (84 mesaj)
-  bölüm 3: ofset 1060..1265 (205 mesaj)
-Kafka toplam mesaj                     : 500
-Geçerlilik süzgecinden geçen mesaj      : 500
-Kafka tekil geçerli siparis_id          : 500
-S3 akış çıktısı satır                   : 500
-S3 tekil (olay_zamani, siparis_id)      : 500
+Kafka konusu: z8-yeniden-baslatma-20261207-152720
+  bölüm 0: ofset 0..1609 (1609 mesaj)
+  bölüm 1: ofset 0..2208 (2208 mesaj)
+  bölüm 2: ofset 0..1432 (1432 mesaj)
+  bölüm 3: ofset 0..4183 (4183 mesaj)
+Kafka toplam mesaj                     : 9432
+Geçerlilik süzgecinden geçen mesaj      : 9419
+Kafka tekil geçerli siparis_id          : 8987
+Kafka'daki tekrar (geçerli, aynı sipariş): 432
+S3 akış çıktısı (islenmis/z8_yeniden_baslatma/20261207-152720/cikti) satır : 8987
+S3 tekil (olay_zamani, siparis_id)      : 8987
 S3'te olup Kafka'da olmayan siparis_id  : 0
-Kafka'da olup S3'te olmayan siparis_id  : 0
+Kafka'da olup S3'te olmayan siparis_id  : 0 (bunların watermark'ın atabileceği: 0)
+S3'te birden çok kez yazılan sipariş    : 0 (fazladan satır 0)
+SONUÇ: kayıp 0 · fazla 0
+    📏 [Z8] yeniden_baslatma_kafka_mesaj = 9432 kayıt
+    📏 [Z8] yeniden_baslatma_kafka_tekil_gecerli = 8987 kayıt
+    📏 [Z8] yeniden_baslatma_s3_satir = 8987 kayıt
+    📏 [Z8] yeniden_baslatma_kayip = 0 kayıt
+    📏 [Z8] yeniden_baslatma_fazla = 0 kayıt

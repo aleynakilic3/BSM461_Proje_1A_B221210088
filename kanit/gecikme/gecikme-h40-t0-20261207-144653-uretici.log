@@ -1,0 +1,17 @@
+→ Kafka 'gecikme-h40-t0-20261207-144653' · acks=all · idempotent=açık
+→ Kafka 'gecikme-h40-t0-20261207-144653' konusuna saniyede ~40 olay · geç oranı 0.01 (en fazla 30 dk) · Ctrl+C ile dur
+  400 olay gönderildi
+  800 olay gönderildi
+  1.200 olay gönderildi
+  1.600 olay gönderildi
+  2.000 olay gönderildi
+  2.400 olay gönderildi
+  2.800 olay gönderildi
+  3.200 olay gönderildi
+  3.600 olay gönderildi
+  4.000 olay gönderildi
+  4.400 olay gönderildi
+  4.800 olay gönderildi
+  5.200 olay gönderildi
+  5.600 olay gönderildi
+✓ toplam 6.000 olay

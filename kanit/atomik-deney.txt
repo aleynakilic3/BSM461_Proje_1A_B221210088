@@ -1,7 +1,77 @@
-﻿=== 1. HAZIRLA ===
-HAZIR: delta ba┼şlang─▒├ğ=1000
-HAZIR: parquet ba┼şlang─▒├ğ=1000
+=== 1. HAZIRLA ===
+HAZIR: delta başlangıç=1000
+HAZIR: parquet başlangıç=1000
 === 2. YAZ -> CALISIRKEN Ctrl+C (SIGINT) ILE KESILDI ===
 === 3. DOGRULA ===
-SONU├ç: delta sat─▒r=1000
-SONU├ç: parquet sat─▒r=1000
+SONUÇ: delta satır=1000
+SONUÇ: parquet satır=1000
+
+=== OVERWRITE DENEYİ (2026-12-07 15:48 UTC) — is/atomik_deney.sh, kesinti: yazma başladıktan 10 sn sonra SIGINT ===
+--- delta ---
+HAZIR: delta kip=overwrite başlangıç=2987943
+KLASÖR: delta kip=overwrite veri dosyası 8, _temporary altında 0, _SUCCESS yok
+SONUÇ: delta kip=overwrite satır=2987943
++-------+-------------------+---------+--------------------------------------+
+|version|timestamp          |operation|operationParameters                   |
++-------+-------------------+---------+--------------------------------------+
+|0      |2026-12-07 15:48:57|WRITE    |{mode -> Overwrite, partitionBy -> []}|
++-------+-------------------+---------+--------------------------------------+
+    📏 [Z7] atomik_overwrite_delta_satir_once = 2987943 satır
+    📏 [Z7] atomik_overwrite_delta_okunabilir_once = 1 1/0
+15:49:34 UTC: yazma işine SIGINT (Ctrl+C) gönderildi
+YAZIM BAŞLADI: delta kip=overwrite 15:49:23 UTC
+ERROR:root:Exception while sending command.
+RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+ERROR:root:Exception while sending command.
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o29.sc
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+py4j.protocol.Py4JError: An error occurred while calling o49.save
+15:49:34 ERROR Executor: Exception in task 5.0 in stage 8.0 (TID 59): /tmp/blockmgr-59f06b9b-bd15-4f6f-b0d6-4d4f82dd7a77/2c/shuffle_2_59_0.index.6a3c8fc7-24cf-498e-a815-d58a445a0988 (No such file or directory)
+KLASÖR: delta kip=overwrite veri dosyası 8, _temporary altında 0, _SUCCESS yok
+SONUÇ: delta kip=overwrite satır=2987943
++-------+-------------------+---------+--------------------------------------+
+|version|timestamp          |operation|operationParameters                   |
++-------+-------------------+---------+--------------------------------------+
+|0      |2026-12-07 15:48:57|WRITE    |{mode -> Overwrite, partitionBy -> []}|
++-------+-------------------+---------+--------------------------------------+
+    📏 [Z7] atomik_overwrite_delta_satir_sonra = 2987943 satır
+    📏 [Z7] atomik_overwrite_delta_okunabilir_sonra = 1 1/0
+--- parquet ---
+HAZIR: parquet kip=overwrite başlangıç=2987943
+KLASÖR: parquet kip=overwrite veri dosyası 8, _temporary altında 0, _SUCCESS var
+SONUÇ: parquet kip=overwrite satır=2987943
+    📏 [Z7] atomik_overwrite_parquet_satir_once = 2987943 satır
+    📏 [Z7] atomik_overwrite_parquet_okunabilir_once = 1 1/0
+15:50:32 UTC: yazma işine SIGINT (Ctrl+C) gönderildi
+YAZIM BAŞLADI: parquet kip=overwrite 15:50:21 UTC
+ERROR:root:Exception while sending command.
+RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+ERROR:root:Exception while sending command.
+    raise Py4JError(
+py4j.protocol.Py4JError: An error occurred while calling o29.sc
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+org.apache.spark.SparkException: Job 2 cancelled because SparkContext was shut down
+java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-f00c0312-34d3-472d-a03e-517161e03f0a/1d/shuffle_0_9_0.data,offset=3368450,length=374404]
+Caused by: java.io.FileNotFoundException: /tmp/blockmgr-f00c0312-34d3-472d-a03e-517161e03f0a/1d/shuffle_0_9_0.data (No such file or directory)
+org.apache.spark.shuffle.FetchFailedException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-f00c0312-34d3-472d-a03e-517161e03f0a/1d/shuffle_0_9_0.data,offset=3368450,length=374404]
+Caused by: java.io.IOException: Error in reading FileSegmentManagedBuffer[file=/tmp/blockmgr-f00c0312-34d3-472d-a03e-517161e03f0a/1d/shuffle_0_9_0.data,offset=3368450,length=374404]
+Caused by: java.io.FileNotFoundException: /tmp/blockmgr-f00c0312-34d3-472d-a03e-517161e03f0a/1d/shuffle_0_9_0.data (No such file or directory)
+java.lang.IllegalStateException: Connection pool shut down
+KLASÖR: parquet kip=overwrite veri dosyası 0, _temporary altında 1, _SUCCESS yok
+SONUÇ: parquet kip=overwrite OKUNAMADI: [UNABLE_TO_INFER_SCHEMA] Unable to infer schema for Parquet. It must be specified manually.
+    📏 [Z7] atomik_overwrite_parquet_satir_sonra = -1 satır
+    📏 [Z7] atomik_overwrite_parquet_okunabilir_sonra = 0 1/0
+
+YORUM (overwrite):
+- Delta: yazma 10. saniyede kesildi ("YAZIM TAMAMLANDI" yok). Tablo kesintiden sonra da 2.987.943 satırla okunuyor;
+  DESCRIBE HISTORY yalnızca sürüm 0'ı gösteriyor, yarım kalan overwrite commit edilmediği için tabloya hiç girmedi.
+- Çıplak Parquet: overwrite, eski dosyaları iş başlarken sildi; kesintiden sonra klasörde 0 veri dosyası ve
+  1 _temporary dosyası kaldı, tablo okunamıyor (UNABLE_TO_INFER_SCHEMA). Eski 2.987.943 satır da yeni satırlar da yok.
+- Sayılar: kanit/olcumler.csv, Z7, atomik_overwrite_{delta,parquet}_{satir,okunabilir}_{once,sonra} (-1 = okunamadı).

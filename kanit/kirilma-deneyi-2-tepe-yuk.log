@@ -1,0 +1,46 @@
+# Kırılma deneyi 2 — tepe yük (80 ve 104 olay/s). Kaynak: kanit/gecikme/deney-20261207-144653.log
+# Komut: HIZLAR="40 80 104" TEKRAR=3 SURE=150 bash is/gecikme_deneyi.sh
+
+14:46:53 Gecikme deneyi başladı · hızlar: 40 80 104 · tekrar: 3 · üretici süresi: 150 sn
+15:00:41 ── hız 80 olay/s, tekrar 1 (ölçüm) · konu gecikme-h80-t1-20261207-144653
+Created topic gecikme-h80-t1-20261207-144653.
+15:00:52 akış işi hazır; üretici başlıyor
+15:03:27 üretici bitti: toplam 12.000 olay
+15:04:06 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h80-t1-20261207-144653 · magaza_ciro: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.27 sn, p95 15.17 sn, maks 15.84 sn · 11 yığın, süre ort 891 ms / maks 1591 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+gecikme-h80-t1-20261207-144653 · kritik_stok: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.4 sn, p95 15.3 sn, maks 16.03 sn · 11 yığın, süre ort 1038 ms / maks 1683 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+15:04:06 ── hız 80 olay/s, tekrar 2 (ölçüm) · konu gecikme-h80-t2-20261207-144653
+Created topic gecikme-h80-t2-20261207-144653.
+15:04:16 akış işi hazır; üretici başlıyor
+15:06:51 üretici bitti: toplam 12.000 olay
+15:07:31 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h80-t2-20261207-144653 · magaza_ciro: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.35 sn, p95 15.09 sn, maks 15.83 sn · 11 yığın, süre ort 938 ms / maks 1769 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+gecikme-h80-t2-20261207-144653 · kritik_stok: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.44 sn, p95 15.2 sn, maks 15.91 sn · 11 yığın, süre ort 1041 ms / maks 1872 ms, tetiği aşan 0 · bekleyen maks 160 mesaj
+15:07:31 ── hız 80 olay/s, tekrar 3 (ölçüm) · konu gecikme-h80-t3-20261207-144653
+Created topic gecikme-h80-t3-20261207-144653.
+15:07:41 akış işi hazır; üretici başlıyor
+15:10:16 üretici bitti: toplam 12.000 olay
+15:10:56 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h80-t3-20261207-144653 · magaza_ciro: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.3 sn, p95 15.15 sn, maks 15.51 sn · 11 yığın, süre ort 875 ms / maks 1528 ms, tetiği aşan 0 · bekleyen maks 161 mesaj
+gecikme-h80-t3-20261207-144653 · kritik_stok: 12021 mesaj (eşleşmeyen 0) · gecikme p50 8.35 sn, p95 15.24 sn, maks 15.61 sn · 11 yığın, süre ort 960 ms / maks 1593 ms, tetiği aşan 0 · bekleyen maks 161 mesaj
+15:10:56 ── hız 104 olay/s, tekrar 1 (ölçüm) · konu gecikme-h104-t1-20261207-144653
+Created topic gecikme-h104-t1-20261207-144653.
+15:11:06 akış işi hazır; üretici başlıyor
+15:13:41 üretici bitti: toplam 15.600 olay
+15:14:21 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h104-t1-20261207-144653 · magaza_ciro: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.31 sn, p95 15.32 sn, maks 16.14 sn · 11 yığın, süre ort 969 ms / maks 1791 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+gecikme-h104-t1-20261207-144653 · kritik_stok: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.4 sn, p95 15.38 sn, maks 16.29 sn · 11 yığın, süre ort 1065 ms / maks 1874 ms, tetiği aşan 0 · bekleyen maks 210 mesaj
+15:14:21 ── hız 104 olay/s, tekrar 2 (ölçüm) · konu gecikme-h104-t2-20261207-144653
+Created topic gecikme-h104-t2-20261207-144653.
+15:14:32 akış işi hazır; üretici başlıyor
+15:17:07 üretici bitti: toplam 15.600 olay
+15:17:47 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h104-t2-20261207-144653 · magaza_ciro: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.26 sn, p95 15.06 sn, maks 15.82 sn · 11 yığın, süre ort 914 ms / maks 1568 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+gecikme-h104-t2-20261207-144653 · kritik_stok: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.33 sn, p95 15.15 sn, maks 15.91 sn · 11 yığın, süre ort 993 ms / maks 1625 ms, tetiği aşan 0 · bekleyen maks 208 mesaj
+15:17:47 ── hız 104 olay/s, tekrar 3 (ölçüm) · konu gecikme-h104-t3-20261207-144653
+Created topic gecikme-h104-t3-20261207-144653.
+15:17:56 akış işi hazır; üretici başlıyor
+15:20:31 üretici bitti: toplam 15.600 olay
+15:21:11 akış işi durdu; 'falling behind' uyarısı: 0 kez
+gecikme-h104-t3-20261207-144653 · magaza_ciro: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.3 sn, p95 15.27 sn, maks 15.92 sn · 11 yığın, süre ort 845 ms / maks 1483 ms, tetiği aşan 0 · bekleyen maks 105 mesaj
+gecikme-h104-t3-20261207-144653 · kritik_stok: 15629 mesaj (eşleşmeyen 0) · gecikme p50 8.37 sn, p95 15.33 sn, maks 16.01 sn · 11 yığın, süre ort 967 ms / maks 1560 ms, tetiği aşan 0 · bekleyen maks 208 mesaj

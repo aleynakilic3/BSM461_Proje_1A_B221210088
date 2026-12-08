@@ -1,5 +1,6 @@
 FROM python:3.12-slim
-# Üretici, doğrulama ve arama örneği için gereken Python kütüphaneleri.
+# Üretici, doğrulama, arama örneği, grafik ve pano betikleri için gereken Python kütüphaneleri.
+# matplotlib: analiz/*.py, is/grafik_uret.py ve analiz/pano.py için (kitin imajında yoktu).
 # Bilgisayarınıza Python kurmanız gerekmez; hepsi bu kapsayıcının içinde çalışır.
 RUN pip install --no-cache-dir \
       confluent-kafka==2.6.1 \
@@ -8,7 +9,8 @@ RUN pip install --no-cache-dir \
       pyarrow==18.0.0 \
       duckdb==1.1.3 \
       elasticsearch==8.15.1 \
-      pymongo==4.10.1
+      pymongo==4.10.1 \
+      matplotlib==3.9.2
 WORKDIR /kit
 # DuckDB'nin S3 eklentisini imaja göm: kapsayıcı yeniden oluşturulunca yeniden indirilmesin,
 # internet yokken de çalışsın (indirme ara sıra "Failed to read connection" ile düşüyordu).

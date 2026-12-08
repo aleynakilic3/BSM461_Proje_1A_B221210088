@@ -1,0 +1,19 @@
+15:22:57 → Kafka 'z11-akis-is-kesinti-20261207-152236' · acks=all · idempotent=açık
+15:22:57 → Kafka 'z11-akis-is-kesinti-20261207-152236' konusuna saniyede ~50 olay · geç oranı 0.01 (en fazla 30 dk) · Ctrl+C ile dur
+15:23:07   500 olay gönderildi
+15:23:17   1.000 olay gönderildi
+15:23:27   1.500 olay gönderildi
+15:23:37 %6|1796657017.826|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Disconnected (after 40114ms in state UP)
+15:23:37   2.000 olay gönderildi
+15:23:37 %3|1796657017.912|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 0ms in state CONNECT)
+15:23:38 %3|1796657018.170|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+15:23:39 %3|1796657019.444|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 93ms in state CONNECT)
+15:23:47   2.500 olay gönderildi
+15:23:58   3.000 olay gönderildi
+15:24:02 %3|1796657042.187|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.18.0.2:29092 failed: Connection refused (after 1ms in state CONNECT)
+15:24:08   3.500 olay gönderildi
+15:24:18   4.000 olay gönderildi
+15:24:28   4.500 olay gönderildi
+15:24:38   5.000 olay gönderildi
+15:24:48   5.500 olay gönderildi
+15:24:57 ✓ toplam 6.000 olay

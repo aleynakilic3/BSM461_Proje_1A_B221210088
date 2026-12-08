@@ -22,7 +22,7 @@ kutular = {
     "kuyruk": (52, 44, "Günlük / Kuyruk", "Apache Kafka 4.0.0\n(KRaft, 1 düğüm)\nkonu satislar\n4 bölüm · RF = 1", "#e3f2fd"),
     "akis": (77, 44, "Akış işleme", "Spark 3.5.3 Structured\nStreaming · akis_is.py\n10 dk pencere · 30 dk\nwatermark · dropDuplicates", "#e8f5e9"),
     "servis": (102, 44, "Servis deposu", "MongoDB 7.0\nurun_ozet (500)\nmagaza_ozet (20)\nunique indeks", "#fff3e0"),
-    "sunum": (127, 44, "Sunum", "Python + DuckDB 1.1.3\n+ matplotlib grafikleri\nakış uyarıları: konsol\n(15 sn tetik)", "#f3e5f5"),
+    "sunum": (127, 44, "Sunum", "pano: analiz/pano.py\n(kendini 60 sn’de yenileyen\nHTML; S3 + MongoDB)\nDuckDB 1.1.3 + matplotlib\nakış uyarıları: konsol", "#f3e5f5"),
     "ham": (27, 6, "Ham depolama (nesne deposu)", "SeaweedFS 4.48 (S3 API)\ns3://ham/satis/tarih=…/ JSONL\ns3://islenmis · s3://tablolar", "#eceff1"),
     "toplu": (77, 6, "Toplu işleme", "Spark 3.5.3 + Delta Lake 3.2.1\ntoplu_is.py: temizle → Parquet\n→ Delta (2 sürüm) → join + topla", "#e8f5e9"),
 }

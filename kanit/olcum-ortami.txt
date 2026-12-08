@@ -1,0 +1,37 @@
+ÖLÇÜM ORTAMI — ölçümlerin alındığı makineler (rapor Bölüm 4)
+Kayıt zamanı: 2026-12-07T18:36:07Z
+Düzeltme (7 Aralık 2026): 1 Aralık ölçümleri ilk sürümde Ebrar'ın bilgisayarına yazılmıştı; GitHub Codespaces'te alındıkları için 1. ortama taşındı.
+
+1) GitHub Codespaces
+   Ölçümler: 1 Aralık 2026 (toplu işin ilk çalıştırması: boyutlar, kirli veri sayımları, aşama ve sorgu süreleri,
+   toplam süre 143,5 sn; olcumler.csv'de 2026-12-01 tarihli 48 satır)
+   Terminal yolu: /workspaces/BSM461_Proje_1A_B221210088 (grup üyesinin beyanı)
+   Makine türü (çekirdek, bellek) kaydedilmedi.
+
+2) Ebrar Ceren TAŞÇI'nın bilgisayarı
+   Ölçümler: yalnız 7 Aralık 2026 (bütün ölçümler, sıfırdan çalıştırma)
+   $ sysctl -n machdep.cpu.brand_string hw.ncpu hw.memsize
+   Apple M3
+   8
+   17179869184
+   (hw.memsize 17179869184 bayt = 16 GiB)
+   $ sw_vers -productVersion
+   26.1
+   $ docker info --format '{{.NCPU}} {{.MemTotal}} {{.OperatingSystem}} {{.ServerVersion}}'
+   8 8319705088 Docker Desktop 29.9.3
+   (Docker Desktop'a ayrılan: 8 CPU, 8319705088 bayt = 7,75 GiB)
+   Not: değerler 7 Aralık 2026'da okundu.
+
+3) Aleyna KILIÇ'ın bilgisayarı
+   Ölçümler: 2–5 Aralık 2026 (toplu işin dört çalıştırması, bölümleme ve tuzlama, performans kararı,
+   görev dağılımı, MongoDB gecikmesi, atomik append, Kırılma deneyi 1 ve tekrarı, indeks deneyi)
+   İşlemci, bellek ve Docker belleği kaydedilmedi.
+
+Toplu iş toplam süresi (kanit/olcumler.csv, Z5) makineye göre:
+   2026-12-01 17:48 UTC  143,5 sn  1 (Codespaces)
+   2026-12-02 16:41 UTC  158,1 sn  3 (Aleyna)
+   2026-12-04 20:29 UTC  144,6 sn  3 (Aleyna)
+   2026-12-04 20:34 UTC  148,7 sn  3 (Aleyna)
+   2026-12-04 21:34 UTC  158,2 sn  3 (Aleyna)
+   2026-12-07 14:41 UTC  111,9 sn  2 (Ebrar)
+   Tam yeniden işleme tahmini (hesap, 1261 × süre): Codespaces 50,3 saat; Aleyna 50,7–55,4 saat; Ebrar 39,2 saat.

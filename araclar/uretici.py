@@ -312,7 +312,10 @@ def akis(a, olay, anahtar, r):
 def toplu(a, olay, r):
     istemci = s3()
     gun_sayisi = a.gun
-    bitis = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    if a.bitis:                                   # verinin bittiği gün sabitlenirse aynı veri her gün üretilir
+        bitis = datetime.strptime(a.bitis, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    else:
+        bitis = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
     gunler = [bitis - timedelta(days=g) for g in range(gun_sayisi, 0, -1)]
     g = veri_ayarlari(a.grup, a.sablon)
     gun_ag = g.get("gun_agirlik", [1.0] * 7)                           # Pzt…Paz
@@ -368,6 +371,8 @@ if __name__ == "__main__":
     ap.add_argument("--acks", default="all", choices=["0", "1", "all"], help="akış: üretici onayı (varsayılan all)")
     ap.add_argument("--idempotent-kapali", action="store_true", help="akış: idempotent üreticiyi kapat")
     ap.add_argument("--ekle", action="store_true", help="toplu: eski veriyi silmeden üstüne ekle")
+    ap.add_argument("--bitis", default=None, help="toplu: son günden sonraki gün, YYYY-MM-DD (varsayılan: bugün). "
+                    "Olay içeriği tarihe bağlıdır; aynı veriyi başka bir gün yeniden üretmek için sabitleyin")
     ap.add_argument("--kirli-orani", type=float, default=0.002, help="kusurlu kayıt oranı")
     ap.add_argument("--tekrar-orani", type=float, default=0.002, help="iki kez gönderilen olay oranı")
     ap.add_argument("--tohum", type=int, default=None, help="rastgelelik tohumu (varsayılan: grup kodundan)")

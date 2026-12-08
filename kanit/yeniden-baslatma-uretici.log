@@ -1,0 +1,21 @@
+→ Kafka 'z8-yeniden-baslatma-20261207-152720' · acks=all · idempotent=açık
+→ Kafka 'z8-yeniden-baslatma-20261207-152720' konusuna saniyede ~50 olay · geç oranı 0.01 (en fazla 30 dk) · Ctrl+C ile dur
+%4|1796657251.628|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:29092/1: Broker: Coordinator load in progress: retrying
+  500 olay gönderildi
+  1.000 olay gönderildi
+  1.500 olay gönderildi
+  2.000 olay gönderildi
+  2.500 olay gönderildi
+  3.000 olay gönderildi
+  3.500 olay gönderildi
+  4.000 olay gönderildi
+  4.500 olay gönderildi
+  5.000 olay gönderildi
+  5.500 olay gönderildi
+  6.000 olay gönderildi
+  6.500 olay gönderildi
+  7.000 olay gönderildi
+  7.500 olay gönderildi
+  8.000 olay gönderildi
+  8.500 olay gönderildi
+✓ toplam 9.000 olay

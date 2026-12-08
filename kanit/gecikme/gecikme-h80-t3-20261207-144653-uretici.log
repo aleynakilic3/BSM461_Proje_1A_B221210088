@@ -1,0 +1,17 @@
+→ Kafka 'gecikme-h80-t3-20261207-144653' · acks=all · idempotent=açık
+→ Kafka 'gecikme-h80-t3-20261207-144653' konusuna saniyede ~80 olay · geç oranı 0.01 (en fazla 30 dk) · Ctrl+C ile dur
+  800 olay gönderildi
+  1.600 olay gönderildi
+  2.400 olay gönderildi
+  3.200 olay gönderildi
+  4.000 olay gönderildi
+  4.800 olay gönderildi
+  5.600 olay gönderildi
+  6.400 olay gönderildi
+  7.200 olay gönderildi
+  8.000 olay gönderildi
+  8.800 olay gönderildi
+  9.600 olay gönderildi
+  10.400 olay gönderildi
+  11.200 olay gönderildi
+✓ toplam 12.000 olay

@@ -1,0 +1,38 @@
+15:32:37 Watermark deneyi: hız 50 olay/s, süre 300 sn, iki oran aynı anda üretiliyor
+Created topic wm-senaryo-20261207-153237.
+Created topic wm-gec30-20261207-153237.
+15:37:41 senaryo %1: geç oranı 0.01 · gönderilen 15000
+[senaryo %1] watermark 2 dk · gönderilen 15000 · Kafka mesaj 15028 (üretici tekrarı 28) · geçersiz (süzgeç) 26 · geçerli tekil 14974 · çıktı 14847 (satır 14847) · kaçırılan 127 (%0.8481)
+    📏 [Z8] watermark_deneyi_gonderilen = 15000 olay
+    📏 [Z8] watermark_deneyi_kafka_mesaj = 15028 kayıt
+    📏 [Z8] watermark_deneyi_gecersiz = 26 olay
+    📏 [Z8] watermark_deneyi_gecerli_tekil = 14974 olay
+    📏 [Z8] watermark_2dk_cikti_tekil = 14847 olay
+    📏 [Z8] watermark_2dk_kacirilan = 127 olay
+    📏 [Z8] watermark_2dk_kacirilan_oran = 0.8481 %
+[senaryo %1] watermark 10 dk · gönderilen 15000 · Kafka mesaj 15028 (üretici tekrarı 28) · geçersiz (süzgeç) 26 · geçerli tekil 14974 · çıktı 14886 (satır 14886) · kaçırılan 88 (%0.5877)
+    📏 [Z8] watermark_10dk_cikti_tekil = 14886 olay
+    📏 [Z8] watermark_10dk_kacirilan = 88 olay
+    📏 [Z8] watermark_10dk_kacirilan_oran = 0.5877 %
+[senaryo %1] watermark 30 dk · gönderilen 15000 · Kafka mesaj 15028 (üretici tekrarı 28) · geçersiz (süzgeç) 26 · geçerli tekil 14974 · çıktı 14974 (satır 14974) · kaçırılan 0 (%0.0)
+    📏 [Z8] watermark_30dk_cikti_tekil = 14974 olay
+    📏 [Z8] watermark_30dk_kacirilan = 0 olay
+    📏 [Z8] watermark_30dk_kacirilan_oran = 0.0 %
+15:42:52 %30: geç oranı 0.3 · gönderilen 15000
+[%30] watermark 2 dk · gönderilen 15000 · Kafka mesaj 15032 (üretici tekrarı 32) · geçersiz (süzgeç) 27 · geçerli tekil 14973 · çıktı 11107 (satır 11107) · kaçırılan 3866 (%25.8198)
+    📏 [Z8] watermark_deneyi_gonderilen = 15000 olay
+    📏 [Z8] watermark_deneyi_kafka_mesaj = 15032 kayıt
+    📏 [Z8] watermark_deneyi_gecersiz = 27 olay
+    📏 [Z8] watermark_deneyi_gecerli_tekil = 14973 olay
+    📏 [Z8] watermark_2dk_cikti_tekil = 11107 olay
+    📏 [Z8] watermark_2dk_kacirilan = 3866 olay
+    📏 [Z8] watermark_2dk_kacirilan_oran = 25.8198 %
+[%30] watermark 10 dk · gönderilen 15000 · Kafka mesaj 15032 (üretici tekrarı 32) · geçersiz (süzgeç) 27 · geçerli tekil 14973 · çıktı 12286 (satır 12286) · kaçırılan 2687 (%17.9456)
+    📏 [Z8] watermark_10dk_cikti_tekil = 12286 olay
+    📏 [Z8] watermark_10dk_kacirilan = 2687 olay
+    📏 [Z8] watermark_10dk_kacirilan_oran = 17.9456 %
+[%30] watermark 30 dk · gönderilen 15000 · Kafka mesaj 15032 (üretici tekrarı 32) · geçersiz (süzgeç) 27 · geçerli tekil 14973 · çıktı 14973 (satır 14973) · kaçırılan 0 (%0.0)
+    📏 [Z8] watermark_30dk_cikti_tekil = 14973 olay
+    📏 [Z8] watermark_30dk_kacirilan = 0 olay
+    📏 [Z8] watermark_30dk_kacirilan_oran = 0.0 %
+15:47:54 Deney bitti

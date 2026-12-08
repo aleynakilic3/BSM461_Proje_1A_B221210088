@@ -1,7 +1,16 @@
 # -*- coding: utf-8 -*-
-"""BSM 461 - Rapor ve Sunum Grafikleri Üreticisi (Z9 & Z10)"""
+"""BSM 461 - Rapor ve Sunum Grafikleri Üreticisi (Z9 & Z10)
+
+Grafik 1 ve 2 ölçüm değerlerini kanit/olcumler.csv'den okur; grafik 3 ve 4 S3'teki temiz Parquet'ten hesaplanır.
+Çalıştırma: docker compose exec araclar python is/grafik_uret.py
+"""
+import csv
 import os
+
 import duckdb
+import matplotlib
+
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 plt.rcParams["figure.dpi"] = 180
@@ -18,34 +27,56 @@ con.execute("""
     SET s3_secret_access_key='bsm461-gizli';
 """)
 
-# 1. Grafik: Ham JSONL vs Parquet Boyut Karşılaştırması (Z1 & Z2)
+# ── Ölçüm değerleri betiğe elle yazılmaz: kanit/olcumler.csv'den okunur (her ölçümün son kaydı) ──
+OLCUMLER = list(csv.DictReader(open("kanit/olcumler.csv", encoding="utf-8")))
+
+
+def olcum(ad, bilesen=None, veri_icerir=None):
+    """Ölçümün kanit/olcumler.csv'deki son değeri; yoksa None."""
+    satirlar = [r for r in OLCUMLER if r["olcum"] == ad and (bilesen is None or r["bilesen"] == bilesen)
+                and (veri_icerir is None or veri_icerir in r["veri"])]
+    return float(satirlar[-1]["deger"]) if satirlar else None
+
+
+# 1. Grafik: Ham JSONL vs Parquet vs Delta boyutu (Z1 & Z2) — olcumler.csv: Z2, Z4, Z7
+ham_mb, pq_mb, delta_mb = olcum("ham_json_boyut"), olcum("parquet_snappy_boyut"), olcum("delta_surum1_boyut")
+ham_dosya, pq_dosya = int(olcum("ham_json_dosya_sayisi")), int(olcum("parquet_dosya_sayisi"))
+bicimler = [f"Ham JSONL\n({ham_dosya} dosya)", f"Parquet snappy\n({pq_dosya} dosya)", "Delta Lake\n(sürüm 1)"]
+boyutlar = [ham_mb, pq_mb, delta_mb]
 fig, ax = plt.subplots(figsize=(7, 4))
-bicimler = ["Ham JSONL\n(14 Dosya)", "Parquet Snappy\n(113 Dosya)", "Delta Lake\n(Sürüm 1)"]
-boyutlar = [439.89, 53.61, 53.61]
-renkler = ["#d9534f", "#2e7d32", "#1565c0"]
-bars = ax.bar(bicimler, boyutlar, color=renkler, width=0.5)
-ax.set_ylabel("Depolama Boyutu (MB)")
-ax.set_title("3.000.000 Satır Veri Depolama Boyutu Karşılaştırması (%87.8 Tasarruf)")
-ax.set_ylim(0, 500)
+bars = ax.bar(bicimler, boyutlar, color=["#d9534f", "#2e7d32", "#1565c0"], width=0.5)
+ax.set_ylabel("Depolama boyutu (MiB)")
+ax.set_title(f"3.000.000 ham satır: depolama boyutu (Parquet/JSON = %{100 * pq_mb / ham_mb:.1f})")
+ax.set_ylim(0, ham_mb * 1.15)
 for bar, val in zip(bars, boyutlar):
-    ax.text(bar.get_x() + bar.get_width()/2, val + 10, f"{val:.2f} MB", ha="center", fontweight="bold")
+    ax.text(bar.get_x() + bar.get_width() / 2, val + ham_mb * 0.02, f"{val:.2f} MiB", ha="center", fontweight="bold")
+ax.text(0.99, -0.16, "kaynak: kanit/olcumler.csv", transform=ax.transAxes, ha="right", fontsize=7, color="#666")
 plt.tight_layout()
 plt.savefig("kanit/grafik_1_depolama_boyut.png")
 plt.close()
 
-# 2. Grafik: Watermark Süresine Göre Veri Kaybı ve SLA Sınırı (Z8 & Z11)
-fig, ax = plt.subplots(figsize=(7, 4))
-wm_etiketler = ["2 Dakika", "10 Dakika", "30 Dakika (Seçilen)"]
-kayip_oranlari = [0.69, 0.51, 0.00]  # ölçüm: kanit/olcumler.csv watermark_*_cikti_disi_oran
-wm_renkler = ["#c62828", "#ef6c00", "#2e7d32"]
-bars = ax.bar(wm_etiketler, kayip_oranlari, color=wm_renkler, width=0.45)
-ax.axhline(0.10, color="#111111", linestyle="--", linewidth=1.5, label="Senaryo Kartı Kayıp Sınırı (%0.10)")
-ax.set_ylabel("Kaybedilen Geç Veri Oranı (%)")
-ax.set_title("Z11 Kırılma Deneyi 2: Watermark Süresine Göre Veri Kaybı")
-ax.set_ylim(0, 0.95)
-ax.legend()
-for bar, val in zip(bars, kayip_oranlari):
-    ax.text(bar.get_x() + bar.get_width()/2, val + 0.03, f"%{val:.2f}", ha="center", fontweight="bold")
+# 2. Grafik: Watermark süresine göre kaçırılan olay oranı, iki geç veri oranı (Z8 & Z11) — olcumler.csv: Z8
+sureler = [2, 10, 30]
+oranlar = {}
+for etiket, anahtar in (("Senaryo kartı (%1 geç)", "geç oranı senaryo"), ("--gec-orani 0.3 (%30 geç)", "geç oranı %30")):
+    oranlar[etiket] = [olcum(f"watermark_{d}dk_kacirilan_oran", "Z8", anahtar) for d in sureler]
+if any(v is None for vs in oranlar.values() for v in vs):          # yeni deney yoksa eski (Z11) ölçüm
+    oranlar = {"Senaryo kartı (%1 geç)": [olcum(f"watermark_{d}dk_cikti_disi_oran", "Z11") for d in sureler]}
+fig, ax = plt.subplots(figsize=(7.5, 4.2))
+genislik = 0.8 / len(oranlar)
+for i, (etiket, degerler) in enumerate(oranlar.items()):
+    xs = [j + (i - (len(oranlar) - 1) / 2) * genislik for j in range(len(sureler))]
+    bars = ax.bar(xs, degerler, genislik, label=etiket, color=["#ef6c00", "#6a1b9a"][i])
+    for x, v in zip(xs, degerler):
+        ax.text(x, v + 0.3, f"%{v:.2f}", ha="center", fontsize=8, fontweight="bold")
+ax.axhline(0.10, color="#111111", linestyle="--", linewidth=1.2, label="Kayıp sınırı (%0,1)")
+ax.set_xticks(range(len(sureler)), [f"{d} dk" + (" (seçilen)" if d == 30 else "") for d in sureler])
+ax.set_ylabel("Kaçırılan geçerli olay (%)")
+ax.set_title("Watermark süresine göre kaçırılan olaylar")
+ax.set_ylim(0, max(max(v) for v in oranlar.values()) * 1.2 + 0.5)
+ax.legend(fontsize=8)
+ax.text(0.99, -0.14, "kaynak: kanit/olcumler.csv (Z8, watermark_*dk_kacirilan_oran)", transform=ax.transAxes,
+        ha="right", fontsize=7, color="#666")
 plt.tight_layout()
 plt.savefig("kanit/grafik_2_watermark_kayip.png")
 plt.close()

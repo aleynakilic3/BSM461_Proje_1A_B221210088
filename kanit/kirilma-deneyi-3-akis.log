@@ -1,0 +1,45 @@
+15:22:39 The jars for the packages stored in: /opt/ivy/jars
+15:22:39 org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+15:22:39 org.apache.hadoop#hadoop-aws added as a dependency
+15:22:39 io.delta#delta-spark_2.12 added as a dependency
+15:22:39 	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+15:22:39 	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+15:22:39 	commons-logging#commons-logging;1.1.3 from central in [default]
+15:22:39 	io.delta#delta-spark_2.12;3.2.1 from central in [default]
+15:22:39 	io.delta#delta-storage;3.2.1 from central in [default]
+15:22:39 	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+15:22:39 	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+15:22:39 	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+15:22:39 	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+15:22:39 	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+15:22:39 	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+15:22:39 	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+15:22:39 	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+15:22:39 	org.lz4#lz4-java;1.8.0 from central in [default]
+15:22:39 	org.slf4j#slf4j-api;2.0.7 from central in [default]
+15:22:39 	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+15:22:39 	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+15:22:39 	|                  |            modules            ||   artifacts   |
+15:22:39 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+15:22:39 	|      default     |   17  |   0   |   0   |   0   ||   17  |   0   |
+15:22:46 15:22:46 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+15:22:47 AKIS_BASLADI konu=z11-akis-is-kesinti-20261207-152236 cikti=s3
+15:22:47 15:22:47 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+15:23:37 15:23:37 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:23:38 15:23:38 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:23:38 15:23:38 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:23:57 15:23:57 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:23:58 15:23:58 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:23:59 15:23:59 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:01 15:24:01 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:02 15:24:02 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:03 15:24:03 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:04 15:24:04 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:05 15:24:05 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:06 15:24:06 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:07 15:24:07 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:08 15:24:08 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:09 15:24:09 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:09 15:24:09 WARN NetworkClient: [AdminClient clientId=adminclient-1] Connection to node 1 (kafka/172.18.0.2:29092) could not be established. Broker may not be available.
+15:24:14 15:24:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 20000 milliseconds, but spent 34250 milliseconds
+15:26:47 AKIS_DURDU (--sure doldu)

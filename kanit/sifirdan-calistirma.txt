@@ -1,0 +1,74 @@
+SIFIRDAN ÇALIŞTIRMA — README.md'nin baştan izlenmesi (yönerge Adım 17)
+=====================================================================
+Tarih      : 7 Aralık 2026, 17:33–18:22 UTC
+README, sıfırdan çalıştırma sırasındaki hâliyle izlendi; sonradan eklenen iki not (jar indirme süresi ve üretici çıktısı) bu çalıştırmanın sonucudur.
+Makine     : Ebrar'ın bilgisayarı — Apple M3, 16 GB, Docker Desktop'a 8 CPU / 7,75 GiB (kanit/olcum-ortami.txt)
+Kapsam     : README 1 (kurulum), 2 (veri üretimi), 3 (toplu iş), 4 (servis), 5 (akış: konu, üretici, akis_is.py),
+             7 (pano). Ek ölçümler, atomik yazma, gecikme/yeniden başlatma/kırılma/watermark deneyleri ve grafik
+             betikleri bu çalıştırmada TEKRARLANMADI.
+
+Adım 0 · Bütün veriyi silme
+  docker compose --profile arama --profile pano --profile servis down -v
+  Sonuç: kapsayıcılar ve dört birim (kafka-veri, s3-veri, mongo-veri, spark-ivy) silindi. 6,8 sn.
+
+Adım 1 · Ortam (README 1)
+  docker compose --profile servis up -d --build                 → 15,7 sn; kafka ve s3 "healthy"
+  docker compose exec araclar python araclar/dogrula.py          → Kafka, S3, DuckDB, MongoDB ✅; Elasticsearch ➖ (beklenen)
+  docker compose exec spark spark-submit is/dogrula_spark.py     → S3 Parquet, Delta 2 sürüm, Kafka okuma ✅; 3 dk 17 sn
+  docker compose exec araclar python araclar/senaryo.py ...      → kanit/senaryo.txt ile birebir aynı
+  Gözlem: down -v Spark'ın jar önbelleğini (spark-ivy birimi) de sildiği için ilk spark-submit Delta, Kafka ve
+  S3A paketlerini Maven'dan yeniden indirdi (yalnızca aws-java-sdk-bundle 88,7 sn). README'ye not eklendi.
+
+Adım 2 · Toplu veri (README 2)
+  uretici.py --grup B221210088 --sablon satis --toplu 3000000 --gun 14 --bitis 2026-12-01   → 37,5 sn
+  Sonuç: 3.000.000 satır, içinde 6.017 tekrar; 14 günün her birinin olay sayısı kanit/veri-uretimi.txt ile aynı.
+
+Adım 3 · Toplu iş (README 3, yalnızca is/toplu_is.py)
+  docker compose exec spark spark-submit is/toplu_is.py          → 1 dk 43 sn (işin kendi ölçümü 97,4 sn)
+  Sonuç README ve raporla aynı: karantina 6.047, ayıklanan tekrar 6.010, temiz tekil 2.987.943,
+  Delta sürüm 0 = 2.814.259, sürüm 1 = 2.987.943 satır; Parquet 113 dosya.
+
+Adım 4 · Servis deposu (README 4)
+  docker compose exec araclar python is/servis_yukle_ve_olc.py   → 2,2 sn; 500 ürün, 20 mağaza
+    urun_id = 1 belgesi kanit/servis-yukleme.txt'deki belgeyle alan alan aynı.
+  docker compose exec araclar python is/servis_olc.py            → 1,8 sn; urun_ozet p99 0,255–0,732 ms,
+    magaza_ozet p99 0,232–0,708 ms (sınır 50 ms).
+
+Adım 5 · Akış (README 5)
+  kafka-topics.sh --delete --if-exists / --create --partitions 4 / --describe
+    → satislar: PartitionCount 4, ReplicationFactor 1
+  uretici.py --grup B221210088 --sablon satis --hiz 40 ve spark-submit is/akis_is.py (konsol)
+    → 15 sn'de bir A1 (10 dk pencerede mağaza başına net ciro) ve A2 (kritik stok) tabloları basıldı; 4 yığından
+      sonra Kafka'daki mesajlar bölümlere 224 / 325 / 210 / 602 dağılmıştı. İş SIGINT ile durduruldu.
+    Gözlem: üreticinin çıktısı terminal yerine bir dosyaya yönlendirilince Python çıktıyı tamponladığı için
+    ilerleme satırları görünmedi (üretici çalışıyordu). README'ye not eklendi.
+
+Adım 7 · Pano (README 7)
+  spark-submit is/akis_is.py --cikti s3 (üretici çalışmaya devam etti) ve python analiz/pano.py
+    → ilk yenileme 17:46:40 UTC (13.974 tekil olay, en yeni olay 1 sn önce; urun_ozet 500, magaza_ozet 20 belge);
+      33 yenileme boyunca hata yok. Akış çıktısı durdurulduğunda 93.125 tekil olay (17:12–18:19 UTC).
+
+Sonuç: README'nin izlenen adımlarının hiçbiri hata vermedi; README'de komut düzeltmesi gerekmedi, iki not eklendi.
+
+Bu çalıştırmanın ölçümleri ve kanit/ dosyaları
+  toplu_is.py ve servis_olc.py ölçümlerini kanit/olcumler.csv'ye ekler (bu çalıştırmada 54 satır), toplu_is.py
+  kanit/delta-history.txt'yi yeniden yazar. Rapordaki aralıklar (ör. toplu işin bu makinede 111,9 sn, Codespaces'te 143,5 sn, Aleyna'nın bilgisayarında 144,6–158,2 sn; kanit/olcum-ortami.txt)
+  teslimdeki ölçümlere dayandığı için bu iki dosya çalıştırmadan sonra commit'teki hâline döndürüldü; bu
+  çalıştırmanın sayıları yalnızca bu dosyadadır. Toplu sayılar (karantina, temiz satır, Delta sürümleri, Parquet
+  dosya sayısı) eski ölçümlerle aynıdır; süreler bu makinedeki tek bir çalıştırmadır:
+    toplu_is_toplam_suresi 97,4 sn · temizleme 46,6 sn · Parquet yazma 8,76 sn · Delta sürüm 0 yazma 7,06 sn
+    sorgu süreleri: ürün cirosu 2,16 sn, mağaza karşılaştırma 2,02 sn, dönem sonu stok 2,32 sn
+    MongoDB p99: yukarıda (Adım 4)
+
+Bulgu: panoda (A2) negatif stok
+  Panoda ürün 96'nın anlık stoğu negatif göründü. Neden (is/negatif_stok.py, olcumler.csv Z10, 7 Aralık 18:22):
+  A2'nin anlık stoğu = 14 günlük dönemin BAŞINDAKİ stok + akıştaki net değişim. Akış ise toplu dönemden sonraki
+  bir zamanda (7 Aralık) başlar; ürün 96'nın başlangıç stoğu 82 adet, akışta 253 adet satış ve 17 adet iade geldi,
+  hiç stok girişi gelmedi: 82 − 253 + 17 = −154. Akış sonunda 500 üründen 10'unun anlık stoğu negatifti.
+  Üretici stoğa bakmadan satış üretir; stok girişi seyrek ve büyük partilerle gelir (toplu veride olay başına
+  ortalama 110,1 adet, satış ve iade 3,0 adet). Aynı başlangıç stoğuyla toplu veride 14 gün içinde 57 ürünün
+  stoğu en az bir an negatife düşer; dönem sonunda negatif kalan ürün yoktur (0).
+  Açıklama ve ne yapılması gerektiği: rapor Bölüm 10.2, sunum/prova-notlari.md.
+
+Yan gözlem: akış çıktısında türü (tur) boş 25 olay var; akis_is.py'nin geçerlilik süzgeci tur alanını denetlemez.
+  A1 yalnızca satis/iade, A2 yalnızca satis/iade/stok_girisi türlerini saydığı için sayılara etkisi yoktur.

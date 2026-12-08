@@ -1,7 +1,0 @@
-→ Kafka 'satislar-kesinti' · acks=all · idempotent=açık
-→ Kafka 'satislar-kesinti' konusuna saniyede ~20 olay · geç oranı 0.01 (en fazla 30 dk) · Ctrl+C ile dur
-  200 olay gönderildi
-  400 olay gönderildi
-  600 olay gönderildi
-  800 olay gönderildi
-✓ toplam 900 olay

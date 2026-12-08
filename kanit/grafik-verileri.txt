@@ -47,20 +47,20 @@ elektronik 1387.165897 16.424076
 
 [Grafik 7] günlük olay sayısı (temiz kayıt)
      tarih       gun      n
-2026-11-18 Wednesday 173737
-2026-11-19  Thursday 191040
-2026-11-20    Friday 225871
-2026-11-21  Saturday 243212
-2026-11-22    Sunday 312734
-2026-11-23    Monday 173686
-2026-11-24   Tuesday 173723
-2026-11-25 Wednesday 173674
-2026-11-26  Thursday 191115
-2026-11-27    Friday 225864
-2026-11-28  Saturday 243165
-2026-11-29    Sunday 312734
-2026-11-30    Monday 173704
-2026-12-01   Tuesday 173684
+2026-11-17   Tuesday 173737
+2026-11-18 Wednesday 173665
+2026-11-19  Thursday 191106
+2026-11-20    Friday 225854
+2026-11-21  Saturday 243215
+2026-11-22    Sunday 312703
+2026-11-23    Monday 173723
+2026-11-24   Tuesday 173674
+2026-11-25 Wednesday 173750
+2026-11-26  Thursday 191102
+2026-11-27    Friday 225836
+2026-11-28  Saturday 243200
+2026-11-29    Sunday 312694
+2026-11-30    Monday 173684
 saat başına günlük ortalama olay (UTC)
  saat            n
     6  5251.142857

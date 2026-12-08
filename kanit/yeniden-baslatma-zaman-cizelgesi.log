@@ -1,0 +1,49 @@
+15:27:20 [DENEY] Yeniden başlatma deneyi. konu=z8-yeniden-baslatma-20261207-152720 hız=50 olay/s süre=180 sn tekrar oranı=0.05 çıktı=s3://islenmis/z8_yeniden_baslatma/20261207-152720/cikti
+Created topic z8-yeniden-baslatma-20261207-152720.
+15:27:22 [DENEY] 1. çalıştırma: spark-submit is/akis_is.py --cikti s3 --konu z8-yeniden-baslatma-20261207-152720 --yol s3a://islenmis/z8_yeniden_baslatma/20261207-152720/cikti --checkpoint s3a://islenmis/z8_yeniden_baslatma/20261207-152720/checkpoint
+15:27:31 [DENEY] Akış işi hazır; üretici başlıyor
+15:28:41 [DENEY] DURDURMA: akış işine SIGINT (Ctrl+C) gönderiliyor
+15:28:41 [DENEY] 1. çalıştırma durdu (çıkış kodu 130)
+Kafka'daki son ofsetler {0: 641, 1: 883, 2: 547, 3: 1650} (toplam 3721)
+=== Durdurma sonrası checkpoint (15:28:42 UTC) ===
+checkpoint s3://islenmis/z8_yeniden_baslatma/20261207-152720/checkpoint
+offsets/ yığınları: 0..4 (5 dosya)
+commits/ yığınları: 0..3 (4 dosya)
+son commit edilen yığın: 3 · bitiş ofsetleri: {"z8-yeniden-baslatma-20261207-152720": {"0": 434, "1": 615, "2": 389, "3": 1137}} (toplam 2575)
+ofseti yazılmış ama commit edilmemiş yığın: 4 · bitiş ofsetleri: {"z8-yeniden-baslatma-20261207-152720": {"0": 619, "1": 861, "2": 532, "3": 1606}} → yeniden başlatmada bu yığın yeniden işlenir
+    📏 [Z8] yeniden_baslatma_durdurma_son_commit_yigin = 3 yığın
+    📏 [Z8] yeniden_baslatma_durdurma_son_commit_ofset_toplami = 2575 ofset
+15:28:42 [DENEY] 30 sn bekleniyor (üretici yazmaya devam ediyor)
+15:29:12 [DENEY] 2. çalıştırma (aynı komut, aynı checkpoint)
+15:30:31 [DENEY] Üretici bitti: toplam 9.000 olay
+15:31:55 [DENEY] 2. çalıştırma bitti (--sure doldu)
+Kafka'daki son ofsetler {0: 1609, 1: 2208, 2: 1432, 3: 4183} (toplam 9432)
+
+=== 2. çalıştırma bittikten sonra checkpoint (15:31:55 UTC) ===
+checkpoint s3://islenmis/z8_yeniden_baslatma/20261207-152720/checkpoint
+offsets/ yığınları: 0..9 (10 dosya)
+commits/ yığınları: 0..9 (10 dosya)
+son commit edilen yığın: 9 · bitiş ofsetleri: {"z8-yeniden-baslatma-20261207-152720": {"0": 1609, "1": 2208, "2": 1432, "3": 4183}} (toplam 9432)
+yarım kalmış yığın yok (son offsets = son commits)
+15:31:55 [DENEY] Mutabakat (üreticinin bildirdiği gönderilen: 9000; tekrarlar hariç)
+Kafka konusu: z8-yeniden-baslatma-20261207-152720
+  bölüm 0: ofset 0..1609 (1609 mesaj)
+  bölüm 1: ofset 0..2208 (2208 mesaj)
+  bölüm 2: ofset 0..1432 (1432 mesaj)
+  bölüm 3: ofset 0..4183 (4183 mesaj)
+Kafka toplam mesaj                     : 9432
+Geçerlilik süzgecinden geçen mesaj      : 9419
+Kafka tekil geçerli siparis_id          : 8987
+Kafka'daki tekrar (geçerli, aynı sipariş): 432
+S3 akış çıktısı (islenmis/z8_yeniden_baslatma/20261207-152720/cikti) satır : 8987
+S3 tekil (olay_zamani, siparis_id)      : 8987
+S3'te olup Kafka'da olmayan siparis_id  : 0
+Kafka'da olup S3'te olmayan siparis_id  : 0 (bunların watermark'ın atabileceği: 0)
+S3'te birden çok kez yazılan sipariş    : 0 (fazladan satır 0)
+SONUÇ: kayıp 0 · fazla 0
+    📏 [Z8] yeniden_baslatma_kafka_mesaj = 9432 kayıt
+    📏 [Z8] yeniden_baslatma_kafka_tekil_gecerli = 8987 kayıt
+    📏 [Z8] yeniden_baslatma_s3_satir = 8987 kayıt
+    📏 [Z8] yeniden_baslatma_kayip = 0 kayıt
+    📏 [Z8] yeniden_baslatma_fazla = 0 kayıt
+15:31:56 [DENEY] Deney bitti

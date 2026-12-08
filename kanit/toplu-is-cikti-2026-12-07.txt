@@ -1,0 +1,337 @@
+
+[1] Ham veri
+    📏 [Z2] ham_json_boyut = 439.89 MB
+    📏 [Z4] ham_json_dosya_sayisi = 14 dosya
+
+[2] Kirli veri sayımı (Z10)
+    📏 [Z1] olay_basina_bayt_json = 153.8 bayt/olay
+    📏 [Z10] ham_satir_sayisi = 3000000 satır
+    📏 [Z10] eksik_alan_siparis_id = 492 kayıt
+    📏 [Z10] bos_deger_siparis_id = 505 kayıt
+    📏 [Z10] eksik_alan_magaza_id = 535 kayıt
+    📏 [Z10] bos_deger_magaza_id = 486 kayıt
+    📏 [Z10] eksik_alan_urun_id = 534 kayıt
+    📏 [Z10] bos_deger_urun_id = 500 kayıt
+    📏 [Z10] eksik_alan_adet = 474 kayıt
+    📏 [Z10] bos_deger_adet = 513 kayıt
+    📏 [Z10] eksik_alan_birim_fiyat = 489 kayıt
+    📏 [Z10] bos_deger_birim_fiyat = 481 kayıt
+    📏 [Z10] eksik_alan_tur = 518 kayıt
+    📏 [Z10] bos_deger_tur = 520 kayıt
+    📏 [Z10] olay_zamani_bozuk = 0 kayıt
+    📏 [Z10] gecersiz_deger = 0 kayıt
+    sayım süresi 10.9 sn
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:32 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:33 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:33 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+14:39:38 WARN RowBasedKeyValueBatch: Calling spill() on RowBasedKeyValueBatch. Will not spill but return 0.
+    📏 [Z10] tam_ayni_satir_tekrari = 6017 satır
+
+[3] Temizleme
+14:39:41 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+    📏 [Z10] karantinaya_alinan = 6047 kayıt
+    📏 [Z10] ayiklanan_tekrar_siparis_id = 6010 kayıt
+    📏 [Z10] temiz_tekil_kayit = 2987943 kayıt
+    temizleme süresi 53.5 sn
+
+[4] Parquet
+14:40:34 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:36 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:37 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:38 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:39 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+    📏 [Z2] parquet_yazma_suresi = 10.92 sn
+    📏 [Z2] parquet_snappy_boyut = 53.58 MB
+    📏 [Z2] parquet_json_orani = 12.18 %
+    📏 [Z4] parquet_dosya_sayisi = 113 dosya
+    📏 [Z4] parquet_ortalama_dosya = 485.5 KB
+
+[5] Delta Lake (Z7)
+14:40:47 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:48 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:49 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:50 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+14:40:51 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+    📏 [Z7] delta_surum0_yazma_suresi = 8.45 sn
+14:40:54 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory
+Scaling row group sizes to 95.00% for 8 writers
+    📏 [Z7] delta_surum1_ekleme_suresi = 1.74 sn
++-------+-------------------+---------+-----------------------------------------------------------------------+
+|version|timestamp          |operation|operationMetrics                                                       |
++-------+-------------------+---------+-----------------------------------------------------------------------+
+|1      |2026-12-07 14:40:55|WRITE    |{numFiles -> 8, numOutputRows -> 173684, numOutputBytes -> 3281280}    |
+|0      |2026-12-07 14:40:53|WRITE    |{numFiles -> 104, numOutputRows -> 2814259, numOutputBytes -> 52898235}|
++-------+-------------------+---------+-----------------------------------------------------------------------+
+
+    💾 kanit/delta-history.txt yazıldı
+    📏 [Z7] delta_surum0_satir = 2814259 satır
+    📏 [Z7] delta_surum1_satir = 2987943 satır
+
+[6] Toplu sorular (Z5)
+
+--- Soru 1: En çok ciro yapan ürünler ---
+    💾 kanit/explain-1.txt yazıldı
+    📏 [Z5] sorgu_suresi_urun_ciro = 3.62 sn
++-------+----------+---------------+----------+--------+-------------+--------------+
+|urun_id|satis_adet|satis_ciro     |kategori  |marka   |birim_maliyet|brut_kar      |
++-------+----------+---------------+----------+--------+-------------+--------------+
+|3      |534709    |1.09543159285E9|gıda      |marka-16|1243.86      |4.3032845611E8|
+|4      |374949    |8.9377717977E8 |elektronik|marka-39|1231.06      |4.3219246383E8|
+|2      |877295    |8.5989824015E8 |oyuncak   |marka-09|520.89       |4.029240476E8 |
+|5      |285722    |4.8062154786E8 |kırtasiye |marka-06|1211.16      |1.3456649034E8|
+|7      |189268    |3.5512733376E8 |giyim     |marka-26|1280.74      |1.1272423544E8|
+|1      |2072452   |3.3463882444E8 |gıda      |marka-32|109.64       |1.0741518716E8|
+|9      |138766    |2.5685031536E8 |kozmetik  |marka-38|1289.13      |7.796290178E7 |
+|12     |97998     |1.975786677E8  |ev        |marka-34|1434.17      |5.703287604E7 |
+|11     |107826    |1.963996677E8  |spor      |marka-15|1416.05      |4.37126604E7  |
+|15     |74208     |1.4297358528E8 |giyim     |marka-34|1411.96      |3.81948576E7  |
++-------+----------+---------------+----------+--------+-------------+--------------+
+only showing top 10 rows
+
+
+--- Soru 2: Mağaza karşılaştırması ve iade oranı ---
+    💾 kanit/explain-2.txt yazıldı
+    📏 [Z5] sorgu_suresi_magaza_karsilastirma = 1.58 sn
++---------+----------+---------+--------------+-------------+--------------+----------------+---------+---------+--------------+
+|magaza_id|satis_adet|iade_adet|satis_ciro    |iade_tutar   |net_ciro      |iade_orani_yuzde|sehir    |metrekare|m2_basina_ciro|
++---------+----------+---------+--------------+-------------+--------------+----------------+---------+---------+--------------+
+|15       |863338    |38253    |9.0197937885E8|3.968527343E7|8.6229410542E8|4.43            |Antalya  |1413     |610257.68     |
+|4        |859214    |38111    |8.9528423636E8|4.036752121E7|8.5491671515E8|4.44            |Adana    |1686     |507068.04     |
+|12       |578047    |25472    |6.0494742985E8|2.634927919E7|5.7859815066E8|4.41            |Antalya  |791      |731476.8      |
+|5        |576637    |25189    |6.03597528E8  |2.637484728E7|5.7722268072E8|4.37            |Eskişehir|1013     |569815.08     |
+|9        |575300    |25928    |6.0188767558E8|2.721892432E7|5.7466875126E8|4.51            |İzmir    |734      |782927.45     |
+|7        |574794    |25481    |6.0096811666E8|2.660590214E7|5.7436221452E8|4.43            |Adana    |911      |630474.44     |
+|1        |291377    |12951    |3.0649385279E8|1.35287507E7 |2.9296510209E8|4.44            |Antalya  |597      |490728.81     |
+|16       |290800    |12424    |3.0509752543E8|1.277374222E7|2.9232378321E8|4.27            |Antalya  |360      |812010.51     |
+|8        |290202    |12946    |3.0404650863E8|1.331793858E7|2.9072857005E8|4.46            |Eskişehir|494      |588519.37     |
+|2        |290115    |12926    |3.0393776417E8|1.33579726E7 |2.9057979157E8|4.46            |Konya    |448      |648615.61     |
+|3        |288496    |12686    |3.031794628E8 |1.343154446E7|2.8974791834E8|4.4             |Konya    |385      |752592.0      |
+|17       |289634    |12860    |3.0297600955E8|1.340141886E7|2.8957459069E8|4.44            |Bursa    |529      |547399.98     |
+|20       |288568    |13071    |3.0299935178E8|1.344557637E7|2.8955377541E8|4.53            |Kocaeli  |359      |806556.48     |
+|18       |288273    |12866    |3.024353333E8 |1.342070648E7|2.8901462682E8|4.46            |Sakarya  |371      |779015.17     |
+|19       |288091    |12706    |3.0201595597E8|1.312441125E7|2.8889154472E8|4.41            |Sakarya  |552      |523354.25     |
+|6        |287894    |12692    |3.0174447749E8|1.331613672E7|2.8842834077E8|4.41            |Eskişehir|594      |485569.6      |
+|11       |287856    |12562    |3.0115567334E8|1.309680044E7|2.880588729E8 |4.36            |Eskişehir|394      |731113.89     |
+|13       |287745    |13172    |3.013505998E8 |1.390199635E7|2.8744860345E8|4.58            |Antalya  |416      |690982.22     |
+|14       |288386    |12796    |3.0035891507E8|1.351191466E7|2.8684700041E8|4.44            |Konya    |512      |560248.05     |
+|10       |286573    |12545    |2.9947372234E8|1.292632768E7|2.8654739466E8|4.38            |İstanbul |374      |766169.5      |
++---------+----------+---------+--------------+-------------+--------------+----------------+---------+---------+--------------+
+
+
+--- Ek: Stoğu en düşük ürünler ---
+    📏 [Z5] sorgu_suresi_donem_sonu_stok = 2.1 sn
++-------+--------------+-----+----+-----+---------------+---------+--------+
+|urun_id|baslangic_stok|giris|iade|satis|donem_sonu_stok|kategori |marka   |
++-------+--------------+-----+----+-----+---------------+---------+--------+
+|465    |135           |1089 |49  |1116 |157            |oyuncak  |marka-37|
+|430    |120           |1637 |34  |1163 |628            |ev       |marka-26|
+|442    |84            |1880 |26  |1222 |768            |ev       |marka-23|
+|498    |76            |1635 |33  |965  |779            |spor     |marka-03|
+|445    |195           |1865 |36  |1264 |832            |kozmetik |marka-13|
+|351    |77            |2229 |78  |1538 |846            |kırtasiye|marka-28|
+|484    |198           |1820 |15  |1143 |890            |kozmetik |marka-18|
+|330    |100           |2375 |34  |1608 |901            |kozmetik |marka-13|
+|387    |129           |2151 |50  |1425 |905            |ev       |marka-07|
+|349    |163           |2269 |62  |1519 |975            |ev       |marka-11|
++-------+--------------+-----+----+-----+---------------+---------+--------+
+only showing top 10 rows
+
+    📏 [Z10] negatif_stoklu_urun = 0 ürün
+    📏 [Z5] toplu_is_toplam_suresi = 111.9 sn
+
+✅ Toplu iş bitti. Ölçümler: kanit/olcumler.csv

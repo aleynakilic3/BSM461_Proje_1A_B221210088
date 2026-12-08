@@ -1,0 +1,20 @@
+15:26:48 Kafka konusu: z11-akis-is-kesinti-20261207-152236
+15:26:48   bölüm 0: ofset 0..1014 (1014 mesaj)
+15:26:48   bölüm 1: ofset 0..1392 (1392 mesaj)
+15:26:48   bölüm 2: ofset 0..896 (896 mesaj)
+15:26:48   bölüm 3: ofset 0..2709 (2709 mesaj)
+15:26:48 Kafka toplam mesaj                     : 6011
+15:26:48 Geçerlilik süzgecinden geçen mesaj      : 6002
+15:26:48 Kafka tekil geçerli siparis_id          : 5991
+15:26:48 Kafka'daki tekrar (geçerli, aynı sipariş): 11
+15:26:48 S3 akış çıktısı (islenmis/z11_akis_is_kesinti/20261207-152236/cikti) satır : 5991
+15:26:48 S3 tekil (olay_zamani, siparis_id)      : 5991
+15:26:48 S3'te olup Kafka'da olmayan siparis_id  : 0
+15:26:48 Kafka'da olup S3'te olmayan siparis_id  : 0 (bunların watermark'ın atabileceği: 0)
+15:26:48 S3'te birden çok kez yazılan sipariş    : 0 (fazladan satır 0)
+15:26:48 SONUÇ: kayıp 0 · fazla 0
+15:26:48     📏 [Z11] kesinti_akis_is_kafka_mesaj = 6011 kayıt
+15:26:48     📏 [Z11] kesinti_akis_is_kafka_tekil_gecerli = 5991 kayıt
+15:26:48     📏 [Z11] kesinti_akis_is_s3_satir = 5991 kayıt
+15:26:48     📏 [Z11] kesinti_akis_is_kayip = 0 kayıt
+15:26:48     📏 [Z11] kesinti_akis_is_fazla = 0 kayıt
