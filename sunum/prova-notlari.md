@@ -1,7 +1,6 @@
 # Sunum prova notları: BSM 461, Grup B221210088 (Şube 1A, Şablon 2)
 
-Sunum dosyası: `sunum/BSM461_Proje_1A_B221210088_sunum.pdf` (düzenlemek için `.pptx`; her slaytın konuşma
-notu pptx'in not alanındadır). Biçim yönergenin 8.2. bölümündendir: **10 dakika sunum + 2 dakika soru; 10.
+Sunum dosyası: `sunum/BSM461_Proje_1A_B221210088_sunum.pdf`. Biçim yönergenin 8.2. bölümündendir: **10 dakika sunum + 2 dakika soru; 10.
 dakikada sunum kesilir.** İlk slayt doldurulmuş omurga şemasıdır. Her üye en az bir bölüm anlatır ve sorular
 kişiye yöneltilebilir: herkes her kararı cevaplayabilmelidir.
 
@@ -18,8 +17,7 @@ kişiye yöneltilebilir: herkes her kararı cevaplayabilmelidir.
 | 10:00–12:00 | 7–8 | Sorular (8. slayt yedek sayılar) | soruyu alan üye |
 
 Konuşmacı dağılımı grubun kararıdır: Ebrar şema ve Parquet/Delta kararını, Aleyna watermark kararını, canlı
-gösterimi ve kırılmayı, Bilgihan analizden bulguyu anlatır. Dağılım değişirse slayt altlıklarını ve pptx'teki
-konuşma notlarını da güncelleyin.
+gösterimi ve kırılmayı, Bilgihan analizden bulguyu anlatır.
 
 ## Bilgihan için (9:00–10:00, slayt 6)
 
